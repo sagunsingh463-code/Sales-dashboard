@@ -1,0 +1,3001 @@
+Order_ID,Order_Date,Region,Category,Product,Quantity,Sales,Profit
+ORD-3246,2023-01-01,West,Groceries,Cereal,10,169.06,9.88
+ORD-2785,2023-01-01,North,Furniture,Sofa,7,2499.52,147.3
+ORD-3868,2023-01-02,North,Groceries,Cereal,6,199.8,23.96
+ORD-3039,2023-01-02,South,Clothing,Cap,10,729.5,77.37
+ORD-3429,2023-01-02,North,Electronics,Laptop,5,5517.85,1455.54
+ORD-2057,2023-01-02,North,Electronics,Headphones,2,593.98,114.12
+ORD-1005,2023-01-02,South,Groceries,Spices,2,75.77,5.8
+ORD-3405,2023-01-03,East,Groceries,Beverages,2,76.11,21.85
+ORD-3875,2023-01-03,West,Stationery,Pen Set,14,490.99,43.56
+ORD-2897,2023-01-03,North,Groceries,Beverages,3,76.37,23.45
+ORD-2301,2023-01-03,West,Groceries,Cereal,10,564.69,53.98
+ORD-2923,2023-01-03,South,Electronics,Tablet,13,11694.37,2004.15
+ORD-1536,2023-01-04,South,Groceries,Coffee,7,369.77,123.62
+ORD-2852,2023-01-04,North,Electronics,Smartphone,12,6737.13,1820.03
+ORD-3536,2023-01-05,East,Electronics,Smart Watch,8,739.61,46.29
+ORD-1031,2023-01-05,West,Stationery,Desk Organizer,14,381.73,56.07
+ORD-1872,2023-01-05,Central,Electronics,Tablet,6,4429.37,819.56
+ORD-2142,2023-01-05,South,Electronics,Laptop,12,12535.19,1885.58
+ORD-2810,2023-01-05,East,Groceries,Cereal,8,383.6,133.1
+ORD-2676,2023-01-05,Central,Groceries,Coffee,3,82.94,10.02
+ORD-1403,2023-01-06,South,Furniture,Desk,9,4356.46,226.16
+ORD-3572,2023-01-06,East,Furniture,Desk,11,1245.17,390.72
+ORD-2512,2023-01-07,South,Stationery,Sticky Notes,9,313.82,80.14
+ORD-3719,2023-01-07,North,Furniture,Dining Table,11,7667.09,888.01
+ORD-1175,2023-01-07,West,Electronics,Tablet,3,823.04,244.23
+ORD-3244,2023-01-07,West,Electronics,Laptop,6,4353.03,1425.52
+ORD-1395,2023-01-08,North,Electronics,Smartphone,13,2273.06,373.46
+ORD-2146,2023-01-08,Central,Clothing,Sneakers,14,683.66,118.25
+ORD-1846,2023-01-08,North,Clothing,Jacket,5,212.09,32.27
+ORD-2786,2023-01-08,North,Electronics,Headphones,2,1259.67,162.77
+ORD-1882,2023-01-08,North,Clothing,Sneakers,5,550.26,157.49
+ORD-1875,2023-01-08,Central,Stationery,Notebook,6,164.69,22.81
+ORD-3401,2023-01-09,East,Stationery,Pen Set,5,132.91,18.55
+ORD-2617,2023-01-09,Central,Clothing,T-Shirt,14,1402.84,389.87
+ORD-1045,2023-01-09,South,Furniture,Sofa,1,122.24,32.01
+ORD-3121,2023-01-10,East,Clothing,Sneakers,7,523.18,34.97
+ORD-2551,2023-01-10,East,Stationery,Notebook,5,204.72,33.81
+ORD-2534,2023-01-10,South,Clothing,Sneakers,2,187.93,23.51
+ORD-2266,2023-01-10,South,Furniture,Office Chair,8,1472.32,108.08
+ORD-1469,2023-01-10,North,Groceries,Snacks,12,315.72,45.03
+ORD-2884,2023-01-10,South,Groceries,Coffee,6,212.15,72.62
+ORD-3403,2023-01-11,East,Clothing,T-Shirt,12,794.64,229.85
+ORD-3087,2023-01-11,West,Stationery,Desk Organizer,12,377.55,46.36
+ORD-3002,2023-01-12,West,Furniture,Bookshelf,5,3159.2,420.08
+ORD-3000,2023-01-13,Central,Groceries,Coffee,1,33.92,4.37
+ORD-1377,2023-01-13,South,Stationery,Pen Set,13,177.54,44.56
+ORD-2850,2023-01-13,East,Electronics,Smartphone,2,1864.56,515.68
+ORD-1956,2023-01-13,East,Groceries,Spices,14,223.52,14.01
+ORD-1620,2023-01-13,East,Groceries,Coffee,9,355.28,103.42
+ORD-3821,2023-01-14,Central,Furniture,Office Chair,4,309.68,44.48
+ORD-3377,2023-01-14,East,Clothing,Cap,11,518.27,132.53
+ORD-3806,2023-01-14,South,Stationery,Desk Organizer,14,67.58,13.91
+ORD-3861,2023-01-14,North,Electronics,Smartphone,9,6948.59,937.2
+ORD-3736,2023-01-14,Central,Furniture,Office Chair,14,4799.03,1227.25
+ORD-1007,2023-01-15,Central,Electronics,Laptop,7,3879.47,1021.86
+ORD-2185,2023-01-15,Central,Clothing,Sneakers,3,219.28,56.32
+ORD-1452,2023-01-16,Central,Clothing,T-Shirt,12,1331.16,427.07
+ORD-2061,2023-01-16,North,Stationery,Notebook,11,193.35,35.85
+ORD-1919,2023-01-16,West,Furniture,Sofa,9,1203.76,238.53
+ORD-3104,2023-01-16,West,Clothing,Cap,12,1366.6,243.17
+ORD-1959,2023-01-16,Central,Electronics,Smart Watch,4,3208.13,954.73
+ORD-2777,2023-01-17,North,Clothing,Jacket,13,1239.87,261.19
+ORD-2390,2023-01-17,South,Furniture,Sofa,4,1549.71,232.69
+ORD-1279,2023-01-17,West,Groceries,Spices,11,516.2,67.2
+ORD-2890,2023-01-17,East,Furniture,Bookshelf,2,1027.22,207.03
+ORD-2497,2023-01-18,Central,Electronics,Headphones,9,7670.6,1125.65
+ORD-1607,2023-01-18,South,Stationery,Pen Set,13,599.14,173.9
+ORD-3181,2023-01-18,East,Electronics,Laptop,2,1299.05,194.52
+ORD-2925,2023-01-19,Central,Electronics,Smartphone,12,9840.28,1790.13
+ORD-3457,2023-01-19,West,Stationery,Notebook,1,10.74,1.92
+ORD-1857,2023-01-19,South,Clothing,Jacket,13,236.55,61.02
+ORD-1290,2023-01-19,South,Furniture,Sofa,12,8782.14,3013.96
+ORD-3930,2023-01-19,North,Furniture,Sofa,3,2298.6,465.13
+ORD-1522,2023-01-20,North,Electronics,Smartphone,6,6100.71,395.93
+ORD-3907,2023-01-20,North,Furniture,Sofa,11,8110.68,1154.82
+ORD-2986,2023-01-20,North,Groceries,Snacks,3,178.58,21.49
+ORD-1704,2023-01-20,North,Furniture,Dining Table,1,750.05,154.58
+ORD-3800,2023-01-20,South,Furniture,Desk,8,4328.67,1484.95
+ORD-3731,2023-01-21,East,Electronics,Tablet,12,2193.15,529.49
+ORD-1636,2023-01-21,South,Clothing,Jacket,6,70.46,4.83
+ORD-2590,2023-01-21,East,Clothing,Sneakers,6,272.59,71.64
+ORD-1185,2023-01-21,South,Stationery,Notebook,9,59.32,7.94
+ORD-3288,2023-01-21,East,Stationery,Backpack,1,10.69,3.52
+ORD-3539,2023-01-21,Central,Stationery,Sticky Notes,2,50.21,10.95
+ORD-3468,2023-01-21,East,Furniture,Office Chair,10,2881.11,711.88
+ORD-2543,2023-01-21,Central,Stationery,Backpack,6,265.47,21.54
+ORD-3745,2023-01-22,West,Groceries,Snacks,1,45.51,5.96
+ORD-1647,2023-01-22,East,Stationery,Notebook,2,34.49,8.33
+ORD-2750,2023-01-22,West,Clothing,Jacket,5,328.35,97.77
+ORD-1486,2023-01-22,East,Stationery,Pen Set,10,467.49,116.05
+ORD-3086,2023-01-22,East,Electronics,Smart Watch,12,10879.28,590.66
+ORD-1745,2023-01-23,Central,Electronics,Smart Watch,11,7850.01,968.81
+ORD-3970,2023-01-23,South,Furniture,Desk,6,612.96,127.81
+ORD-1078,2023-01-23,North,Electronics,Laptop,1,518.46,93.04
+ORD-1683,2023-01-23,East,Furniture,Office Chair,13,7252.59,1282.34
+ORD-2090,2023-01-23,North,Clothing,Cap,7,513.3,104.18
+ORD-1949,2023-01-24,West,Clothing,T-Shirt,5,374.67,24.11
+ORD-1640,2023-01-24,North,Furniture,Sofa,12,1364.0,334.28
+ORD-2798,2023-01-24,North,Furniture,Sofa,9,2662.24,468.02
+ORD-2799,2023-01-24,Central,Stationery,Desk Organizer,1,12.22,4.24
+ORD-1809,2023-01-25,West,Furniture,Sofa,6,1062.79,175.28
+ORD-2468,2023-01-25,East,Stationery,Notebook,13,368.59,75.68
+ORD-2834,2023-01-25,East,Groceries,Spices,5,73.34,6.38
+ORD-1320,2023-01-25,Central,Groceries,Coffee,1,56.68,15.17
+ORD-2814,2023-01-25,North,Stationery,Pen Set,2,45.64,8.37
+ORD-1397,2023-01-26,Central,Furniture,Sofa,6,3274.46,230.96
+ORD-2657,2023-01-26,South,Furniture,Dining Table,9,1032.77,134.6
+ORD-1936,2023-01-26,Central,Groceries,Cereal,10,72.43,16.13
+ORD-2091,2023-01-27,South,Electronics,Smart Watch,2,424.01,110.89
+ORD-2331,2023-01-28,North,Furniture,Office Chair,10,1193.54,260.79
+ORD-1590,2023-01-28,Central,Electronics,Smart Watch,8,1276.5,260.38
+ORD-2457,2023-01-28,Central,Groceries,Coffee,6,355.37,88.4
+ORD-2350,2023-01-28,Central,Stationery,Notebook,8,259.15,76.47
+ORD-1066,2023-01-28,South,Stationery,Pen Set,14,535.25,31.66
+ORD-2323,2023-01-29,East,Clothing,Cap,8,429.01,44.44
+ORD-2308,2023-01-29,South,Electronics,Tablet,2,371.18,51.34
+ORD-2410,2023-01-29,West,Stationery,Pen Set,7,247.28,47.32
+ORD-2088,2023-01-30,Central,Stationery,Desk Organizer,6,112.69,5.74
+ORD-3519,2023-01-30,North,Clothing,Cap,9,1062.48,278.04
+ORD-3098,2023-01-30,South,Furniture,Sofa,6,3575.27,335.04
+ORD-3953,2023-01-30,West,Stationery,Backpack,3,41.77,13.23
+ORD-3026,2023-01-30,North,Clothing,Sneakers,2,174.21,60.49
+ORD-2939,2023-01-30,South,Groceries,Beverages,8,254.96,81.36
+ORD-1890,2023-01-30,South,Groceries,Coffee,6,319.57,103.32
+ORD-3453,2023-01-31,East,Stationery,Desk Organizer,12,139.53,44.72
+ORD-2421,2023-01-31,Central,Stationery,Desk Organizer,7,100.05,12.9
+ORD-1659,2023-01-31,Central,Furniture,Bookshelf,6,2713.43,647.29
+ORD-2570,2023-01-31,West,Furniture,Desk,4,3019.09,194.17
+ORD-3456,2023-01-31,Central,Stationery,Backpack,12,170.63,51.32
+ORD-1121,2023-01-31,South,Furniture,Bookshelf,5,894.81,46.45
+ORD-3638,2023-01-31,South,Groceries,Coffee,13,245.22,78.38
+ORD-2880,2023-01-31,Central,Furniture,Office Chair,2,265.8,27.02
+ORD-2224,2023-02-01,East,Groceries,Spices,2,62.16,3.73
+ORD-3349,2023-02-01,South,Electronics,Tablet,12,5438.38,1414.85
+ORD-3014,2023-02-01,West,Furniture,Dining Table,3,334.98,61.6
+ORD-2310,2023-02-01,East,Clothing,Sneakers,12,799.73,187.55
+ORD-2201,2023-02-01,East,Furniture,Desk,4,1087.11,364.56
+ORD-2451,2023-02-02,Central,Stationery,Notebook,1,24.13,5.19
+ORD-2347,2023-02-02,West,Clothing,Sneakers,9,511.74,111.64
+ORD-3481,2023-02-02,East,Groceries,Coffee,14,320.61,36.03
+ORD-3399,2023-02-02,Central,Furniture,Sofa,9,4461.87,1299.13
+ORD-1844,2023-02-03,West,Clothing,Jacket,5,447.09,24.97
+ORD-3331,2023-02-03,West,Groceries,Spices,13,357.71,122.98
+ORD-3506,2023-02-04,West,Clothing,T-Shirt,2,218.52,59.0
+ORD-3223,2023-02-04,West,Electronics,Smart Watch,8,8224.11,1794.33
+ORD-1832,2023-02-04,North,Groceries,Beverages,6,258.75,43.8
+ORD-3175,2023-02-04,Central,Electronics,Smart Watch,5,789.99,223.2
+ORD-2231,2023-02-04,North,Electronics,Tablet,14,7067.41,2295.26
+ORD-1167,2023-02-05,Central,Electronics,Smart Watch,3,1587.99,475.7
+ORD-2395,2023-02-05,East,Clothing,Cap,4,281.85,35.85
+ORD-3905,2023-02-05,South,Furniture,Dining Table,9,1778.21,184.42
+ORD-2922,2023-02-05,South,Stationery,Pen Set,8,367.37,21.64
+ORD-1999,2023-02-05,East,Clothing,T-Shirt,8,121.82,34.69
+ORD-3089,2023-02-06,Central,Clothing,Sneakers,5,435.34,103.79
+ORD-1460,2023-02-06,South,Clothing,Jeans,3,234.14,56.16
+ORD-3414,2023-02-06,East,Clothing,Jacket,2,238.6,23.03
+ORD-3336,2023-02-06,West,Electronics,Laptop,7,860.2,58.81
+ORD-3343,2023-02-06,South,Clothing,T-Shirt,14,1272.96,209.75
+ORD-2584,2023-02-07,North,Groceries,Snacks,9,112.51,34.08
+ORD-2039,2023-02-08,West,Clothing,Sneakers,9,984.73,190.19
+ORD-3263,2023-02-08,Central,Stationery,Notebook,1,16.21,4.29
+ORD-3523,2023-02-09,South,Furniture,Office Chair,7,1415.06,456.98
+ORD-3547,2023-02-09,Central,Clothing,Jeans,14,1601.52,320.31
+ORD-3424,2023-02-09,Central,Furniture,Sofa,4,844.2,138.44
+ORD-1925,2023-02-09,Central,Clothing,Cap,13,522.6,114.68
+ORD-1369,2023-02-09,West,Furniture,Bookshelf,5,3044.07,482.25
+ORD-1791,2023-02-10,East,Stationery,Sticky Notes,1,42.28,7.38
+ORD-3954,2023-02-10,North,Furniture,Bookshelf,4,570.1,117.85
+ORD-1551,2023-02-11,East,Groceries,Coffee,1,46.18,14.32
+ORD-3626,2023-02-11,East,Furniture,Desk,12,6993.58,1201.59
+ORD-3133,2023-02-11,Central,Electronics,Smartphone,9,5539.91,802.47
+ORD-3177,2023-02-11,West,Stationery,Sticky Notes,11,408.67,46.62
+ORD-2963,2023-02-11,Central,Stationery,Backpack,3,142.43,48.7
+ORD-2915,2023-02-12,North,Stationery,Desk Organizer,14,344.22,31.18
+ORD-1705,2023-02-12,South,Furniture,Desk,14,3052.25,234.12
+ORD-3876,2023-02-12,South,Groceries,Coffee,11,607.47,150.08
+ORD-3529,2023-02-12,North,Furniture,Desk,11,8762.94,2227.23
+ORD-3913,2023-02-13,West,Groceries,Coffee,10,192.72,24.99
+ORD-2608,2023-02-13,East,Furniture,Bookshelf,14,7681.6,2326.69
+ORD-2075,2023-02-13,North,Clothing,Jacket,1,39.62,3.81
+ORD-3333,2023-02-13,South,Stationery,Notebook,8,209.54,11.51
+ORD-3051,2023-02-13,North,Groceries,Spices,14,152.05,10.44
+ORD-3670,2023-02-13,South,Furniture,Dining Table,13,3649.3,1021.39
+ORD-2813,2023-02-13,Central,Furniture,Office Chair,5,2919.2,826.07
+ORD-2361,2023-02-13,North,Electronics,Smartphone,13,8380.81,2829.96
+ORD-1889,2023-02-14,East,Stationery,Backpack,11,249.29,65.87
+ORD-1668,2023-02-14,West,Clothing,Jacket,14,1153.24,392.89
+ORD-2829,2023-02-15,West,Electronics,Smart Watch,12,10886.21,1622.98
+ORD-3299,2023-02-15,Central,Electronics,Laptop,14,5086.3,944.04
+ORD-1321,2023-02-15,South,Electronics,Smartphone,2,1823.93,562.49
+ORD-1755,2023-02-15,South,Electronics,Headphones,7,602.32,88.07
+ORD-2602,2023-02-16,West,Electronics,Smart Watch,5,1550.43,538.84
+ORD-1601,2023-02-16,South,Furniture,Dining Table,14,1494.58,412.29
+ORD-2029,2023-02-16,South,Groceries,Snacks,12,589.06,202.23
+ORD-1951,2023-02-16,West,Groceries,Cereal,10,456.33,115.71
+ORD-1555,2023-02-16,East,Clothing,Sneakers,6,436.99,96.47
+ORD-1205,2023-02-16,East,Groceries,Beverages,7,174.46,10.09
+ORD-2483,2023-02-16,North,Clothing,Jacket,12,1358.5,402.21
+ORD-3965,2023-02-16,East,Furniture,Desk,12,9281.43,2785.01
+ORD-3906,2023-02-17,Central,Groceries,Spices,14,516.13,75.66
+ORD-2973,2023-02-17,South,Electronics,Smart Watch,11,9291.12,2945.72
+ORD-3511,2023-02-18,North,Groceries,Snacks,6,174.24,28.71
+ORD-1207,2023-02-18,Central,Furniture,Dining Table,4,478.58,128.67
+ORD-3705,2023-02-18,East,Stationery,Desk Organizer,13,479.56,78.56
+ORD-1483,2023-02-19,South,Clothing,Jeans,4,317.04,108.83
+ORD-2312,2023-02-19,East,Clothing,Jacket,12,341.25,29.56
+ORD-1057,2023-02-20,Central,Stationery,Desk Organizer,14,56.6,11.29
+ORD-2775,2023-02-20,East,Furniture,Desk,4,947.03,286.35
+ORD-1684,2023-02-20,Central,Clothing,Jeans,1,98.86,25.69
+ORD-1523,2023-02-20,South,Clothing,Jeans,8,620.48,110.91
+ORD-1063,2023-02-20,East,Stationery,Sticky Notes,2,49.31,5.52
+ORD-2598,2023-02-21,West,Stationery,Sticky Notes,13,261.63,86.75
+ORD-2736,2023-02-21,West,Furniture,Sofa,14,9865.64,1091.97
+ORD-2051,2023-02-21,North,Furniture,Office Chair,2,456.69,97.11
+ORD-3684,2023-02-21,North,Groceries,Cereal,3,173.3,24.07
+ORD-2359,2023-02-21,West,Electronics,Headphones,10,6895.62,1561.82
+ORD-3035,2023-02-22,North,Electronics,Tablet,13,6481.03,2071.32
+ORD-2857,2023-02-22,West,Electronics,Tablet,10,11855.39,1473.45
+ORD-3044,2023-02-22,West,Stationery,Backpack,9,47.61,6.54
+ORD-3748,2023-02-22,South,Stationery,Desk Organizer,12,335.45,73.66
+ORD-3577,2023-02-22,East,Electronics,Smart Watch,1,1119.89,108.14
+ORD-2904,2023-02-22,East,Stationery,Pen Set,9,383.74,69.41
+ORD-1706,2023-02-22,West,Furniture,Dining Table,2,277.02,63.0
+ORD-1278,2023-02-22,South,Stationery,Sticky Notes,6,156.99,26.89
+ORD-3569,2023-02-23,East,Electronics,Laptop,7,1789.45,324.77
+ORD-3735,2023-02-24,West,Clothing,Jeans,4,85.07,11.29
+ORD-3737,2023-02-24,North,Furniture,Desk,13,4731.54,989.37
+ORD-3592,2023-02-24,North,Electronics,Smart Watch,10,11398.4,2249.92
+ORD-3171,2023-02-24,North,Clothing,T-Shirt,6,440.01,94.89
+ORD-2662,2023-02-24,East,Groceries,Cereal,9,168.48,57.1
+ORD-3517,2023-02-25,East,Stationery,Backpack,6,30.65,8.1
+ORD-3163,2023-02-25,West,Clothing,T-Shirt,3,127.03,40.65
+ORD-2663,2023-02-26,North,Clothing,Sneakers,8,552.39,53.97
+ORD-2695,2023-02-26,North,Stationery,Pen Set,9,333.89,109.38
+ORD-2386,2023-02-28,East,Furniture,Dining Table,10,6330.55,2092.39
+ORD-1892,2023-03-01,East,Groceries,Coffee,3,60.71,8.2
+ORD-3656,2023-03-01,East,Furniture,Bookshelf,13,8386.87,424.96
+ORD-3917,2023-03-01,East,Clothing,Jeans,7,355.04,78.92
+ORD-3584,2023-03-01,Central,Stationery,Backpack,8,148.29,42.19
+ORD-1103,2023-03-02,East,Furniture,Office Chair,7,822.82,66.59
+ORD-3596,2023-03-02,North,Furniture,Sofa,5,1713.02,249.59
+ORD-1830,2023-03-02,Central,Clothing,Sneakers,2,212.37,27.76
+ORD-3812,2023-03-02,South,Groceries,Snacks,9,205.72,59.89
+ORD-2530,2023-03-03,West,Furniture,Desk,6,3928.67,700.52
+ORD-3066,2023-03-03,East,Groceries,Coffee,13,672.27,86.19
+ORD-2393,2023-03-04,North,Stationery,Notebook,4,145.28,17.11
+ORD-1537,2023-03-04,North,Furniture,Office Chair,14,7141.07,482.29
+ORD-2732,2023-03-04,West,Groceries,Spices,8,103.1,6.56
+ORD-3439,2023-03-04,East,Clothing,Cap,1,108.03,19.89
+ORD-3616,2023-03-04,Central,Clothing,Sneakers,1,58.48,14.68
+ORD-1132,2023-03-05,Central,Electronics,Tablet,2,1684.22,466.73
+ORD-3843,2023-03-05,North,Furniture,Dining Table,5,797.3,143.62
+ORD-3099,2023-03-05,West,Stationery,Notebook,14,437.78,74.59
+ORD-1462,2023-03-05,East,Clothing,Cap,11,903.64,106.07
+ORD-3957,2023-03-05,East,Groceries,Beverages,10,342.18,99.94
+ORD-1358,2023-03-05,West,Electronics,Smart Watch,6,3538.76,1004.06
+ORD-2391,2023-03-06,Central,Stationery,Notebook,12,40.57,9.53
+ORD-1497,2023-03-06,West,Furniture,Bookshelf,1,717.26,117.0
+ORD-2860,2023-03-06,South,Groceries,Beverages,5,63.1,20.84
+ORD-2476,2023-03-06,Central,Clothing,T-Shirt,2,162.95,31.41
+ORD-1702,2023-03-06,Central,Electronics,Tablet,1,365.22,81.79
+ORD-3042,2023-03-07,West,Electronics,Laptop,5,3152.28,669.3
+ORD-3778,2023-03-07,West,Stationery,Notebook,11,319.54,46.49
+ORD-2567,2023-03-07,Central,Furniture,Office Chair,3,343.05,56.13
+ORD-2234,2023-03-07,West,Clothing,Cap,5,543.96,96.09
+ORD-2124,2023-03-07,Central,Furniture,Dining Table,13,8807.45,615.21
+ORD-2284,2023-03-07,West,Furniture,Sofa,7,3612.41,226.71
+ORD-1216,2023-03-09,West,Stationery,Desk Organizer,12,350.7,75.66
+ORD-2554,2023-03-09,East,Clothing,Jeans,1,50.0,14.53
+ORD-2070,2023-03-09,North,Groceries,Beverages,14,675.36,54.1
+ORD-2463,2023-03-10,West,Groceries,Beverages,9,335.25,42.7
+ORD-1538,2023-03-10,South,Furniture,Office Chair,7,1032.47,260.4
+ORD-2773,2023-03-10,South,Stationery,Pen Set,4,90.68,14.91
+ORD-3402,2023-03-10,East,Stationery,Sticky Notes,13,328.21,61.89
+ORD-1330,2023-03-10,North,Groceries,Cereal,12,550.07,171.51
+ORD-1082,2023-03-10,West,Clothing,Jeans,8,486.57,109.9
+ORD-1617,2023-03-10,East,Clothing,T-Shirt,2,161.93,10.26
+ORD-3959,2023-03-10,North,Stationery,Sticky Notes,9,305.27,42.68
+ORD-1406,2023-03-10,West,Electronics,Smart Watch,2,542.9,91.17
+ORD-3677,2023-03-10,West,Groceries,Spices,8,276.96,59.33
+ORD-1313,2023-03-10,East,Electronics,Smartphone,9,7629.27,1850.25
+ORD-1047,2023-03-11,West,Clothing,Cap,12,1316.39,70.3
+ORD-3863,2023-03-11,West,Furniture,Bookshelf,8,3606.39,1055.93
+ORD-3527,2023-03-11,Central,Furniture,Desk,14,8039.39,1066.64
+ORD-3413,2023-03-11,North,Electronics,Smart Watch,9,6345.67,824.09
+ORD-2892,2023-03-11,East,Groceries,Beverages,13,73.7,11.62
+ORD-2797,2023-03-12,South,Electronics,Smartphone,14,16581.61,5590.83
+ORD-3950,2023-03-12,West,Groceries,Cereal,5,73.71,16.38
+ORD-3896,2023-03-12,Central,Stationery,Pen Set,11,244.89,64.68
+ORD-2517,2023-03-12,South,Furniture,Sofa,10,3335.08,422.0
+ORD-1535,2023-03-12,North,Stationery,Backpack,10,143.86,15.98
+ORD-2908,2023-03-12,East,Stationery,Desk Organizer,13,368.64,28.19
+ORD-3182,2023-03-12,Central,Groceries,Spices,12,522.09,31.37
+ORD-3924,2023-03-13,North,Stationery,Pen Set,13,463.62,132.23
+ORD-1410,2023-03-13,West,Groceries,Spices,14,269.73,20.76
+ORD-3174,2023-03-14,Central,Electronics,Laptop,13,7398.89,1101.65
+ORD-1386,2023-03-14,South,Groceries,Snacks,3,24.17,2.75
+ORD-3758,2023-03-14,South,Furniture,Dining Table,10,2957.67,979.52
+ORD-1136,2023-03-14,North,Furniture,Sofa,8,4181.8,1038.12
+ORD-1740,2023-03-14,East,Stationery,Backpack,6,115.65,33.81
+ORD-1593,2023-03-14,North,Stationery,Pen Set,4,36.78,11.63
+ORD-1505,2023-03-15,North,Stationery,Backpack,5,36.09,11.67
+ORD-2742,2023-03-15,Central,Groceries,Snacks,6,230.15,69.99
+ORD-3359,2023-03-15,Central,Stationery,Sticky Notes,7,128.38,18.09
+ORD-3417,2023-03-15,South,Furniture,Desk,7,2500.38,464.42
+ORD-2279,2023-03-15,West,Electronics,Tablet,12,9025.67,1881.11
+ORD-1503,2023-03-15,East,Furniture,Bookshelf,12,6901.19,1316.14
+ORD-1355,2023-03-15,Central,Clothing,T-Shirt,4,206.82,49.62
+ORD-1265,2023-03-16,East,Clothing,Sneakers,13,1495.81,109.28
+ORD-3118,2023-03-16,North,Groceries,Snacks,14,812.85,184.51
+ORD-2902,2023-03-16,East,Stationery,Sticky Notes,5,202.24,55.71
+ORD-2229,2023-03-16,West,Stationery,Pen Set,2,85.17,25.29
+ORD-2334,2023-03-17,North,Furniture,Desk,9,3868.82,781.26
+ORD-3718,2023-03-17,East,Groceries,Coffee,12,451.52,82.26
+ORD-1034,2023-03-17,South,Clothing,Cap,6,90.36,23.59
+ORD-2936,2023-03-18,East,Clothing,Cap,4,124.69,39.39
+ORD-2718,2023-03-18,East,Stationery,Pen Set,8,33.32,9.21
+ORD-3746,2023-03-18,South,Clothing,Sneakers,2,43.39,11.76
+ORD-2565,2023-03-18,South,Stationery,Pen Set,3,119.84,12.08
+ORD-3242,2023-03-19,East,Stationery,Backpack,4,119.18,22.75
+ORD-3589,2023-03-19,South,Furniture,Dining Table,6,1260.06,202.17
+ORD-1479,2023-03-19,East,Furniture,Dining Table,6,3698.1,1137.36
+ORD-2046,2023-03-19,South,Electronics,Smartphone,6,6635.03,1612.69
+ORD-3759,2023-03-20,East,Stationery,Pen Set,2,64.82,10.99
+ORD-2440,2023-03-21,East,Clothing,Jacket,12,218.71,32.95
+ORD-2477,2023-03-21,East,Furniture,Office Chair,12,5726.35,1472.32
+ORD-2966,2023-03-21,South,Clothing,T-Shirt,11,240.52,48.57
+ORD-2313,2023-03-22,East,Clothing,Cap,1,102.1,5.74
+ORD-2790,2023-03-22,East,Clothing,Sneakers,13,1061.0,156.36
+ORD-1552,2023-03-22,West,Stationery,Desk Organizer,6,94.61,7.68
+ORD-2168,2023-03-22,South,Electronics,Smartphone,13,11005.96,3079.87
+ORD-1937,2023-03-22,Central,Furniture,Bookshelf,7,4625.19,1375.55
+ORD-3040,2023-03-22,West,Clothing,Sneakers,1,16.64,4.57
+ORD-2428,2023-03-22,North,Electronics,Smartphone,7,8109.73,1651.39
+ORD-2107,2023-03-23,South,Electronics,Smartphone,13,15554.12,3224.91
+ORD-3464,2023-03-23,North,Furniture,Office Chair,2,1116.22,281.28
+ORD-3600,2023-03-24,East,Stationery,Pen Set,14,518.2,157.06
+ORD-1670,2023-03-24,South,Groceries,Beverages,7,306.8,51.11
+ORD-2514,2023-03-24,South,Furniture,Desk,12,6283.73,1360.32
+ORD-3880,2023-03-24,Central,Stationery,Pen Set,1,36.29,9.99
+ORD-3742,2023-03-24,Central,Stationery,Notebook,2,29.73,10.26
+ORD-3046,2023-03-24,Central,Stationery,Pen Set,10,404.14,21.18
+ORD-1243,2023-03-25,North,Electronics,Smart Watch,10,4396.11,1390.98
+ORD-3822,2023-03-25,East,Furniture,Sofa,11,3416.71,1007.51
+ORD-1955,2023-03-25,West,Clothing,Jeans,8,168.47,25.34
+ORD-1088,2023-03-25,North,Electronics,Smart Watch,6,6263.45,1059.75
+ORD-3307,2023-03-26,North,Stationery,Pen Set,1,9.18,3.18
+ORD-2374,2023-03-26,West,Electronics,Smartphone,8,4523.38,606.76
+ORD-2230,2023-03-28,Central,Electronics,Smart Watch,14,5761.66,700.7
+ORD-3841,2023-03-28,West,Clothing,Jeans,7,371.3,78.46
+ORD-2446,2023-03-28,Central,Electronics,Smart Watch,3,3535.88,287.13
+ORD-3096,2023-03-28,North,Groceries,Snacks,6,147.52,21.9
+ORD-2955,2023-03-29,East,Stationery,Sticky Notes,13,504.25,37.39
+ORD-3840,2023-03-29,Central,Groceries,Snacks,5,203.13,33.39
+ORD-3803,2023-03-29,Central,Electronics,Laptop,9,1753.15,210.69
+ORD-1463,2023-03-29,East,Clothing,Jeans,7,271.1,78.31
+ORD-2336,2023-03-30,West,Furniture,Bookshelf,12,5675.47,764.98
+ORD-2375,2023-03-30,South,Stationery,Pen Set,4,168.47,31.64
+ORD-1368,2023-03-30,South,Clothing,Sneakers,8,119.57,33.43
+ORD-1052,2023-03-31,South,Groceries,Snacks,12,520.79,74.4
+ORD-1464,2023-03-31,Central,Stationery,Notebook,7,81.13,11.82
+ORD-1539,2023-03-31,North,Groceries,Coffee,11,473.49,29.13
+ORD-1612,2023-04-01,West,Stationery,Pen Set,12,255.62,68.96
+ORD-2077,2023-04-01,East,Clothing,Sneakers,10,1024.49,83.06
+ORD-2442,2023-04-01,Central,Stationery,Pen Set,12,402.91,67.87
+ORD-3793,2023-04-01,Central,Clothing,Cap,9,997.1,147.88
+ORD-1352,2023-04-01,Central,Furniture,Bookshelf,13,6274.58,1992.26
+ORD-3235,2023-04-01,South,Stationery,Notebook,6,70.11,21.21
+ORD-3129,2023-04-02,Central,Groceries,Cereal,13,150.15,45.25
+ORD-1643,2023-04-02,West,Stationery,Pen Set,6,275.0,59.46
+ORD-1858,2023-04-02,Central,Stationery,Sticky Notes,12,503.29,144.18
+ORD-1842,2023-04-03,East,Furniture,Desk,13,6983.52,985.49
+ORD-1339,2023-04-03,North,Electronics,Headphones,12,5443.97,1713.59
+ORD-1856,2023-04-03,North,Groceries,Snacks,3,44.58,2.57
+ORD-3538,2023-04-03,South,Stationery,Backpack,3,121.04,28.11
+ORD-1365,2023-04-03,West,Furniture,Sofa,1,283.83,80.34
+ORD-3259,2023-04-03,North,Clothing,Jacket,7,96.0,15.1
+ORD-1988,2023-04-03,North,Furniture,Sofa,14,8985.99,1120.06
+ORD-3466,2023-04-04,Central,Groceries,Beverages,5,118.73,30.28
+ORD-3555,2023-04-04,West,Electronics,Tablet,5,2081.44,541.27
+ORD-3070,2023-04-04,West,Stationery,Sticky Notes,11,205.11,39.32
+ORD-3102,2023-04-05,South,Groceries,Cereal,11,194.64,43.3
+ORD-2053,2023-04-05,North,Electronics,Tablet,2,208.49,56.94
+ORD-3496,2023-04-05,North,Stationery,Sticky Notes,9,65.48,18.53
+ORD-2298,2023-04-05,Central,Electronics,Headphones,13,2476.79,407.17
+ORD-1041,2023-04-06,Central,Groceries,Coffee,7,382.48,113.96
+ORD-2629,2023-04-06,Central,Clothing,Jacket,2,46.89,10.34
+ORD-2379,2023-04-06,South,Clothing,Jeans,5,67.69,18.36
+ORD-3691,2023-04-06,West,Groceries,Coffee,4,196.9,51.5
+ORD-3310,2023-04-07,Central,Clothing,Sneakers,9,992.95,230.3
+ORD-1574,2023-04-07,South,Clothing,Jacket,1,117.32,28.61
+ORD-3364,2023-04-07,South,Electronics,Laptop,7,2409.64,173.92
+ORD-1108,2023-04-08,East,Stationery,Backpack,8,226.44,56.27
+ORD-1379,2023-04-08,North,Groceries,Coffee,13,189.05,54.91
+ORD-3513,2023-04-08,North,Furniture,Desk,7,1668.31,408.04
+ORD-3968,2023-04-08,East,Electronics,Laptop,9,4368.65,406.88
+ORD-2789,2023-04-09,North,Stationery,Pen Set,5,68.1,22.16
+ORD-2812,2023-04-09,South,Electronics,Tablet,14,10765.27,3354.43
+ORD-1534,2023-04-09,Central,Furniture,Desk,13,5475.69,1306.23
+ORD-1703,2023-04-09,Central,Clothing,T-Shirt,9,403.3,21.72
+ORD-2684,2023-04-10,West,Electronics,Smartphone,13,4454.77,472.56
+ORD-2250,2023-04-10,North,Furniture,Dining Table,10,6535.26,1216.58
+ORD-3785,2023-04-10,South,Furniture,Sofa,1,311.88,20.8
+ORD-1630,2023-04-11,Central,Furniture,Dining Table,10,5656.62,603.54
+ORD-2876,2023-04-11,East,Electronics,Laptop,3,2991.72,615.8
+ORD-3838,2023-04-11,West,Furniture,Bookshelf,9,575.61,158.68
+ORD-3657,2023-04-11,East,Electronics,Tablet,13,1582.45,296.75
+ORD-1174,2023-04-11,West,Furniture,Sofa,1,664.91,194.01
+ORD-3036,2023-04-11,North,Clothing,T-Shirt,13,205.04,35.94
+ORD-3898,2023-04-12,South,Groceries,Beverages,11,359.97,63.8
+ORD-2978,2023-04-12,North,Clothing,Cap,7,278.95,28.78
+ORD-1133,2023-04-12,North,Clothing,Jacket,8,582.4,65.87
+ORD-1432,2023-04-12,East,Stationery,Backpack,13,525.67,62.96
+ORD-1222,2023-04-12,South,Clothing,Jacket,5,445.64,120.08
+ORD-1000,2023-04-13,West,Stationery,Backpack,8,349.68,80.54
+ORD-2639,2023-04-13,East,Stationery,Sticky Notes,13,272.08,24.86
+ORD-2635,2023-04-13,North,Groceries,Snacks,3,68.87,11.55
+ORD-2583,2023-04-13,South,Clothing,Jacket,2,167.33,57.52
+ORD-2172,2023-04-13,South,Furniture,Desk,4,1340.54,461.7
+ORD-1382,2023-04-14,East,Groceries,Beverages,1,39.08,7.89
+ORD-1713,2023-04-14,South,Furniture,Desk,14,7890.67,2206.08
+ORD-1426,2023-04-14,East,Groceries,Coffee,13,646.61,121.69
+ORD-2012,2023-04-15,West,Stationery,Backpack,8,29.63,3.83
+ORD-1834,2023-04-15,South,Clothing,T-Shirt,1,24.29,3.63
+ORD-3274,2023-04-15,West,Groceries,Snacks,5,286.66,89.04
+ORD-2315,2023-04-15,East,Furniture,Sofa,3,1486.79,334.25
+ORD-2115,2023-04-16,North,Furniture,Sofa,14,7520.06,1718.79
+ORD-3396,2023-04-16,North,Groceries,Snacks,3,62.74,16.89
+ORD-3768,2023-04-16,North,Furniture,Desk,12,5607.13,1562.62
+ORD-2217,2023-04-16,South,Furniture,Dining Table,4,1100.07,245.74
+ORD-1808,2023-04-17,South,Electronics,Smartphone,7,6167.69,1116.71
+ORD-2914,2023-04-17,West,Stationery,Backpack,7,139.6,23.75
+ORD-3318,2023-04-17,East,Electronics,Smart Watch,1,999.74,280.54
+ORD-1529,2023-04-18,West,Furniture,Dining Table,5,594.95,52.26
+ORD-3949,2023-04-18,West,Clothing,Jeans,4,341.24,82.28
+ORD-1203,2023-04-19,West,Furniture,Dining Table,4,1542.99,118.16
+ORD-1044,2023-04-19,Central,Furniture,Desk,7,709.41,241.62
+ORD-2282,2023-04-19,Central,Electronics,Tablet,11,7909.3,1942.05
+ORD-3283,2023-04-20,North,Electronics,Tablet,7,6580.87,1114.52
+ORD-2036,2023-04-20,South,Furniture,Bookshelf,8,3982.27,532.53
+ORD-2309,2023-04-20,Central,Stationery,Pen Set,14,385.0,125.67
+ORD-1894,2023-04-21,South,Clothing,Cap,5,323.02,73.19
+ORD-1062,2023-04-21,North,Clothing,Sneakers,8,849.4,195.86
+ORD-3820,2023-04-21,West,Stationery,Pen Set,6,205.49,38.64
+ORD-3020,2023-04-21,Central,Groceries,Snacks,8,156.49,34.71
+ORD-2424,2023-04-22,West,Stationery,Pen Set,12,42.56,14.46
+ORD-2678,2023-04-22,South,Clothing,Cap,3,155.9,37.21
+ORD-1976,2023-04-22,South,Groceries,Spices,12,270.34,64.31
+ORD-3032,2023-04-22,West,Stationery,Desk Organizer,11,255.6,47.85
+ORD-1367,2023-04-22,West,Electronics,Laptop,7,8276.4,887.38
+ORD-1431,2023-04-22,East,Electronics,Headphones,12,2684.7,837.24
+ORD-2121,2023-04-23,West,Clothing,Jeans,8,525.72,32.39
+ORD-3485,2023-04-23,Central,Clothing,T-Shirt,3,273.83,73.84
+ORD-2327,2023-04-23,Central,Electronics,Tablet,2,1364.24,210.0
+ORD-1101,2023-04-23,East,Clothing,Jeans,7,634.08,81.59
+ORD-2469,2023-04-23,North,Clothing,Cap,9,436.35,41.35
+ORD-2026,2023-04-23,North,Stationery,Notebook,10,394.91,56.63
+ORD-1453,2023-04-23,Central,Groceries,Coffee,10,92.45,8.14
+ORD-1653,2023-04-25,North,Stationery,Notebook,4,88.84,16.88
+ORD-1970,2023-04-25,East,Electronics,Laptop,7,4753.4,1020.76
+ORD-1905,2023-04-25,West,Electronics,Smart Watch,4,785.2,98.49
+ORD-2671,2023-04-25,North,Stationery,Notebook,12,187.53,16.2
+ORD-1824,2023-04-25,Central,Clothing,Jacket,10,1113.9,292.68
+ORD-3314,2023-04-25,Central,Clothing,Jacket,2,146.31,43.34
+ORD-3279,2023-04-26,West,Clothing,Jeans,1,78.65,15.53
+ORD-3074,2023-04-26,Central,Groceries,Beverages,7,401.99,87.12
+ORD-2855,2023-04-26,Central,Electronics,Tablet,8,2337.53,506.24
+ORD-2698,2023-04-26,East,Clothing,Sneakers,5,433.55,84.3
+ORD-2173,2023-04-27,North,Furniture,Desk,6,2287.93,720.45
+ORD-1567,2023-04-27,South,Furniture,Sofa,2,160.08,13.99
+ORD-3550,2023-04-28,Central,Groceries,Coffee,2,45.87,8.71
+ORD-1940,2023-04-28,Central,Groceries,Beverages,5,190.39,16.36
+ORD-3933,2023-04-28,Central,Furniture,Sofa,5,1206.43,91.58
+ORD-1248,2023-04-28,West,Groceries,Coffee,8,102.74,15.8
+ORD-1739,2023-04-28,South,Clothing,Jacket,14,1034.69,247.05
+ORD-2733,2023-04-28,South,Electronics,Headphones,1,1007.48,337.61
+ORD-3764,2023-04-29,Central,Groceries,Beverages,5,205.62,51.46
+ORD-2293,2023-04-29,Central,Electronics,Smart Watch,5,4058.32,1008.61
+ORD-3524,2023-04-30,East,Electronics,Headphones,2,1678.23,321.85
+ORD-1116,2023-04-30,Central,Electronics,Laptop,4,2918.79,924.16
+ORD-2845,2023-04-30,East,Furniture,Dining Table,11,8065.04,2665.16
+ORD-2049,2023-04-30,North,Groceries,Cereal,5,39.61,6.94
+ORD-1903,2023-05-01,North,Groceries,Snacks,12,396.76,53.37
+ORD-1995,2023-05-01,Central,Stationery,Backpack,3,143.88,43.6
+ORD-3328,2023-05-01,East,Furniture,Bookshelf,2,927.63,248.68
+ORD-2430,2023-05-01,Central,Clothing,T-Shirt,1,66.05,18.22
+ORD-1741,2023-05-02,East,Furniture,Dining Table,12,4770.16,431.34
+ORD-3910,2023-05-02,North,Groceries,Cereal,5,91.19,27.88
+ORD-1742,2023-05-03,Central,Groceries,Snacks,9,293.46,63.96
+ORD-3576,2023-05-04,West,Clothing,Cap,12,768.04,263.01
+ORD-3166,2023-05-04,East,Stationery,Desk Organizer,7,84.03,18.11
+ORD-3598,2023-05-04,West,Stationery,Notebook,4,62.15,4.48
+ORD-2056,2023-05-05,Central,Groceries,Coffee,13,755.0,41.93
+ORD-3430,2023-05-05,East,Furniture,Sofa,3,385.11,68.46
+ORD-3347,2023-05-05,South,Stationery,Sticky Notes,7,222.23,42.67
+ORD-1252,2023-05-05,Central,Furniture,Dining Table,10,7673.8,2286.89
+ORD-2479,2023-05-06,North,Stationery,Pen Set,11,451.51,128.96
+ORD-3165,2023-05-06,South,Stationery,Notebook,10,243.99,23.25
+ORD-3586,2023-05-06,North,Groceries,Spices,6,211.4,70.22
+ORD-2271,2023-05-06,Central,Stationery,Backpack,7,339.92,31.31
+ORD-2522,2023-05-06,East,Clothing,T-Shirt,14,604.15,180.1
+ORD-2940,2023-05-06,East,Electronics,Smart Watch,11,2865.03,577.08
+ORD-1825,2023-05-07,Central,Stationery,Backpack,11,466.75,65.02
+ORD-1246,2023-05-07,North,Electronics,Smart Watch,5,4277.96,1226.47
+ORD-2276,2023-05-07,North,Groceries,Snacks,8,459.96,154.29
+ORD-2994,2023-05-07,Central,Furniture,Sofa,11,8777.49,1487.86
+ORD-2937,2023-05-08,North,Groceries,Beverages,2,91.0,7.69
+ORD-2151,2023-05-08,Central,Electronics,Smartphone,9,4215.34,675.93
+ORD-3441,2023-05-08,North,Clothing,Jacket,13,1531.54,164.64
+ORD-3126,2023-05-08,Central,Stationery,Pen Set,6,100.84,34.64
+ORD-1127,2023-05-10,West,Clothing,Jacket,3,172.67,41.71
+ORD-3443,2023-05-10,Central,Clothing,Jacket,3,106.38,22.17
+ORD-2898,2023-05-10,West,Clothing,Sneakers,9,990.46,260.15
+ORD-1506,2023-05-10,North,Groceries,Coffee,4,65.27,13.97
+ORD-2942,2023-05-11,Central,Electronics,Tablet,12,9952.98,1229.22
+ORD-2176,2023-05-11,West,Stationery,Sticky Notes,8,339.68,77.13
+ORD-2255,2023-05-11,West,Stationery,Desk Organizer,13,102.76,7.45
+ORD-2302,2023-05-11,North,Groceries,Snacks,1,13.56,3.67
+ORD-1793,2023-05-11,East,Groceries,Beverages,8,114.53,30.43
+ORD-1489,2023-05-12,West,Stationery,Pen Set,11,51.4,17.9
+ORD-2996,2023-05-12,South,Groceries,Beverages,1,17.17,1.6
+ORD-1236,2023-05-12,West,Groceries,Cereal,6,119.62,41.29
+ORD-2982,2023-05-12,West,Furniture,Sofa,2,1413.06,439.69
+ORD-1508,2023-05-12,South,Clothing,Sneakers,8,123.65,14.6
+ORD-1724,2023-05-13,East,Electronics,Tablet,3,3048.59,304.95
+ORD-2745,2023-05-13,East,Clothing,Jacket,10,1087.25,373.7
+ORD-1688,2023-05-13,East,Electronics,Smartphone,8,4599.01,688.01
+ORD-1629,2023-05-14,East,Groceries,Coffee,2,63.82,17.03
+ORD-1318,2023-05-14,East,Furniture,Office Chair,1,491.83,50.28
+ORD-2667,2023-05-14,Central,Furniture,Office Chair,14,4225.86,1018.42
+ORD-2120,2023-05-15,South,Furniture,Desk,14,5950.0,809.99
+ORD-2444,2023-05-15,East,Electronics,Tablet,13,2168.21,384.43
+ORD-1868,2023-05-15,Central,Clothing,Jacket,4,294.17,85.95
+ORD-3985,2023-05-15,East,Groceries,Cereal,2,55.75,11.97
+ORD-3324,2023-05-16,South,Clothing,Sneakers,11,866.4,97.93
+ORD-1833,2023-05-16,West,Stationery,Notebook,6,65.87,22.38
+ORD-3693,2023-05-16,East,Furniture,Sofa,4,1904.09,627.0
+ORD-2329,2023-05-16,Central,Stationery,Backpack,5,102.23,7.42
+ORD-2737,2023-05-17,South,Clothing,Jeans,5,459.73,134.2
+ORD-1292,2023-05-17,Central,Furniture,Sofa,5,2342.36,242.12
+ORD-1071,2023-05-17,East,Clothing,Cap,4,293.44,100.51
+ORD-2582,2023-05-17,East,Electronics,Tablet,12,5505.54,1908.13
+ORD-1859,2023-05-17,Central,Groceries,Coffee,12,583.8,201.86
+ORD-3929,2023-05-17,Central,Stationery,Sticky Notes,9,379.52,42.23
+ORD-1632,2023-05-17,West,Clothing,Sneakers,6,135.01,39.24
+ORD-2244,2023-05-18,West,Electronics,Headphones,12,6834.33,1528.23
+ORD-1061,2023-05-18,North,Furniture,Office Chair,12,1127.25,252.39
+ORD-2954,2023-05-18,Central,Stationery,Desk Organizer,6,266.59,40.78
+ORD-3508,2023-05-19,North,Clothing,Jacket,13,998.77,173.99
+ORD-2437,2023-05-19,South,Electronics,Smartphone,13,9163.73,2084.15
+ORD-3161,2023-05-19,North,Furniture,Office Chair,4,2102.01,700.85
+ORD-1340,2023-05-19,Central,Electronics,Smartphone,3,1183.76,323.08
+ORD-2945,2023-05-20,South,Electronics,Smartphone,4,3872.56,1005.68
+ORD-3936,2023-05-20,West,Stationery,Pen Set,13,261.12,40.31
+ORD-1272,2023-05-21,East,Electronics,Smart Watch,3,540.01,141.03
+ORD-3418,2023-05-22,North,Furniture,Dining Table,13,798.64,149.41
+ORD-3824,2023-05-22,North,Groceries,Spices,5,282.61,37.7
+ORD-2043,2023-05-22,North,Furniture,Sofa,3,1623.56,557.81
+ORD-3233,2023-05-22,South,Electronics,Tablet,13,15366.66,1148.11
+ORD-2286,2023-05-23,South,Clothing,Cap,11,1051.13,121.2
+ORD-3075,2023-05-23,West,Stationery,Sticky Notes,11,132.03,19.81
+ORD-2113,2023-05-23,Central,Groceries,Spices,12,665.21,177.43
+ORD-1389,2023-05-23,South,Furniture,Sofa,14,6886.15,794.47
+ORD-2344,2023-05-23,Central,Clothing,Sneakers,14,1123.66,195.83
+ORD-1449,2023-05-24,West,Groceries,Beverages,7,352.57,47.6
+ORD-1017,2023-05-24,North,Electronics,Smart Watch,11,3177.91,647.11
+ORD-2739,2023-05-25,East,Furniture,Office Chair,6,4713.57,1249.59
+ORD-3997,2023-05-25,East,Clothing,Jacket,4,117.36,29.8
+ORD-2360,2023-05-26,East,Stationery,Backpack,13,295.13,41.08
+ORD-1553,2023-05-26,South,Electronics,Headphones,12,2751.91,161.49
+ORD-3797,2023-05-26,East,Clothing,Sneakers,4,50.96,14.49
+ORD-3095,2023-05-26,Central,Groceries,Cereal,3,130.38,45.04
+ORD-2089,2023-05-26,North,Stationery,Desk Organizer,6,108.44,26.85
+ORD-3083,2023-05-27,East,Groceries,Beverages,7,293.33,31.57
+ORD-1018,2023-05-27,West,Groceries,Coffee,1,42.16,4.75
+ORD-1261,2023-05-27,East,Clothing,Cap,13,1179.66,69.79
+ORD-2658,2023-05-27,West,Furniture,Desk,11,2093.19,148.5
+ORD-3704,2023-05-27,South,Groceries,Beverages,6,274.07,73.84
+ORD-1458,2023-05-27,East,Stationery,Pen Set,14,528.71,123.55
+ORD-1416,2023-05-27,South,Clothing,T-Shirt,5,307.22,54.76
+ORD-1094,2023-05-27,Central,Clothing,Sneakers,13,1298.94,212.91
+ORD-3426,2023-05-27,South,Groceries,Beverages,1,24.63,5.97
+ORD-3316,2023-05-28,North,Groceries,Snacks,1,54.73,5.62
+ORD-1249,2023-05-28,East,Stationery,Pen Set,12,372.14,29.91
+ORD-1512,2023-05-28,North,Clothing,Jeans,10,129.55,27.13
+ORD-3552,2023-05-29,North,Electronics,Laptop,2,1375.7,235.81
+ORD-2198,2023-05-29,East,Groceries,Snacks,5,280.42,47.54
+ORD-1277,2023-05-29,West,Electronics,Smart Watch,5,2009.49,261.79
+ORD-1977,2023-05-30,East,Groceries,Spices,12,713.52,177.34
+ORD-3579,2023-05-30,North,Clothing,Sneakers,8,503.02,115.37
+ORD-3757,2023-05-30,North,Groceries,Snacks,7,132.35,32.77
+ORD-2606,2023-05-31,Central,Clothing,Jacket,13,792.56,218.26
+ORD-1311,2023-05-31,South,Clothing,T-Shirt,5,564.41,134.55
+ORD-3675,2023-05-31,West,Furniture,Sofa,7,5084.28,476.39
+ORD-3284,2023-05-31,South,Electronics,Headphones,6,2831.0,922.39
+ORD-3872,2023-05-31,Central,Furniture,Bookshelf,3,878.34,49.1
+ORD-3962,2023-06-01,North,Groceries,Snacks,1,40.84,2.32
+ORD-2181,2023-06-01,East,Stationery,Notebook,8,33.39,5.67
+ORD-3521,2023-06-01,East,Electronics,Smartphone,7,8380.77,1171.48
+ORD-3862,2023-06-01,East,Clothing,Jeans,6,155.1,14.21
+ORD-3534,2023-06-01,West,Electronics,Smart Watch,3,3126.81,1018.07
+ORD-1163,2023-06-01,North,Furniture,Bookshelf,5,3008.24,842.3
+ORD-1980,2023-06-01,West,Furniture,Office Chair,13,1803.26,362.42
+ORD-2227,2023-06-02,North,Electronics,Tablet,12,7149.49,1779.64
+ORD-2999,2023-06-02,South,Electronics,Smart Watch,14,13442.47,2688.43
+ORD-2575,2023-06-02,East,Groceries,Beverages,6,278.26,54.48
+ORD-2373,2023-06-02,North,Stationery,Desk Organizer,4,139.62,38.29
+ORD-2643,2023-06-02,East,Stationery,Backpack,12,585.06,95.97
+ORD-3119,2023-06-03,South,Clothing,Jacket,3,255.67,85.91
+ORD-1501,2023-06-03,East,Clothing,Cap,2,184.06,60.23
+ORD-1573,2023-06-03,East,Electronics,Tablet,6,4774.8,1571.87
+ORD-1470,2023-06-03,West,Electronics,Headphones,9,9652.61,3180.75
+ORD-2766,2023-06-03,East,Clothing,Cap,13,822.65,121.24
+ORD-3493,2023-06-03,South,Clothing,Jacket,12,1395.86,107.71
+ORD-1357,2023-06-04,South,Clothing,Cap,12,1040.22,100.76
+ORD-3668,2023-06-04,East,Furniture,Sofa,1,408.7,69.05
+ORD-2170,2023-06-04,South,Furniture,Sofa,6,3915.48,1185.39
+ORD-2576,2023-06-05,South,Groceries,Coffee,10,266.73,20.32
+ORD-2083,2023-06-05,East,Clothing,Sneakers,9,851.79,259.48
+ORD-1898,2023-06-05,North,Groceries,Beverages,5,267.46,68.46
+ORD-1160,2023-06-05,East,Furniture,Sofa,14,3664.38,931.98
+ORD-1548,2023-06-05,Central,Stationery,Pen Set,6,249.41,41.82
+ORD-2183,2023-06-05,South,Electronics,Tablet,7,2617.69,252.15
+ORD-2507,2023-06-07,East,Electronics,Smart Watch,9,1617.28,387.05
+ORD-2378,2023-06-07,South,Stationery,Backpack,11,152.31,43.76
+ORD-2568,2023-06-07,Central,Groceries,Cereal,2,54.13,15.11
+ORD-3620,2023-06-08,West,Electronics,Smartphone,9,8784.19,2717.8
+ORD-1154,2023-06-08,North,Clothing,Sneakers,2,166.87,48.28
+ORD-3038,2023-06-08,South,Stationery,Pen Set,7,75.87,23.15
+ORD-1962,2023-06-08,Central,Clothing,Jacket,8,753.73,127.51
+ORD-3549,2023-06-08,South,Clothing,T-Shirt,6,351.79,87.85
+ORD-1582,2023-06-08,Central,Electronics,Laptop,9,3583.31,1080.44
+ORD-1037,2023-06-09,East,Groceries,Cereal,2,100.27,29.69
+ORD-1020,2023-06-09,East,Electronics,Laptop,3,2593.2,791.65
+ORD-3625,2023-06-09,East,Clothing,Sneakers,13,326.57,50.51
+ORD-3346,2023-06-09,South,Stationery,Pen Set,9,222.78,25.91
+ORD-2400,2023-06-09,West,Stationery,Backpack,12,214.31,41.83
+ORD-2555,2023-06-09,Central,Electronics,Smartphone,9,2138.33,124.88
+ORD-1910,2023-06-09,South,Groceries,Cereal,8,249.71,31.83
+ORD-2027,2023-06-10,North,Furniture,Sofa,7,2869.07,951.31
+ORD-1172,2023-06-10,Central,Groceries,Cereal,2,47.58,7.32
+ORD-2552,2023-06-10,North,Clothing,Jacket,2,21.96,1.53
+ORD-3300,2023-06-10,South,Stationery,Backpack,14,117.45,35.56
+ORD-2208,2023-06-11,East,Electronics,Tablet,1,810.31,223.63
+ORD-3363,2023-06-11,Central,Furniture,Dining Table,10,7855.55,2645.4
+ORD-2106,2023-06-11,East,Electronics,Smartphone,7,2811.75,381.1
+ORD-2210,2023-06-11,West,Stationery,Sticky Notes,5,210.85,69.32
+ORD-3408,2023-06-12,West,Electronics,Tablet,4,750.16,147.76
+ORD-2687,2023-06-12,North,Groceries,Cereal,14,719.48,92.2
+ORD-2862,2023-06-12,South,Groceries,Spices,14,823.38,144.11
+ORD-3637,2023-06-12,Central,Electronics,Tablet,8,5894.74,617.23
+ORD-1300,2023-06-13,South,Stationery,Pen Set,4,91.94,5.63
+ORD-3202,2023-06-13,West,Furniture,Desk,10,2433.51,230.67
+ORD-3007,2023-06-13,South,Electronics,Laptop,1,1076.3,173.8
+ORD-2566,2023-06-13,West,Furniture,Desk,11,4922.9,1390.31
+ORD-2417,2023-06-14,North,Electronics,Tablet,14,16118.36,4809.09
+ORD-2843,2023-06-14,North,Clothing,Jeans,12,1150.69,297.2
+ORD-3878,2023-06-14,West,Furniture,Dining Table,6,862.36,93.15
+ORD-2318,2023-06-14,Central,Stationery,Sticky Notes,12,127.14,37.75
+ORD-2948,2023-06-15,North,Furniture,Office Chair,1,555.68,139.78
+ORD-1944,2023-06-15,Central,Clothing,Jeans,11,412.5,104.68
+ORD-1366,2023-06-15,South,Clothing,Sneakers,14,1034.28,245.33
+ORD-2645,2023-06-15,West,Stationery,Sticky Notes,7,332.19,25.0
+ORD-1570,2023-06-15,Central,Stationery,Backpack,10,78.51,17.7
+ORD-1569,2023-06-15,South,Groceries,Coffee,12,235.27,29.54
+ORD-3717,2023-06-15,Central,Groceries,Coffee,14,467.64,50.51
+ORD-3977,2023-06-15,Central,Stationery,Sticky Notes,11,210.84,56.01
+ORD-2529,2023-06-16,West,Groceries,Snacks,3,149.7,44.48
+ORD-2100,2023-06-16,East,Furniture,Office Chair,7,3528.07,949.72
+ORD-2703,2023-06-16,West,Electronics,Smart Watch,2,1215.11,148.59
+ORD-3557,2023-06-16,Central,Stationery,Backpack,14,509.57,143.36
+ORD-3989,2023-06-17,East,Groceries,Spices,2,100.51,25.39
+ORD-1038,2023-06-17,South,Clothing,Sneakers,13,156.06,11.14
+ORD-2594,2023-06-17,North,Furniture,Office Chair,6,1386.81,361.75
+ORD-1736,2023-06-17,West,Clothing,Jeans,10,405.96,54.72
+ORD-2353,2023-06-17,Central,Clothing,Cap,4,377.14,113.4
+ORD-1969,2023-06-17,South,Stationery,Desk Organizer,8,45.33,2.67
+ORD-3687,2023-06-17,East,Groceries,Snacks,7,248.53,29.54
+ORD-1787,2023-06-18,East,Clothing,T-Shirt,9,234.11,52.22
+ORD-3067,2023-06-18,East,Groceries,Spices,7,321.47,38.18
+ORD-3755,2023-06-18,Central,Groceries,Snacks,3,123.69,40.55
+ORD-2184,2023-06-18,West,Stationery,Pen Set,4,33.65,5.9
+ORD-2868,2023-06-18,West,Furniture,Sofa,4,3185.05,571.97
+ORD-2055,2023-06-18,East,Stationery,Sticky Notes,4,182.39,52.02
+ORD-2544,2023-06-18,Central,Stationery,Backpack,5,192.57,51.74
+ORD-2348,2023-06-19,Central,Furniture,Dining Table,8,3908.98,233.54
+ORD-1419,2023-06-20,East,Stationery,Backpack,12,39.05,1.97
+ORD-1481,2023-06-21,North,Clothing,Jacket,10,892.42,168.02
+ORD-1597,2023-06-21,East,Clothing,Jacket,2,23.72,7.02
+ORD-1447,2023-06-21,South,Clothing,Jacket,2,117.37,34.96
+ORD-3712,2023-06-21,East,Clothing,Jeans,13,1526.61,259.73
+ORD-2436,2023-06-22,West,Electronics,Headphones,9,8245.39,840.52
+ORD-1947,2023-06-22,West,Clothing,Cap,10,364.08,120.14
+ORD-3979,2023-06-22,West,Stationery,Desk Organizer,1,23.02,1.16
+ORD-2466,2023-06-22,Central,Electronics,Smart Watch,14,16446.8,2816.64
+ORD-1187,2023-06-22,East,Stationery,Desk Organizer,1,33.97,9.87
+ORD-3473,2023-06-22,West,Electronics,Laptop,7,3288.64,937.52
+ORD-1788,2023-06-22,North,Furniture,Bookshelf,5,462.23,26.42
+ORD-2610,2023-06-22,North,Clothing,Sneakers,5,363.75,76.91
+ORD-3201,2023-06-23,Central,Electronics,Smartphone,6,2542.92,472.73
+ORD-3909,2023-06-23,East,Furniture,Bookshelf,10,1887.04,261.64
+ORD-1242,2023-06-23,Central,Electronics,Smart Watch,2,735.0,168.24
+ORD-1273,2023-06-24,Central,Stationery,Backpack,13,615.77,80.48
+ORD-3072,2023-06-24,South,Electronics,Headphones,9,9432.53,2176.94
+ORD-2076,2023-06-24,West,Stationery,Sticky Notes,1,6.86,1.2
+ORD-2920,2023-06-25,West,Clothing,Jeans,6,471.86,159.43
+ORD-3574,2023-06-25,North,Furniture,Dining Table,9,3664.99,672.69
+ORD-3614,2023-06-25,South,Clothing,Jeans,11,263.6,53.78
+ORD-1874,2023-06-25,North,Furniture,Office Chair,3,2277.87,767.74
+ORD-2158,2023-06-25,Central,Furniture,Bookshelf,1,135.43,18.83
+ORD-3431,2023-06-26,Central,Furniture,Sofa,9,1011.59,215.19
+ORD-3740,2023-06-26,East,Furniture,Dining Table,3,838.1,168.25
+ORD-1682,2023-06-26,Central,Electronics,Smart Watch,11,7288.06,2074.03
+ORD-3864,2023-06-26,Central,Furniture,Bookshelf,3,1389.76,164.46
+ORD-1707,2023-06-27,South,Furniture,Desk,14,2845.94,203.54
+ORD-3982,2023-06-27,North,Furniture,Desk,12,3237.2,693.75
+ORD-2780,2023-06-27,Central,Clothing,T-Shirt,6,385.0,61.11
+ORD-3228,2023-06-27,West,Furniture,Bookshelf,14,10953.86,2938.64
+ORD-1087,2023-06-28,North,Groceries,Spices,8,136.84,27.99
+ORD-3819,2023-06-28,East,Clothing,Cap,11,410.15,141.94
+ORD-3149,2023-06-28,Central,Furniture,Office Chair,11,3282.51,363.94
+ORD-2836,2023-06-28,Central,Stationery,Notebook,1,14.04,3.55
+ORD-2515,2023-06-29,West,Electronics,Smartphone,11,1154.12,177.31
+ORD-1378,2023-06-29,South,Groceries,Spices,7,392.43,113.33
+ORD-1036,2023-06-29,South,Furniture,Bookshelf,10,4591.39,1530.2
+ORD-1525,2023-06-29,Central,Electronics,Tablet,2,747.79,165.47
+ORD-2044,2023-06-29,North,Furniture,Office Chair,1,184.42,27.91
+ORD-2578,2023-06-29,Central,Stationery,Backpack,9,94.83,20.32
+ORD-2520,2023-06-29,North,Furniture,Desk,3,2331.91,495.37
+ORD-1738,2023-06-29,South,Electronics,Headphones,8,8625.16,1050.35
+ORD-2299,2023-06-29,East,Clothing,Cap,8,666.95,111.56
+ORD-3595,2023-06-30,South,Furniture,Sofa,12,9123.12,848.96
+ORD-3553,2023-06-30,South,Furniture,Sofa,11,2105.96,184.56
+ORD-2756,2023-06-30,West,Stationery,Sticky Notes,10,398.77,22.54
+ORD-3255,2023-06-30,West,Stationery,Backpack,4,132.57,17.69
+ORD-3887,2023-06-30,Central,Electronics,Smartphone,13,2838.35,910.5
+ORD-1971,2023-06-30,Central,Electronics,Headphones,8,4027.16,228.63
+ORD-2833,2023-07-01,West,Clothing,Sneakers,1,61.38,19.82
+ORD-1208,2023-07-01,West,Groceries,Cereal,9,79.13,10.66
+ORD-3433,2023-07-01,South,Groceries,Coffee,3,48.26,4.01
+ORD-3974,2023-07-02,West,Electronics,Smartphone,11,3960.99,577.31
+ORD-3412,2023-07-02,West,Furniture,Bookshelf,13,3537.24,178.62
+ORD-1476,2023-07-02,North,Clothing,Sneakers,7,765.5,57.2
+ORD-3971,2023-07-02,North,Stationery,Backpack,3,90.43,16.64
+ORD-2220,2023-07-02,Central,Stationery,Sticky Notes,10,399.87,75.39
+ORD-3948,2023-07-02,South,Clothing,Sneakers,6,98.08,25.36
+ORD-3870,2023-07-02,North,Stationery,Sticky Notes,3,92.69,29.63
+ORD-1184,2023-07-02,Central,Furniture,Sofa,2,1211.29,227.52
+ORD-3866,2023-07-02,South,Stationery,Pen Set,6,247.42,81.34
+ORD-3999,2023-07-03,East,Furniture,Sofa,6,4234.2,1134.82
+ORD-1150,2023-07-03,East,Furniture,Sofa,6,493.08,124.27
+ORD-3720,2023-07-04,North,Stationery,Notebook,13,185.43,18.42
+ORD-1883,2023-07-04,South,Groceries,Spices,14,521.11,151.79
+ORD-2252,2023-07-04,South,Furniture,Office Chair,11,2530.25,203.09
+ORD-2804,2023-07-04,South,Groceries,Cereal,8,317.28,42.45
+ORD-3222,2023-07-05,Central,Clothing,Sneakers,5,71.48,19.15
+ORD-2084,2023-07-05,South,Groceries,Snacks,13,233.36,54.52
+ORD-2858,2023-07-05,Central,Stationery,Backpack,7,254.88,51.57
+ORD-1384,2023-07-05,West,Clothing,Jacket,12,1221.63,197.6
+ORD-3710,2023-07-06,South,Stationery,Desk Organizer,6,233.57,77.09
+ORD-1400,2023-07-06,West,Groceries,Spices,10,177.26,47.76
+ORD-2470,2023-07-06,Central,Groceries,Cereal,6,43.28,7.69
+ORD-2411,2023-07-06,West,Furniture,Desk,7,4277.24,1402.16
+ORD-3848,2023-07-07,North,Stationery,Desk Organizer,1,44.59,12.78
+ORD-1701,2023-07-07,Central,Groceries,Snacks,7,246.96,34.83
+ORD-3198,2023-07-07,Central,Groceries,Spices,10,531.23,123.88
+ORD-1327,2023-07-07,South,Groceries,Snacks,12,390.05,89.58
+ORD-1987,2023-07-07,Central,Furniture,Desk,12,1747.2,425.59
+ORD-3698,2023-07-07,South,Clothing,Cap,7,282.93,63.18
+ORD-1371,2023-07-07,South,Groceries,Cereal,7,85.69,8.53
+ORD-1247,2023-07-07,West,Furniture,Bookshelf,3,2214.93,357.38
+ORD-3250,2023-07-07,West,Furniture,Office Chair,9,558.17,29.79
+ORD-2420,2023-07-07,North,Clothing,Jeans,7,792.03,106.64
+ORD-3303,2023-07-08,Central,Electronics,Headphones,4,3555.81,1223.3
+ORD-2034,2023-07-08,West,Furniture,Dining Table,14,10509.77,695.65
+ORD-2251,2023-07-09,North,Clothing,Jeans,3,220.97,52.92
+ORD-2741,2023-07-10,West,Clothing,Sneakers,13,741.05,93.51
+ORD-1026,2023-07-10,Central,Stationery,Notebook,3,89.38,7.07
+ORD-3617,2023-07-10,East,Clothing,T-Shirt,11,319.88,31.72
+ORD-2150,2023-07-10,West,Stationery,Pen Set,10,472.73,54.3
+ORD-2345,2023-07-11,Central,Furniture,Desk,11,5799.51,1828.73
+ORD-1310,2023-07-12,Central,Clothing,Cap,14,342.84,49.0
+ORD-2404,2023-07-12,North,Groceries,Beverages,3,45.81,8.78
+ORD-1994,2023-07-12,South,Electronics,Tablet,14,5674.71,1085.44
+ORD-2704,2023-07-12,South,Stationery,Sticky Notes,13,307.3,78.07
+ORD-3180,2023-07-12,East,Clothing,Sneakers,7,543.75,154.96
+ORD-2139,2023-07-12,North,Electronics,Headphones,12,4628.01,1543.7
+ORD-1090,2023-07-13,West,Electronics,Smartphone,14,9895.16,1602.94
+ORD-1135,2023-07-13,South,Furniture,Desk,2,1112.17,254.06
+ORD-2895,2023-07-14,South,Furniture,Dining Table,10,4481.44,446.1
+ORD-2569,2023-07-14,North,Electronics,Smart Watch,13,14642.48,1651.88
+ORD-1818,2023-07-14,North,Electronics,Laptop,9,7580.28,1998.33
+ORD-2998,2023-07-15,South,Electronics,Smart Watch,6,3470.18,994.01
+ORD-2212,2023-07-15,West,Stationery,Desk Organizer,5,212.19,68.52
+ORD-2192,2023-07-15,South,Electronics,Laptop,13,7793.43,1536.13
+ORD-3164,2023-07-16,Central,Stationery,Notebook,13,241.09,64.68
+ORD-3580,2023-07-16,Central,Stationery,Notebook,12,358.58,29.93
+ORD-2289,2023-07-16,South,Clothing,Sneakers,14,254.23,54.06
+ORD-2295,2023-07-16,North,Stationery,Desk Organizer,7,222.72,46.62
+ORD-2728,2023-07-17,East,Clothing,Jacket,11,876.96,180.46
+ORD-3238,2023-07-17,West,Groceries,Cereal,5,271.42,83.67
+ORD-2381,2023-07-17,Central,Clothing,Cap,1,90.65,12.93
+ORD-1214,2023-07-17,South,Electronics,Smartphone,5,1189.37,223.66
+ORD-3697,2023-07-17,North,Clothing,Jeans,5,457.28,39.98
+ORD-1550,2023-07-17,East,Stationery,Sticky Notes,1,7.29,0.72
+ORD-3140,2023-07-17,North,Stationery,Pen Set,9,341.13,68.82
+ORD-2236,2023-07-17,North,Stationery,Desk Organizer,13,389.02,66.31
+ORD-2886,2023-07-18,East,Clothing,T-Shirt,8,390.3,82.11
+ORD-1130,2023-07-18,East,Stationery,Desk Organizer,5,15.29,3.51
+ORD-3005,2023-07-18,West,Clothing,Jacket,12,942.7,206.85
+ORD-2882,2023-07-18,Central,Electronics,Laptop,13,7911.37,2436.28
+ORD-3525,2023-07-19,West,Electronics,Tablet,10,9797.83,2835.54
+ORD-3945,2023-07-19,West,Electronics,Headphones,10,11079.09,855.33
+ORD-2958,2023-07-19,South,Stationery,Pen Set,13,556.73,93.11
+ORD-1433,2023-07-19,South,Furniture,Bookshelf,10,2656.05,910.07
+ORD-2159,2023-07-19,East,Stationery,Pen Set,11,296.78,61.95
+ORD-1401,2023-07-20,Central,Furniture,Sofa,3,882.82,55.54
+ORD-2449,2023-07-20,West,Stationery,Backpack,14,454.47,32.76
+ORD-3883,2023-07-20,South,Groceries,Snacks,10,363.11,99.41
+ORD-2355,2023-07-20,West,Furniture,Bookshelf,7,644.79,36.56
+ORD-1264,2023-07-20,North,Groceries,Beverages,2,40.84,2.34
+ORD-2760,2023-07-21,East,Electronics,Smart Watch,11,12729.26,807.88
+ORD-3769,2023-07-21,East,Furniture,Sofa,5,2874.91,504.02
+ORD-2887,2023-07-21,South,Stationery,Desk Organizer,7,158.19,44.18
+ORD-2153,2023-07-21,North,Stationery,Backpack,10,471.99,102.12
+ORD-2588,2023-07-21,South,Groceries,Spices,11,469.09,44.97
+ORD-2362,2023-07-22,North,Groceries,Spices,6,80.52,12.64
+ORD-2156,2023-07-22,Central,Furniture,Desk,4,2665.66,483.14
+ORD-3826,2023-07-22,North,Groceries,Coffee,7,315.11,104.76
+ORD-3248,2023-07-22,West,Electronics,Smart Watch,1,671.92,188.17
+ORD-3484,2023-07-22,South,Groceries,Snacks,13,432.31,48.86
+ORD-1778,2023-07-22,North,Stationery,Desk Organizer,8,246.18,85.37
+ORD-3034,2023-07-22,West,Clothing,T-Shirt,9,478.96,123.37
+ORD-1035,2023-07-23,South,Furniture,Dining Table,7,2827.01,893.35
+ORD-1147,2023-07-23,Central,Electronics,Laptop,8,7858.8,1028.91
+ORD-3186,2023-07-24,East,Stationery,Notebook,11,424.65,113.29
+ORD-2338,2023-07-24,West,Stationery,Desk Organizer,12,357.32,75.08
+ORD-1328,2023-07-24,West,Stationery,Backpack,6,21.24,3.67
+ORD-3488,2023-07-24,North,Electronics,Smart Watch,8,1551.4,291.7
+ORD-2968,2023-07-24,East,Clothing,T-Shirt,2,82.88,27.87
+ORD-1335,2023-07-25,East,Groceries,Beverages,13,550.47,151.97
+ORD-2243,2023-07-25,East,Clothing,Sneakers,1,27.59,6.76
+ORD-2637,2023-07-25,West,Clothing,Jeans,12,132.76,7.96
+ORD-1948,2023-07-25,North,Groceries,Beverages,13,159.43,28.94
+ORD-2326,2023-07-25,South,Clothing,Jacket,13,947.44,175.2
+ORD-1149,2023-07-25,West,Furniture,Sofa,5,2838.08,635.83
+ORD-1373,2023-07-25,East,Furniture,Bookshelf,11,6597.84,379.85
+ORD-2389,2023-07-26,South,Clothing,Sneakers,1,30.08,7.44
+ORD-2720,2023-07-26,West,Clothing,Jeans,2,202.51,53.8
+ORD-1434,2023-07-26,East,Furniture,Desk,11,4918.95,1209.5
+ORD-1965,2023-07-26,North,Clothing,Jacket,13,1162.6,300.63
+ORD-3645,2023-07-26,Central,Stationery,Pen Set,11,152.22,12.08
+ORD-2847,2023-07-26,North,Clothing,T-Shirt,9,864.17,145.75
+ORD-1059,2023-07-26,Central,Stationery,Pen Set,11,337.99,56.67
+ORD-2324,2023-07-26,West,Electronics,Headphones,10,2444.7,265.76
+ORD-1137,2023-07-27,West,Furniture,Desk,3,544.08,133.35
+ORD-2654,2023-07-27,West,Furniture,Desk,12,2052.17,125.53
+ORD-2905,2023-07-27,West,Furniture,Office Chair,6,3149.39,1097.24
+ORD-3925,2023-07-27,Central,Furniture,Bookshelf,13,7992.76,995.41
+ORD-1871,2023-07-27,North,Clothing,Cap,4,45.07,3.83
+ORD-3847,2023-07-28,West,Stationery,Pen Set,5,235.88,29.52
+ORD-3236,2023-07-28,East,Groceries,Snacks,12,367.73,25.1
+ORD-1083,2023-07-29,North,Electronics,Smart Watch,11,12363.7,1183.97
+ORD-3990,2023-07-29,North,Electronics,Smart Watch,8,8979.5,948.37
+ORD-2803,2023-07-29,West,Groceries,Beverages,6,201.35,63.25
+ORD-2770,2023-07-29,North,Furniture,Desk,6,4056.2,207.92
+ORD-3926,2023-07-30,West,Electronics,Tablet,14,7080.11,574.54
+ORD-3389,2023-07-30,South,Groceries,Cereal,13,569.28,110.5
+ORD-2461,2023-07-30,North,Clothing,Jeans,9,922.09,230.28
+ORD-1605,2023-07-30,East,Furniture,Bookshelf,14,2908.15,911.4
+ORD-3043,2023-07-30,East,Furniture,Dining Table,14,5737.68,1423.68
+ORD-1200,2023-07-30,Central,Furniture,Sofa,13,8287.45,419.05
+ORD-3390,2023-07-31,East,Furniture,Dining Table,13,4660.29,861.96
+ORD-3631,2023-07-31,North,Groceries,Cereal,5,210.77,17.74
+ORD-1521,2023-07-31,West,Stationery,Pen Set,12,113.18,8.03
+ORD-3722,2023-08-01,East,Groceries,Coffee,7,81.34,21.85
+ORD-3079,2023-08-01,West,Clothing,Jeans,13,1340.82,85.31
+ORD-3937,2023-08-01,Central,Electronics,Tablet,12,6193.01,1962.1
+ORD-3603,2023-08-01,North,Electronics,Headphones,9,5513.64,287.71
+ORD-3069,2023-08-01,North,Groceries,Spices,11,473.01,93.65
+ORD-3514,2023-08-02,North,Groceries,Spices,8,388.41,109.18
+ORD-1561,2023-08-02,South,Clothing,Jacket,13,1016.94,139.24
+ORD-3988,2023-08-03,South,Clothing,Jeans,9,920.08,203.72
+ORD-1698,2023-08-03,West,Electronics,Headphones,9,2509.78,578.62
+ORD-1478,2023-08-03,Central,Electronics,Laptop,14,11244.97,3468.23
+ORD-2837,2023-08-03,East,Electronics,Laptop,3,971.68,102.12
+ORD-1267,2023-08-03,East,Stationery,Sticky Notes,7,138.72,33.9
+ORD-2435,2023-08-04,Central,Stationery,Desk Organizer,10,138.48,42.18
+ORD-1765,2023-08-04,North,Electronics,Smartphone,4,2321.17,328.28
+ORD-1913,2023-08-04,South,Clothing,Cap,13,620.55,126.26
+ORD-2844,2023-08-04,South,Electronics,Smartphone,6,3121.22,826.79
+ORD-3052,2023-08-04,South,Furniture,Dining Table,12,7688.79,1221.35
+ORD-3662,2023-08-04,South,Groceries,Cereal,11,303.41,49.07
+ORD-2235,2023-08-04,North,Stationery,Pen Set,1,10.43,3.21
+ORD-1055,2023-08-05,East,Clothing,T-Shirt,13,321.41,82.77
+ORD-2180,2023-08-05,North,Furniture,Sofa,6,1675.38,327.14
+ORD-3159,2023-08-05,Central,Furniture,Bookshelf,2,1357.19,468.17
+ORD-3428,2023-08-05,West,Groceries,Cereal,6,258.75,41.42
+ORD-1797,2023-08-06,South,Stationery,Sticky Notes,13,385.46,126.62
+ORD-2259,2023-08-06,East,Electronics,Tablet,13,10629.54,3382.17
+ORD-3796,2023-08-06,East,Furniture,Desk,6,2328.73,386.05
+ORD-3378,2023-08-06,West,Furniture,Office Chair,5,1818.17,404.14
+ORD-3463,2023-08-07,West,Clothing,Jacket,8,348.48,51.89
+ORD-3716,2023-08-07,North,Electronics,Tablet,5,1764.41,348.5
+ORD-3771,2023-08-07,Central,Electronics,Tablet,9,4588.55,826.53
+ORD-2951,2023-08-07,North,Stationery,Backpack,10,32.01,6.59
+ORD-3148,2023-08-07,Central,Furniture,Sofa,6,1611.42,339.85
+ORD-3975,2023-08-07,South,Stationery,Sticky Notes,12,252.75,58.78
+ORD-2062,2023-08-08,East,Furniture,Bookshelf,5,2138.05,494.14
+ORD-1025,2023-08-08,Central,Stationery,Backpack,12,579.48,177.26
+ORD-1435,2023-08-08,North,Clothing,Jacket,4,322.02,83.89
+ORD-2823,2023-08-08,Central,Furniture,Office Chair,10,3262.76,942.87
+ORD-1048,2023-08-08,South,Groceries,Cereal,8,296.68,48.2
+ORD-1345,2023-08-08,Central,Furniture,Office Chair,7,2663.78,739.15
+ORD-3512,2023-08-08,South,Electronics,Smartphone,3,551.26,95.54
+ORD-1209,2023-08-08,East,Groceries,Snacks,6,81.61,5.22
+ORD-3798,2023-08-09,Central,Groceries,Spices,6,288.0,79.17
+ORD-2431,2023-08-09,South,Clothing,Cap,13,1013.8,144.75
+ORD-1866,2023-08-09,West,Electronics,Smartphone,3,1815.23,276.29
+ORD-1648,2023-08-10,South,Electronics,Smartphone,13,9039.44,2739.89
+ORD-1288,2023-08-11,East,Stationery,Desk Organizer,13,560.66,68.73
+ORD-1190,2023-08-11,North,Electronics,Smartphone,2,183.36,35.48
+ORD-2131,2023-08-12,North,Groceries,Cereal,9,392.69,120.12
+ORD-3832,2023-08-12,North,Clothing,T-Shirt,2,101.52,21.56
+ORD-1413,2023-08-12,South,Stationery,Desk Organizer,14,212.97,67.26
+ORD-2272,2023-08-12,West,Clothing,Jeans,14,1657.88,253.29
+ORD-1122,2023-08-12,Central,Clothing,T-Shirt,9,717.67,58.92
+ORD-1073,2023-08-13,West,Electronics,Smart Watch,1,763.89,160.25
+ORD-3356,2023-08-13,North,Electronics,Laptop,9,9258.48,1529.37
+ORD-2532,2023-08-13,Central,Stationery,Sticky Notes,3,114.65,12.48
+ORD-2888,2023-08-13,West,Electronics,Tablet,12,5297.57,582.58
+ORD-1418,2023-08-13,East,Groceries,Coffee,12,397.68,54.22
+ORD-3763,2023-08-14,West,Electronics,Laptop,14,2287.84,131.49
+ORD-1024,2023-08-14,Central,Electronics,Smart Watch,1,298.67,30.8
+ORD-1924,2023-08-14,South,Groceries,Spices,8,211.63,69.58
+ORD-1192,2023-08-14,East,Furniture,Office Chair,8,1042.47,103.31
+ORD-2716,2023-08-15,Central,Groceries,Cereal,6,301.48,41.3
+ORD-3101,2023-08-15,East,Electronics,Smart Watch,10,5713.57,814.22
+ORD-3501,2023-08-15,East,Clothing,Sneakers,9,189.08,61.64
+ORD-1275,2023-08-15,West,Electronics,Smart Watch,7,6577.73,1626.05
+ORD-1370,2023-08-15,South,Groceries,Beverages,9,449.84,121.85
+ORD-1412,2023-08-16,West,Clothing,Cap,10,1101.88,169.65
+ORD-3943,2023-08-16,North,Groceries,Snacks,4,112.74,19.31
+ORD-2516,2023-08-16,East,Furniture,Bookshelf,14,9202.38,823.9
+ORD-2669,2023-08-16,West,Furniture,Office Chair,9,3616.91,925.25
+ORD-2439,2023-08-17,East,Furniture,Bookshelf,1,236.66,49.63
+ORD-1446,2023-08-17,West,Clothing,T-Shirt,6,245.02,59.59
+ORD-3157,2023-08-17,Central,Groceries,Snacks,7,203.33,33.65
+ORD-1050,2023-08-17,West,Clothing,Jacket,4,135.4,35.08
+ORD-3406,2023-08-17,East,Furniture,Sofa,3,186.62,24.99
+ORD-2854,2023-08-18,North,Clothing,Jacket,5,212.9,45.47
+ORD-3914,2023-08-18,East,Electronics,Laptop,13,5696.31,1158.89
+ORD-2679,2023-08-18,South,Furniture,Dining Table,11,5150.91,1332.85
+ORD-1973,2023-08-18,West,Electronics,Laptop,4,3697.64,478.18
+ORD-3267,2023-08-19,Central,Clothing,Sneakers,6,510.99,174.24
+ORD-3261,2023-08-19,East,Furniture,Bookshelf,8,1539.92,342.12
+ORD-3728,2023-08-19,Central,Electronics,Headphones,9,990.81,78.35
+ORD-3575,2023-08-19,South,Electronics,Smart Watch,13,12659.13,4093.61
+ORD-1920,2023-08-19,West,Electronics,Laptop,8,5824.12,1654.96
+ORD-1144,2023-08-19,North,Groceries,Snacks,7,134.38,19.83
+ORD-3833,2023-08-20,East,Furniture,Office Chair,10,6294.06,572.88
+ORD-2768,2023-08-20,West,Groceries,Beverages,5,287.02,40.76
+ORD-2859,2023-08-20,North,Furniture,Office Chair,11,8395.64,2087.78
+ORD-1884,2023-08-20,West,Groceries,Cereal,13,528.47,90.73
+ORD-2182,2023-08-20,West,Groceries,Cereal,14,498.67,83.64
+ORD-3541,2023-08-21,Central,Clothing,Cap,9,960.11,179.27
+ORD-1769,2023-08-21,West,Stationery,Sticky Notes,11,290.07,22.68
+ORD-2572,2023-08-21,Central,Stationery,Sticky Notes,3,35.68,10.43
+ORD-3065,2023-08-21,South,Electronics,Headphones,11,9080.77,2512.76
+ORD-3207,2023-08-21,Central,Groceries,Beverages,10,342.13,26.79
+ORD-2729,2023-08-21,Central,Electronics,Laptop,2,1341.32,427.03
+ORD-1194,2023-08-21,South,Stationery,Sticky Notes,14,473.75,48.9
+ORD-1362,2023-08-22,North,Electronics,Tablet,14,3126.05,992.73
+ORD-1599,2023-08-22,North,Clothing,Jeans,12,464.07,81.53
+ORD-1014,2023-08-22,West,Clothing,T-Shirt,4,463.48,65.01
+ORD-2248,2023-08-22,East,Furniture,Dining Table,3,934.57,80.0
+ORD-3091,2023-08-22,South,Groceries,Spices,11,194.26,47.0
+ORD-1354,2023-08-23,South,Clothing,Jacket,5,369.52,67.51
+ORD-3103,2023-08-23,Central,Clothing,Jacket,6,211.26,16.05
+ORD-3560,2023-08-23,Central,Furniture,Sofa,14,3665.38,882.5
+ORD-3781,2023-08-23,East,Electronics,Smartphone,13,11325.0,855.88
+ORD-3486,2023-08-23,South,Furniture,Bookshelf,4,1728.51,118.78
+ORD-3063,2023-08-23,East,Stationery,Notebook,10,403.18,128.53
+ORD-1343,2023-08-23,South,Electronics,Laptop,12,9453.93,1681.11
+ORD-2093,2023-08-24,West,Electronics,Smart Watch,7,7571.96,1107.83
+ORD-1131,2023-08-24,West,Groceries,Coffee,6,137.56,24.76
+ORD-2127,2023-08-24,South,Furniture,Sofa,2,808.38,157.07
+ORD-2749,2023-08-24,East,Clothing,Cap,14,830.77,216.16
+ORD-1649,2023-08-24,Central,Clothing,Jacket,1,72.57,24.67
+ORD-3108,2023-08-24,Central,Furniture,Bookshelf,4,1197.0,136.62
+ORD-1532,2023-08-25,Central,Electronics,Headphones,7,2199.32,483.03
+ORD-3799,2023-08-25,East,Clothing,Jeans,14,476.34,164.1
+ORD-1992,2023-08-25,South,Stationery,Pen Set,8,109.67,21.61
+ORD-2615,2023-08-26,East,Electronics,Tablet,7,8267.99,1628.53
+ORD-1219,2023-08-26,South,Furniture,Sofa,4,731.46,73.63
+ORD-2875,2023-08-27,East,Stationery,Notebook,7,225.83,78.38
+ORD-2573,2023-08-28,North,Clothing,Sneakers,3,280.09,79.8
+ORD-2579,2023-08-28,South,Furniture,Desk,2,922.98,126.17
+ORD-3566,2023-08-28,South,Stationery,Desk Organizer,4,31.98,6.27
+ORD-2238,2023-08-28,South,Electronics,Smart Watch,6,6476.51,571.26
+ORD-3983,2023-08-29,South,Furniture,Desk,5,1910.53,608.58
+ORD-2197,2023-08-29,Central,Electronics,Headphones,11,10805.45,648.52
+ORD-2959,2023-08-29,South,Furniture,Bookshelf,13,8091.65,733.17
+ORD-3345,2023-08-29,South,Groceries,Cereal,6,353.38,49.03
+ORD-2807,2023-08-29,West,Electronics,Laptop,3,3426.5,1192.58
+ORD-1564,2023-08-29,East,Electronics,Laptop,2,182.01,25.7
+ORD-2164,2023-08-30,South,Clothing,Sneakers,6,95.25,22.27
+ORD-1054,2023-08-30,East,Stationery,Sticky Notes,7,144.95,39.84
+ORD-3498,2023-08-30,East,Clothing,T-Shirt,7,129.88,9.93
+ORD-2372,2023-08-30,East,Clothing,Jeans,14,1635.68,127.34
+ORD-2709,2023-08-30,East,Clothing,Jeans,13,1411.09,486.16
+ORD-1183,2023-08-30,Central,Stationery,Sticky Notes,2,66.73,13.33
+ORD-1186,2023-08-30,South,Groceries,Spices,12,480.2,33.61
+ORD-3050,2023-08-31,North,Furniture,Desk,11,1044.55,312.13
+ORD-3243,2023-09-01,North,Furniture,Dining Table,14,9714.53,2645.83
+ORD-1102,2023-09-01,East,Electronics,Headphones,13,3292.03,572.28
+ORD-2020,2023-09-01,South,Electronics,Tablet,14,6374.25,1680.61
+ORD-2896,2023-09-02,Central,Groceries,Cereal,6,302.9,87.65
+ORD-2149,2023-09-02,North,Electronics,Smart Watch,10,6493.49,2156.08
+ORD-1967,2023-09-03,East,Clothing,Jeans,8,148.85,14.71
+ORD-2342,2023-09-03,East,Electronics,Smart Watch,1,1133.06,387.84
+ORD-1720,2023-09-03,North,Clothing,Sneakers,2,205.36,39.27
+ORD-3391,2023-09-03,Central,Electronics,Smartphone,13,14751.93,2478.93
+ORD-2016,2023-09-03,East,Stationery,Desk Organizer,3,66.72,21.26
+ORD-2957,2023-09-04,South,Clothing,Cap,12,413.1,80.17
+ORD-2116,2023-09-04,South,Groceries,Beverages,12,272.02,34.5
+ORD-1291,2023-09-04,Central,Furniture,Sofa,14,7745.98,1546.63
+ORD-3879,2023-09-04,West,Electronics,Tablet,1,1199.66,288.99
+ORD-2394,2023-09-04,North,Clothing,Sneakers,2,224.63,24.62
+ORD-3335,2023-09-05,West,Groceries,Beverages,8,70.49,17.09
+ORD-1773,2023-09-05,Central,Clothing,Cap,12,1035.26,117.83
+ORD-3383,2023-09-05,West,Electronics,Tablet,13,12531.04,1975.41
+ORD-3789,2023-09-05,Central,Clothing,Jacket,6,559.5,53.66
+ORD-3828,2023-09-06,North,Clothing,Jeans,9,594.43,39.39
+ORD-2650,2023-09-06,Central,Clothing,Sneakers,1,89.79,9.74
+ORD-3367,2023-09-06,South,Stationery,Pen Set,10,320.42,100.75
+ORD-2597,2023-09-06,North,Furniture,Desk,9,4124.53,648.8
+ORD-3150,2023-09-06,West,Furniture,Dining Table,4,641.23,160.28
+ORD-1456,2023-09-06,South,Clothing,Jeans,8,180.98,11.82
+ORD-1895,2023-09-07,West,Stationery,Backpack,12,289.19,61.06
+ORD-2950,2023-09-07,North,Clothing,Cap,3,298.27,55.82
+ORD-1918,2023-09-07,East,Clothing,Jacket,10,999.15,323.97
+ORD-3212,2023-09-07,North,Stationery,Sticky Notes,14,375.73,45.01
+ORD-2384,2023-09-07,West,Electronics,Smartphone,1,1068.75,65.36
+ORD-3502,2023-09-07,South,Groceries,Spices,13,687.01,217.23
+ORD-1210,2023-09-07,East,Electronics,Tablet,4,1732.05,371.52
+ORD-3621,2023-09-08,West,Stationery,Desk Organizer,2,86.22,9.37
+ORD-2409,2023-09-09,South,Groceries,Beverages,2,106.03,24.11
+ORD-3686,2023-09-09,North,Furniture,Dining Table,8,1682.99,478.7
+ORD-3078,2023-09-09,East,Stationery,Backpack,2,66.49,11.18
+ORD-2842,2023-09-10,North,Furniture,Office Chair,10,6013.29,1186.7
+ORD-1655,2023-09-10,West,Clothing,Cap,4,223.79,76.98
+ORD-3130,2023-09-10,East,Stationery,Sticky Notes,9,232.93,29.03
+ORD-1176,2023-09-10,North,Groceries,Coffee,14,803.65,200.83
+ORD-1530,2023-09-11,West,Electronics,Tablet,13,10484.82,1158.98
+ORD-1217,2023-09-11,East,Groceries,Coffee,10,502.16,141.95
+ORD-1862,2023-09-11,Central,Stationery,Sticky Notes,10,247.43,70.65
+ORD-2977,2023-09-11,East,Clothing,Jeans,1,111.12,24.68
+ORD-2450,2023-09-11,East,Groceries,Spices,6,245.63,61.85
+ORD-1301,2023-09-11,Central,Electronics,Laptop,13,7105.2,1003.68
+ORD-3836,2023-09-12,Central,Stationery,Desk Organizer,1,12.98,0.95
+ORD-1961,2023-09-12,South,Electronics,Tablet,6,6543.09,847.57
+ORD-1619,2023-09-12,Central,Groceries,Snacks,9,118.94,12.1
+ORD-1888,2023-09-13,North,Electronics,Smartphone,9,8759.23,2018.27
+ORD-3053,2023-09-13,North,Stationery,Pen Set,4,78.7,17.62
+ORD-2033,2023-09-13,North,Clothing,T-Shirt,10,1018.53,183.99
+ORD-2340,2023-09-14,North,Stationery,Desk Organizer,5,54.58,14.65
+ORD-2009,2023-09-14,North,Electronics,Laptop,5,5581.48,638.34
+ORD-3311,2023-09-14,North,Stationery,Desk Organizer,3,146.65,34.8
+ORD-2487,2023-09-15,West,Furniture,Bookshelf,5,751.56,201.32
+ORD-1790,2023-09-15,South,Stationery,Backpack,6,49.07,13.07
+ORD-3912,2023-09-15,North,Electronics,Headphones,6,7146.67,1587.6
+ORD-3766,2023-09-16,Central,Stationery,Pen Set,3,28.55,4.5
+ORD-1958,2023-09-16,South,Electronics,Headphones,11,7860.07,2181.35
+ORD-1051,2023-09-16,North,Clothing,Sneakers,10,601.22,63.99
+ORD-3522,2023-09-16,North,Clothing,Jeans,1,21.87,7.62
+ORD-3319,2023-09-16,South,Stationery,Sticky Notes,4,102.81,25.79
+ORD-2268,2023-09-17,South,Electronics,Headphones,1,558.74,177.33
+ORD-3564,2023-09-18,East,Stationery,Backpack,6,39.6,6.29
+ORD-2177,2023-09-18,North,Electronics,Smart Watch,10,2139.86,303.04
+ORD-3338,2023-09-18,Central,Furniture,Dining Table,5,3835.11,457.59
+ORD-3203,2023-09-18,Central,Furniture,Desk,7,3308.74,617.56
+ORD-3023,2023-09-18,South,Groceries,Coffee,4,198.08,27.12
+ORD-3831,2023-09-19,East,Groceries,Coffee,13,748.09,205.22
+ORD-1837,2023-09-19,South,Clothing,Cap,3,175.45,60.79
+ORD-2503,2023-09-19,North,Stationery,Pen Set,10,447.96,126.05
+ORD-1934,2023-09-20,Central,Furniture,Sofa,10,4746.6,1059.14
+ORD-2178,2023-09-20,North,Clothing,Jacket,10,938.79,242.62
+ORD-3714,2023-09-20,East,Groceries,Coffee,3,155.57,15.18
+ORD-1719,2023-09-21,West,Clothing,Cap,12,666.01,134.99
+ORD-1780,2023-09-21,North,Stationery,Sticky Notes,9,338.13,84.24
+ORD-1263,2023-09-21,South,Electronics,Headphones,1,462.8,137.26
+ORD-2369,2023-09-21,East,Clothing,Jeans,9,767.95,265.66
+ORD-1826,2023-09-21,Central,Electronics,Tablet,12,9139.36,1258.65
+ORD-2219,2023-09-21,South,Stationery,Notebook,5,152.86,49.35
+ORD-1488,2023-09-22,East,Groceries,Snacks,7,313.27,81.97
+ORD-2830,2023-09-22,Central,Electronics,Headphones,4,3190.49,457.56
+ORD-3729,2023-09-22,West,Furniture,Desk,3,696.75,84.02
+ORD-1554,2023-09-22,West,Groceries,Spices,3,54.32,10.94
+ORD-2303,2023-09-22,West,Clothing,Sneakers,10,626.93,85.31
+ORD-2600,2023-09-22,West,Clothing,T-Shirt,6,597.67,176.26
+ORD-1916,2023-09-22,West,Stationery,Backpack,12,478.13,142.13
+ORD-1111,2023-09-23,North,Groceries,Spices,1,20.8,2.5
+ORD-1244,2023-09-23,South,Clothing,T-Shirt,9,721.5,215.52
+ORD-3507,2023-09-23,North,Stationery,Backpack,13,613.85,137.15
+ORD-3918,2023-09-23,West,Stationery,Desk Organizer,14,692.93,128.76
+ORD-1547,2023-09-23,North,Electronics,Smartphone,11,8457.66,1130.01
+ORD-3301,2023-09-24,South,Clothing,Jacket,12,355.45,52.89
+ORD-2160,2023-09-24,South,Clothing,Jacket,14,795.84,153.05
+ORD-1847,2023-09-25,North,Electronics,Tablet,13,8613.53,966.31
+ORD-2406,2023-09-25,West,Stationery,Desk Organizer,1,25.7,3.58
+ORD-3940,2023-09-25,West,Electronics,Smartphone,3,342.24,26.01
+ORD-2846,2023-09-26,Central,Groceries,Spices,6,200.57,16.93
+ORD-2413,2023-09-26,Central,Furniture,Desk,8,3242.63,515.8
+ORD-1922,2023-09-27,South,Electronics,Laptop,13,13112.89,3075.82
+ORD-3885,2023-09-27,East,Clothing,Jeans,7,304.11,21.86
+ORD-2751,2023-09-27,East,Clothing,Jeans,4,414.32,57.59
+ORD-3123,2023-09-27,Central,Clothing,Jeans,9,966.21,297.7
+ORD-1578,2023-09-28,East,Electronics,Tablet,3,3162.18,794.43
+ORD-2065,2023-09-28,East,Clothing,Jeans,2,30.24,5.3
+ORD-3351,2023-09-28,Central,Groceries,Snacks,12,371.69,57.99
+ORD-2699,2023-09-28,East,Groceries,Snacks,8,294.43,57.52
+ORD-1923,2023-09-29,North,Clothing,T-Shirt,10,235.81,27.88
+ORD-3113,2023-09-29,West,Groceries,Cereal,12,702.1,49.53
+ORD-2712,2023-09-29,East,Groceries,Beverages,13,353.14,90.12
+ORD-3049,2023-09-29,South,Groceries,Beverages,6,282.53,28.78
+ORD-3145,2023-09-29,North,Groceries,Snacks,3,101.66,5.18
+ORD-3291,2023-09-29,West,Electronics,Laptop,14,14742.15,986.61
+ORD-3460,2023-09-29,West,Furniture,Sofa,9,5615.15,1574.59
+ORD-2025,2023-09-30,East,Electronics,Smartphone,2,751.27,159.99
+ORD-2269,2023-09-30,East,Furniture,Bookshelf,3,636.71,121.33
+ORD-2319,2023-09-30,East,Clothing,Cap,6,336.8,93.86
+ORD-1652,2023-09-30,North,Groceries,Spices,9,200.71,51.28
+ORD-1510,2023-09-30,West,Electronics,Smart Watch,1,429.65,123.48
+ORD-2247,2023-09-30,South,Furniture,Bookshelf,13,1450.25,348.43
+ORD-3404,2023-09-30,North,Groceries,Coffee,7,162.91,19.91
+ORD-3978,2023-10-01,Central,Stationery,Desk Organizer,4,33.74,3.09
+ORD-1067,2023-10-01,South,Clothing,Jacket,9,648.33,136.54
+ORD-1840,2023-10-01,Central,Stationery,Backpack,7,328.16,101.8
+ORD-3873,2023-10-01,Central,Stationery,Notebook,5,173.85,42.53
+ORD-2505,2023-10-01,Central,Clothing,Jeans,5,590.4,45.41
+ORD-1110,2023-10-01,East,Clothing,Sneakers,13,816.22,281.78
+ORD-3226,2023-10-02,Central,Groceries,Spices,12,708.29,216.48
+ORD-3131,2023-10-02,North,Electronics,Smart Watch,10,2354.44,486.91
+ORD-1717,2023-10-02,East,Electronics,Tablet,13,5659.29,1755.2
+ORD-3801,2023-10-02,North,Groceries,Beverages,5,273.64,47.06
+ORD-1893,2023-10-02,South,Stationery,Notebook,6,146.88,34.07
+ORD-3208,2023-10-03,Central,Stationery,Sticky Notes,5,88.04,10.82
+ORD-3634,2023-10-03,North,Stationery,Notebook,6,140.46,21.4
+ORD-3085,2023-10-03,East,Stationery,Desk Organizer,8,183.41,21.72
+ORD-3461,2023-10-04,Central,Stationery,Backpack,3,147.1,26.38
+ORD-1881,2023-10-04,South,Clothing,Sneakers,5,486.61,95.51
+ORD-2903,2023-10-04,West,Clothing,Jacket,5,120.49,10.92
+ORD-2398,2023-10-04,South,Furniture,Office Chair,6,593.87,133.48
+ORD-3192,2023-10-05,East,Stationery,Notebook,8,306.57,88.11
+ORD-3882,2023-10-05,South,Furniture,Bookshelf,14,1544.32,115.03
+ORD-2548,2023-10-05,Central,Stationery,Desk Organizer,4,138.16,46.61
+ORD-2459,2023-10-05,North,Electronics,Smartphone,10,2124.27,671.34
+ORD-2188,2023-10-06,East,Furniture,Desk,6,2122.38,615.48
+ORD-2851,2023-10-06,West,Groceries,Spices,2,34.0,6.72
+ORD-2225,2023-10-06,West,Clothing,T-Shirt,1,104.19,10.51
+ORD-3877,2023-10-07,Central,Electronics,Tablet,9,10462.14,901.65
+ORD-2028,2023-10-07,West,Stationery,Desk Organizer,8,216.67,54.56
+ORD-2626,2023-10-07,North,Groceries,Beverages,12,304.94,35.96
+ORD-1096,2023-10-07,North,Furniture,Bookshelf,14,2726.63,707.98
+ORD-1097,2023-10-08,North,Clothing,Sneakers,10,399.54,34.09
+ORD-2471,2023-10-08,West,Furniture,Bookshelf,10,6720.91,2251.1
+ORD-3671,2023-10-08,North,Furniture,Sofa,12,3594.65,251.73
+ORD-3869,2023-10-08,Central,Stationery,Sticky Notes,11,252.76,74.16
+ORD-2693,2023-10-08,Central,Furniture,Desk,2,954.61,256.38
+ORD-3744,2023-10-09,South,Clothing,Jacket,13,1131.69,317.94
+ORD-1337,2023-10-09,North,Stationery,Sticky Notes,10,38.52,11.09
+ORD-2388,2023-10-10,North,Stationery,Pen Set,14,208.93,41.4
+ORD-2815,2023-10-10,North,Clothing,T-Shirt,9,455.78,152.78
+ORD-2628,2023-10-10,West,Electronics,Headphones,8,3696.01,1221.63
+ORD-2910,2023-10-11,Central,Electronics,Laptop,1,451.59,53.58
+ORD-2726,2023-10-12,West,Stationery,Sticky Notes,11,136.74,39.38
+ORD-3694,2023-10-12,North,Groceries,Beverages,10,344.19,52.1
+ORD-1691,2023-10-12,East,Clothing,Sneakers,10,844.74,229.99
+ORD-1602,2023-10-13,East,Stationery,Backpack,10,448.78,131.98
+ORD-2661,2023-10-13,North,Electronics,Tablet,5,2238.55,379.18
+ORD-1699,2023-10-14,South,Electronics,Tablet,10,11720.98,3645.31
+ORD-2975,2023-10-14,North,Clothing,T-Shirt,1,96.25,6.8
+ORD-1374,2023-10-14,Central,Furniture,Sofa,7,4313.68,702.95
+ORD-1170,2023-10-14,North,Furniture,Office Chair,7,2220.42,267.32
+ORD-2232,2023-10-15,East,Electronics,Tablet,5,4607.68,418.57
+ORD-2021,2023-10-15,South,Groceries,Spices,7,248.6,54.62
+ORD-1027,2023-10-15,South,Clothing,Jeans,2,50.06,6.96
+ORD-2666,2023-10-15,East,Furniture,Office Chair,2,957.28,134.65
+ORD-2907,2023-10-15,South,Stationery,Desk Organizer,7,240.19,81.74
+ORD-2108,2023-10-16,West,Electronics,Tablet,2,1854.68,363.37
+ORD-3162,2023-10-16,West,Groceries,Spices,4,233.66,43.57
+ORD-1912,2023-10-16,North,Groceries,Cereal,5,90.12,12.66
+ORD-2316,2023-10-16,South,Electronics,Laptop,14,5017.04,293.42
+ORD-1226,2023-10-16,West,Stationery,Pen Set,2,67.6,23.49
+ORD-3994,2023-10-16,South,Stationery,Desk Organizer,2,47.77,14.82
+ORD-2806,2023-10-17,West,Furniture,Office Chair,11,7855.1,1496.03
+ORD-2992,2023-10-17,North,Stationery,Pen Set,5,216.99,49.33
+ORD-3713,2023-10-17,South,Clothing,Jeans,4,159.65,46.82
+ORD-1939,2023-10-17,West,Electronics,Laptop,13,5960.84,545.24
+ORD-3825,2023-10-18,East,Electronics,Smartphone,12,13756.86,3093.77
+ORD-3287,2023-10-18,South,Electronics,Smart Watch,5,3322.73,320.57
+ORD-3786,2023-10-18,West,Furniture,Dining Table,4,1788.3,593.78
+ORD-3022,2023-10-19,East,Clothing,Jacket,13,557.81,181.6
+ORD-2349,2023-10-19,Central,Electronics,Smartphone,13,3869.39,844.08
+ORD-3895,2023-10-19,Central,Groceries,Beverages,6,189.83,49.21
+ORD-2817,2023-10-20,Central,Stationery,Notebook,5,26.54,8.15
+ORD-3178,2023-10-20,North,Groceries,Spices,5,197.06,23.71
+ORD-3142,2023-10-20,North,Clothing,Sneakers,10,155.31,16.26
+ORD-3811,2023-10-20,Central,Stationery,Backpack,13,477.36,166.01
+ORD-3559,2023-10-20,North,Electronics,Laptop,5,623.36,187.24
+ORD-2870,2023-10-20,Central,Stationery,Notebook,13,442.33,119.48
+ORD-1926,2023-10-20,Central,Groceries,Snacks,10,481.73,116.34
+ORD-1671,2023-10-20,West,Electronics,Smartphone,1,1158.51,286.75
+ORD-2899,2023-10-21,North,Electronics,Smartphone,6,4620.11,832.9
+ORD-1326,2023-10-22,North,Groceries,Cereal,1,29.99,3.73
+ORD-3173,2023-10-23,East,Electronics,Tablet,5,467.48,111.86
+ORD-3239,2023-10-23,East,Furniture,Dining Table,4,2466.68,763.44
+ORD-2011,2023-10-23,West,Stationery,Desk Organizer,11,60.01,4.72
+ORD-3505,2023-10-23,North,Electronics,Headphones,10,10687.73,2680.24
+ORD-3470,2023-10-23,Central,Clothing,Jacket,12,353.4,41.76
+ORD-3204,2023-10-24,South,Groceries,Snacks,9,251.31,33.95
+ORD-1465,2023-10-24,East,Electronics,Tablet,6,1093.6,74.66
+ORD-2288,2023-10-24,East,Furniture,Desk,2,1213.46,143.04
+ORD-1493,2023-10-25,East,Clothing,Sneakers,8,917.23,96.75
+ORD-2762,2023-10-25,Central,Furniture,Dining Table,14,7757.89,491.51
+ORD-1472,2023-10-25,Central,Groceries,Spices,12,398.06,131.16
+ORD-3290,2023-10-25,South,Electronics,Smart Watch,13,3733.6,316.53
+ORD-2971,2023-10-25,Central,Groceries,Beverages,14,624.01,59.36
+ORD-3919,2023-10-26,West,Stationery,Sticky Notes,6,165.51,23.93
+ORD-1694,2023-10-26,North,Clothing,Cap,1,92.03,26.32
+ORD-2474,2023-10-26,South,Electronics,Laptop,4,4575.66,967.15
+ORD-1588,2023-10-26,Central,Clothing,Cap,10,1096.75,205.47
+ORD-3361,2023-10-27,East,Furniture,Dining Table,10,5745.26,1471.07
+ORD-2330,2023-10-27,East,Stationery,Notebook,4,163.11,35.21
+ORD-2060,2023-10-27,South,Furniture,Sofa,9,4455.32,1133.69
+ORD-2376,2023-10-28,East,Furniture,Office Chair,1,610.46,95.82
+ORD-1651,2023-10-29,East,Clothing,Jacket,1,65.43,15.07
+ORD-2781,2023-10-29,East,Groceries,Spices,9,238.92,35.18
+ORD-2621,2023-10-29,West,Groceries,Spices,1,27.1,7.59
+ORD-3106,2023-10-29,Central,Furniture,Sofa,14,7005.41,1432.48
+ORD-3946,2023-10-29,East,Stationery,Sticky Notes,14,370.17,50.88
+ORD-1877,2023-10-30,Central,Stationery,Sticky Notes,12,87.6,17.88
+ORD-2988,2023-10-30,West,Groceries,Beverages,14,687.95,230.75
+ORD-3225,2023-10-31,East,Clothing,T-Shirt,8,298.19,24.11
+ORD-3190,2023-10-31,East,Groceries,Snacks,2,43.56,13.09
+ORD-1984,2023-10-31,South,Electronics,Smart Watch,10,6295.25,1192.03
+ORD-3604,2023-10-31,West,Furniture,Dining Table,12,3575.36,508.6
+ORD-1624,2023-11-01,South,Groceries,Snacks,5,217.6,17.79
+ORD-1156,2023-11-01,North,Clothing,Sneakers,6,501.02,82.14
+ORD-1212,2023-11-01,East,Clothing,T-Shirt,5,112.75,14.13
+ORD-3266,2023-11-01,North,Furniture,Desk,6,3464.62,421.74
+ORD-3754,2023-11-01,North,Groceries,Snacks,9,423.22,25.69
+ORD-2866,2023-11-02,West,Stationery,Desk Organizer,2,20.99,4.24
+ORD-1749,2023-11-02,East,Furniture,Bookshelf,14,11014.92,1627.28
+ORD-1841,2023-11-03,South,Electronics,Smart Watch,2,1416.98,332.59
+ORD-2719,2023-11-03,East,Furniture,Bookshelf,2,1183.17,413.81
+ORD-3802,2023-11-03,North,Stationery,Notebook,2,32.67,2.96
+ORD-3851,2023-11-03,East,Electronics,Smartphone,14,8683.17,2495.63
+ORD-2260,2023-11-03,West,Electronics,Smartphone,3,1992.2,504.75
+ORD-2024,2023-11-03,West,Stationery,Pen Set,9,272.26,43.84
+ORD-1218,2023-11-03,East,Groceries,Snacks,8,319.22,53.88
+ORD-3504,2023-11-03,West,Electronics,Tablet,14,7560.47,2105.75
+ORD-2382,2023-11-04,West,Furniture,Bookshelf,5,1654.15,441.99
+ORD-2464,2023-11-04,West,Clothing,T-Shirt,14,1360.76,422.14
+ORD-2307,2023-11-04,South,Clothing,Jacket,14,964.49,297.73
+ORD-1774,2023-11-05,North,Stationery,Notebook,12,191.8,55.18
+ORD-1852,2023-11-05,East,Stationery,Desk Organizer,6,134.11,20.1
+ORD-2385,2023-11-05,Central,Furniture,Office Chair,5,2898.19,780.08
+ORD-2757,2023-11-06,South,Clothing,Jacket,13,878.11,66.24
+ORD-2772,2023-11-06,West,Clothing,Jacket,8,370.79,24.4
+ORD-3650,2023-11-06,Central,Clothing,Jeans,7,613.74,116.61
+ORD-3607,2023-11-06,South,Groceries,Coffee,2,49.71,15.59
+ORD-1558,2023-11-07,West,Electronics,Laptop,7,3034.56,1039.25
+ORD-1331,2023-11-07,Central,Groceries,Snacks,1,10.64,2.3
+ORD-3467,2023-11-07,North,Stationery,Desk Organizer,12,209.38,34.03
+ORD-2332,2023-11-07,West,Groceries,Beverages,2,46.67,5.09
+ORD-2753,2023-11-08,South,Groceries,Snacks,7,37.27,9.29
+ORD-2702,2023-11-09,South,Furniture,Bookshelf,6,2256.68,350.3
+ORD-1598,2023-11-09,Central,Groceries,Coffee,12,475.92,72.95
+ORD-1572,2023-11-10,Central,Clothing,Jeans,7,366.49,110.13
+ORD-1030,2023-11-10,South,Electronics,Smart Watch,10,10013.13,1148.97
+ORD-1324,2023-11-10,North,Clothing,Jeans,14,1379.84,294.29
+ORD-2203,2023-11-10,North,Stationery,Desk Organizer,10,43.39,13.68
+ORD-3920,2023-11-10,Central,Groceries,Snacks,11,111.55,32.01
+ORD-1344,2023-11-10,Central,Stationery,Pen Set,4,43.94,4.77
+ORD-3613,2023-11-11,North,Stationery,Desk Organizer,3,111.13,32.91
+ORD-3674,2023-11-11,West,Groceries,Cereal,5,59.26,20.51
+ORD-3520,2023-11-11,Central,Clothing,Cap,8,208.95,14.94
+ORD-2510,2023-11-11,Central,Electronics,Laptop,6,5716.25,754.32
+ORD-3628,2023-11-11,West,Groceries,Cereal,12,227.16,68.33
+ORD-2129,2023-11-11,Central,Furniture,Dining Table,6,474.58,68.01
+ORD-2574,2023-11-11,South,Electronics,Smartphone,3,671.33,97.49
+ORD-1417,2023-11-12,North,Stationery,Backpack,8,331.71,20.58
+ORD-3894,2023-11-12,Central,Groceries,Cereal,12,377.14,109.62
+ORD-3224,2023-11-12,Central,Furniture,Desk,13,9442.33,1322.81
+ORD-3644,2023-11-13,East,Electronics,Headphones,2,1470.26,284.56
+ORD-2935,2023-11-13,North,Stationery,Notebook,1,29.87,4.29
+ORD-1399,2023-11-13,Central,Electronics,Headphones,2,397.16,28.21
+ORD-1302,2023-11-13,West,Clothing,Jacket,6,208.03,63.35
+ORD-3144,2023-11-13,North,Clothing,Jacket,12,1311.69,297.46
+ORD-3015,2023-11-14,East,Clothing,Jacket,11,848.68,234.7
+ORD-3689,2023-11-14,South,Clothing,Sneakers,11,373.71,62.43
+ORD-1960,2023-11-14,North,Furniture,Office Chair,4,2043.54,696.26
+ORD-2864,2023-11-15,North,Groceries,Cereal,3,79.23,27.28
+ORD-2546,2023-11-15,East,Groceries,Coffee,12,429.9,83.15
+ORD-3432,2023-11-15,South,Electronics,Smart Watch,3,2262.0,159.5
+ORD-2256,2023-11-15,North,Furniture,Bookshelf,13,4550.62,1383.37
+ORD-3348,2023-11-15,Central,Electronics,Laptop,12,6313.29,1826.51
+ORD-3849,2023-11-16,North,Groceries,Snacks,9,356.65,92.8
+ORD-3813,2023-11-16,North,Stationery,Desk Organizer,12,566.04,95.52
+ORD-2306,2023-11-16,South,Groceries,Coffee,7,124.93,6.54
+ORD-1728,2023-11-16,North,Furniture,Office Chair,3,225.16,46.87
+ORD-2216,2023-11-16,West,Electronics,Tablet,1,86.33,10.14
+ORD-2099,2023-11-17,South,Stationery,Notebook,8,200.83,37.68
+ORD-3659,2023-11-17,East,Furniture,Desk,12,1721.44,201.53
+ORD-1943,2023-11-17,East,Groceries,Beverages,11,338.05,107.68
+ORD-2686,2023-11-17,West,Furniture,Office Chair,7,503.07,139.17
+ORD-1928,2023-11-17,Central,Groceries,Coffee,9,229.4,63.75
+ORD-3365,2023-11-18,Central,Furniture,Sofa,4,2947.61,372.42
+ORD-3112,2023-11-18,Central,Electronics,Headphones,3,1199.65,102.07
+ORD-1315,2023-11-18,South,Stationery,Desk Organizer,14,383.97,27.73
+ORD-3017,2023-11-18,North,Furniture,Desk,5,1266.59,431.82
+ORD-1515,2023-11-18,West,Clothing,Jeans,12,1304.56,384.48
+ORD-2472,2023-11-18,Central,Electronics,Headphones,10,10088.01,3222.96
+ORD-3073,2023-11-18,South,Electronics,Smart Watch,9,9032.13,3103.25
+ORD-1996,2023-11-18,South,Clothing,Cap,7,777.06,223.41
+ORD-3651,2023-11-18,West,Stationery,Backpack,5,69.18,4.46
+ORD-1342,2023-11-19,East,Clothing,Jacket,7,626.51,32.9
+ORD-2881,2023-11-20,North,Clothing,Jacket,2,51.84,7.35
+ORD-1563,2023-11-20,North,Stationery,Backpack,8,159.24,40.79
+ORD-3400,2023-11-20,East,Clothing,T-Shirt,8,917.57,288.13
+ORD-1591,2023-11-21,East,Clothing,Cap,4,78.18,6.83
+ORD-1869,2023-11-21,Central,Furniture,Dining Table,13,5152.12,1045.45
+ORD-3018,2023-11-21,South,Stationery,Desk Organizer,1,14.02,1.14
+ORD-2604,2023-11-22,Central,Electronics,Headphones,1,558.61,161.7
+ORD-1213,2023-11-23,North,Electronics,Tablet,13,13563.63,1010.73
+ORD-3666,2023-11-23,Central,Groceries,Cereal,7,152.66,52.85
+ORD-2493,2023-11-23,Central,Furniture,Bookshelf,5,2615.96,657.16
+ORD-2258,2023-11-23,North,Furniture,Office Chair,6,1741.69,240.09
+ORD-3859,2023-11-24,South,Clothing,Jacket,9,594.1,37.43
+ORD-1695,2023-11-24,Central,Stationery,Notebook,2,38.39,3.77
+ORD-3231,2023-11-24,East,Electronics,Smartphone,9,6475.97,1340.51
+ORD-3446,2023-11-24,West,Groceries,Snacks,13,262.69,50.58
+ORD-3436,2023-11-24,South,Stationery,Notebook,8,373.99,119.3
+ORD-3480,2023-11-24,Central,Electronics,Laptop,12,7089.55,817.18
+ORD-1157,2023-11-24,South,Groceries,Spices,13,479.82,111.5
+ORD-3278,2023-11-25,West,Furniture,Office Chair,11,3317.3,502.13
+ORD-2754,2023-11-26,Central,Furniture,Office Chair,10,7469.02,1026.57
+ORD-1666,2023-11-27,North,Clothing,Sneakers,2,27.23,1.87
+ORD-3454,2023-11-27,Central,Stationery,Sticky Notes,7,321.79,18.92
+ORD-1622,2023-11-28,Central,Stationery,Pen Set,7,168.23,13.55
+ORD-2715,2023-11-28,East,Electronics,Laptop,8,7210.17,1418.63
+ORD-1117,2023-11-28,South,Electronics,Laptop,5,4517.19,291.97
+ORD-3037,2023-11-28,West,Groceries,Beverages,14,760.66,112.59
+ORD-1657,2023-11-29,West,Electronics,Smart Watch,1,686.59,138.04
+ORD-1792,2023-11-29,Central,Stationery,Backpack,2,12.91,0.85
+ORD-3422,2023-11-29,North,Electronics,Headphones,9,10052.47,2963.93
+ORD-1771,2023-11-29,North,Groceries,Beverages,6,131.79,29.62
+ORD-2592,2023-11-29,North,Stationery,Notebook,8,32.62,10.07
+ORD-1817,2023-11-29,West,Electronics,Headphones,13,2937.92,510.83
+ORD-2447,2023-11-30,East,Furniture,Desk,14,2671.24,545.0
+ORD-2134,2023-11-30,South,Groceries,Coffee,5,83.81,5.27
+ORD-1906,2023-11-30,West,Clothing,Jeans,3,99.26,24.95
+ORD-1341,2023-12-01,West,Groceries,Coffee,1,28.84,6.28
+ORD-2475,2023-12-01,North,Stationery,Notebook,12,138.99,9.99
+ORD-3535,2023-12-01,North,Clothing,Jeans,7,145.44,41.98
+ORD-1646,2023-12-01,East,Furniture,Sofa,3,2217.07,425.45
+ORD-3794,2023-12-01,West,Groceries,Coffee,6,309.79,90.08
+ORD-2292,2023-12-02,South,Stationery,Desk Organizer,1,3.76,0.86
+ORD-3623,2023-12-02,North,Furniture,Sofa,10,4452.98,407.93
+ORD-3509,2023-12-03,North,Stationery,Backpack,13,579.41,39.35
+ORD-1375,2023-12-03,West,Electronics,Laptop,13,2405.39,270.03
+ORD-1595,2023-12-03,South,Furniture,Desk,11,7780.41,1014.56
+ORD-2030,2023-12-04,North,Clothing,Jeans,2,182.27,25.72
+ORD-1785,2023-12-04,South,Stationery,Notebook,2,81.74,18.86
+ORD-3137,2023-12-05,Central,Groceries,Snacks,14,73.56,13.54
+ORD-3115,2023-12-05,North,Furniture,Desk,7,1487.8,518.24
+ORD-2281,2023-12-05,West,Groceries,Cereal,2,88.65,18.97
+ORD-3139,2023-12-06,North,Groceries,Spices,7,308.66,96.73
+ORD-3158,2023-12-06,West,Stationery,Desk Organizer,7,36.96,5.0
+ORD-1677,2023-12-06,North,Groceries,Beverages,2,10.18,3.2
+ORD-3908,2023-12-07,North,Electronics,Tablet,3,1871.89,170.97
+ORD-2819,2023-12-07,North,Furniture,Office Chair,1,791.59,86.89
+ORD-1151,2023-12-07,North,Stationery,Sticky Notes,6,22.94,2.83
+ORD-3472,2023-12-07,East,Furniture,Dining Table,1,117.74,14.9
+ORD-2140,2023-12-08,West,Groceries,Cereal,11,129.01,24.3
+ORD-1042,2023-12-08,Central,Clothing,Jacket,1,103.19,26.11
+ORD-1303,2023-12-09,South,Furniture,Dining Table,9,2347.78,403.17
+ORD-2069,2023-12-09,South,Electronics,Laptop,10,10090.65,1994.16
+ORD-3241,2023-12-09,Central,Stationery,Sticky Notes,9,326.29,20.76
+ORD-1618,2023-12-09,North,Furniture,Office Chair,11,6080.81,1142.4
+ORD-2956,2023-12-09,East,Clothing,T-Shirt,6,243.04,72.12
+ORD-1158,2023-12-09,South,Groceries,Beverages,11,446.72,54.97
+ORD-1997,2023-12-10,North,Furniture,Desk,12,2160.65,314.13
+ORD-3237,2023-12-10,West,Electronics,Laptop,9,5864.42,605.88
+ORD-1879,2023-12-10,Central,Electronics,Laptop,9,9480.75,2438.98
+ORD-2485,2023-12-10,North,Clothing,T-Shirt,1,95.31,5.07
+ORD-2953,2023-12-11,West,Electronics,Smart Watch,6,3409.48,682.45
+ORD-1179,2023-12-11,South,Clothing,Jeans,13,745.38,212.29
+ORD-2097,2023-12-11,East,Groceries,Snacks,8,173.48,11.57
+ORD-3214,2023-12-11,South,Electronics,Tablet,7,7509.88,2289.19
+ORD-3888,2023-12-11,East,Furniture,Bookshelf,14,1131.79,195.19
+ORD-2101,2023-12-12,South,Furniture,Office Chair,5,2934.84,208.16
+ORD-2564,2023-12-12,East,Groceries,Coffee,14,326.76,68.21
+ORD-2611,2023-12-13,Central,Furniture,Desk,3,787.36,151.64
+ORD-2991,2023-12-13,Central,Furniture,Sofa,10,7971.52,461.46
+ORD-2273,2023-12-14,North,Furniture,Bookshelf,13,3892.82,1142.97
+ORD-1171,2023-12-14,East,Stationery,Desk Organizer,8,120.65,34.55
+ORD-1907,2023-12-14,North,Groceries,Snacks,11,296.13,37.44
+ORD-2427,2023-12-14,Central,Furniture,Sofa,11,942.8,241.62
+ORD-3856,2023-12-15,North,Clothing,Jacket,6,655.96,93.12
+ORD-3120,2023-12-15,Central,Groceries,Beverages,12,152.21,32.33
+ORD-3094,2023-12-16,North,Groceries,Cereal,14,414.31,115.41
+ORD-1245,2023-12-16,South,Electronics,Laptop,14,9469.49,2768.94
+ORD-2370,2023-12-16,West,Furniture,Office Chair,8,5513.14,1766.64
+ORD-3117,2023-12-16,East,Electronics,Smart Watch,2,445.42,36.45
+ORD-3270,2023-12-17,West,Groceries,Beverages,6,184.44,59.02
+ORD-2154,2023-12-17,East,Stationery,Notebook,14,483.72,167.88
+ORD-1733,2023-12-17,West,Furniture,Dining Table,14,7617.82,2662.2
+ORD-2537,2023-12-18,East,Groceries,Snacks,2,25.09,1.83
+ORD-1524,2023-12-18,West,Furniture,Bookshelf,10,6288.73,383.22
+ORD-3375,2023-12-18,West,Clothing,Sneakers,6,671.57,233.32
+ORD-2193,2023-12-18,Central,Electronics,Laptop,3,652.74,148.93
+ORD-3478,2023-12-18,West,Stationery,Sticky Notes,7,161.97,26.46
+ORD-3295,2023-12-19,North,Electronics,Smart Watch,1,277.28,79.19
+ORD-1140,2023-12-19,West,Electronics,Tablet,10,9118.31,565.63
+ORD-1998,2023-12-19,West,Furniture,Dining Table,8,6074.09,1324.59
+ORD-2995,2023-12-19,South,Groceries,Coffee,12,253.46,79.35
+ORD-3293,2023-12-20,East,Furniture,Dining Table,13,3562.11,192.87
+ORD-3388,2023-12-20,East,Groceries,Cereal,12,226.76,24.47
+ORD-3071,2023-12-20,Central,Stationery,Pen Set,7,228.83,51.05
+ORD-1336,2023-12-20,East,Stationery,Notebook,2,93.71,17.03
+ORD-3199,2023-12-21,Central,Furniture,Desk,9,6936.36,1307.39
+ORD-2714,2023-12-21,South,Groceries,Spices,12,443.56,78.48
+ORD-2820,2023-12-21,North,Electronics,Smartphone,9,2001.36,111.31
+ORD-3329,2023-12-21,North,Stationery,Sticky Notes,5,70.33,24.28
+ORD-2665,2023-12-21,Central,Furniture,Office Chair,5,3868.95,1002.61
+ORD-2979,2023-12-21,Central,Furniture,Sofa,3,928.1,258.62
+ORD-1098,2023-12-22,North,Furniture,Office Chair,5,3370.04,1078.43
+ORD-2005,2023-12-22,North,Clothing,Sneakers,14,1339.76,202.37
+ORD-3437,2023-12-23,West,Furniture,Bookshelf,6,3917.42,453.09
+ORD-3499,2023-12-23,South,Electronics,Laptop,10,5608.64,1174.41
+ORD-3167,2023-12-23,Central,Stationery,Sticky Notes,12,146.78,20.55
+ORD-3297,2023-12-23,West,Furniture,Dining Table,7,4370.62,238.49
+ORD-3317,2023-12-23,Central,Furniture,Bookshelf,3,1112.3,252.15
+ORD-1974,2023-12-24,Central,Stationery,Pen Set,1,29.26,1.99
+ORD-3294,2023-12-24,West,Stationery,Pen Set,8,310.05,30.96
+ORD-3455,2023-12-24,Central,Furniture,Desk,14,9911.4,2307.44
+ORD-3747,2023-12-25,South,Groceries,Snacks,3,63.05,9.42
+ORD-3892,2023-12-25,East,Groceries,Beverages,10,153.0,31.62
+ORD-1744,2023-12-25,South,Electronics,Laptop,3,856.83,160.14
+ORD-1146,2023-12-27,North,Stationery,Desk Organizer,8,37.79,10.24
+ORD-2916,2023-12-27,South,Stationery,Backpack,2,31.2,5.13
+ORD-1153,2023-12-27,South,Groceries,Snacks,2,119.27,9.2
+ORD-3276,2023-12-27,East,Groceries,Beverages,7,389.37,88.03
+ORD-2929,2023-12-27,East,Electronics,Headphones,10,1428.73,135.15
+ORD-2314,2023-12-27,North,Clothing,Cap,3,138.0,30.07
+ORD-2351,2023-12-28,East,Groceries,Cereal,10,174.96,26.75
+ORD-1162,2023-12-28,East,Stationery,Sticky Notes,6,119.74,38.53
+ORD-3770,2023-12-28,North,Electronics,Smartphone,7,2840.82,168.47
+ORD-1731,2023-12-28,Central,Electronics,Smart Watch,1,703.51,137.36
+ORD-2239,2023-12-28,South,Groceries,Spices,3,52.09,6.72
+ORD-1120,2023-12-29,Central,Electronics,Tablet,10,1985.34,376.5
+ORD-2047,2023-12-29,Central,Furniture,Office Chair,12,2502.81,490.39
+ORD-2795,2023-12-30,Central,Clothing,Jeans,3,333.57,70.22
+ORD-1911,2023-12-30,South,Groceries,Spices,9,243.97,37.54
+ORD-2878,2023-12-30,Central,Stationery,Backpack,11,149.0,43.02
+ORD-3646,2023-12-30,South,Stationery,Sticky Notes,4,87.56,6.93
+ORD-2636,2023-12-30,North,Groceries,Cereal,6,45.64,14.24
+ORD-1813,2023-12-30,South,Furniture,Desk,4,265.02,84.18
+ORD-1727,2023-12-31,West,Clothing,Sneakers,14,968.05,163.06
+ORD-3475,2023-12-31,North,Electronics,Laptop,12,13729.39,2500.98
+ORD-1155,2023-12-31,East,Electronics,Laptop,5,2217.68,409.4
+ORD-1114,2024-01-01,South,Clothing,Jeans,9,861.79,293.64
+ORD-2265,2024-01-01,West,Groceries,Coffee,12,548.7,38.71
+ORD-1754,2024-01-01,West,Stationery,Notebook,1,40.1,2.38
+ORD-3609,2024-01-01,West,Clothing,T-Shirt,1,25.44,4.64
+ORD-3265,2024-01-01,Central,Groceries,Coffee,4,103.39,18.13
+ORD-3995,2024-01-01,East,Groceries,Coffee,7,405.35,35.05
+ORD-2511,2024-01-01,East,Groceries,Coffee,8,428.18,113.44
+ORD-1644,2024-01-02,South,Furniture,Sofa,3,1624.61,127.46
+ORD-3814,2024-01-02,Central,Furniture,Sofa,14,7786.54,1540.75
+ORD-1414,2024-01-02,West,Electronics,Headphones,3,2417.63,197.47
+ORD-1438,2024-01-02,North,Furniture,Office Chair,6,700.65,57.38
+ORD-1457,2024-01-02,South,Furniture,Desk,7,2139.69,522.59
+ORD-2155,2024-01-02,South,Electronics,Smartphone,10,10145.03,2239.14
+ORD-1540,2024-01-02,East,Clothing,Jeans,7,518.19,96.94
+ORD-1197,2024-01-02,North,Stationery,Pen Set,10,76.61,13.06
+ORD-3837,2024-01-02,West,Furniture,Desk,10,6673.15,640.82
+ORD-2443,2024-01-02,North,Stationery,Backpack,14,229.33,77.51
+ORD-1718,2024-01-03,West,Electronics,Laptop,8,1863.07,357.96
+ORD-3635,2024-01-03,South,Groceries,Beverages,8,144.63,19.64
+ORD-2110,2024-01-03,North,Stationery,Notebook,6,230.2,13.62
+ORD-3955,2024-01-03,Central,Groceries,Spices,4,192.99,46.55
+ORD-1069,2024-01-04,West,Clothing,Jeans,9,691.48,103.1
+ORD-3210,2024-01-04,Central,Clothing,Jeans,10,310.68,96.59
+ORD-1253,2024-01-04,Central,Stationery,Backpack,14,143.43,31.0
+ORD-1049,2024-01-04,North,Electronics,Tablet,6,5870.17,1921.85
+ORD-3056,2024-01-05,East,Groceries,Beverages,3,61.12,11.9
+ORD-2130,2024-01-05,East,Electronics,Smartphone,3,3014.55,386.37
+ORD-3419,2024-01-05,South,Stationery,Notebook,14,603.94,203.87
+ORD-1946,2024-01-05,Central,Clothing,T-Shirt,5,348.91,69.37
+ORD-1191,2024-01-05,South,Stationery,Desk Organizer,12,329.71,77.47
+ORD-3972,2024-01-05,East,Groceries,Beverages,3,26.84,6.34
+ORD-3009,2024-01-05,West,Groceries,Beverages,2,82.16,14.78
+ORD-1692,2024-01-06,North,Stationery,Pen Set,10,172.3,32.36
+ORD-1142,2024-01-06,South,Stationery,Desk Organizer,3,109.93,35.48
+ORD-1986,2024-01-06,East,Electronics,Laptop,7,1119.17,109.47
+ORD-2705,2024-01-06,East,Furniture,Sofa,5,3289.97,1125.54
+ORD-3921,2024-01-06,West,Furniture,Sofa,2,587.51,48.42
+ORD-1580,2024-01-06,Central,Groceries,Snacks,14,140.34,31.54
+ORD-3587,2024-01-07,South,Electronics,Headphones,9,5477.53,785.32
+ORD-3944,2024-01-07,North,Groceries,Cereal,13,486.69,39.33
+ORD-1880,2024-01-08,West,Stationery,Notebook,5,49.9,8.69
+ORD-3540,2024-01-08,West,Furniture,Bookshelf,12,4485.17,945.53
+ORD-1516,2024-01-08,East,Clothing,Sneakers,11,540.87,161.34
+ORD-2195,2024-01-09,East,Groceries,Snacks,14,462.75,69.66
+ORD-3107,2024-01-09,South,Groceries,Coffee,5,192.54,26.76
+ORD-2932,2024-01-09,Central,Electronics,Smartphone,2,1851.13,598.81
+ORD-1266,2024-01-10,South,Furniture,Sofa,6,683.68,91.82
+ORD-1359,2024-01-10,East,Clothing,Sneakers,8,551.62,53.01
+ORD-1407,2024-01-10,North,Electronics,Headphones,4,1823.59,257.82
+ORD-1734,2024-01-10,South,Groceries,Snacks,9,401.57,69.24
+ORD-1231,2024-01-10,North,Groceries,Beverages,4,41.24,2.22
+ORD-3315,2024-01-10,East,Furniture,Desk,10,2690.27,938.46
+ORD-1232,2024-01-11,West,Electronics,Headphones,5,2064.53,631.08
+ORD-3581,2024-01-11,West,Stationery,Backpack,5,144.92,46.58
+ORD-2849,2024-01-11,Central,Clothing,T-Shirt,13,1212.74,353.72
+ORD-1929,2024-01-11,South,Clothing,Sneakers,12,1028.47,249.61
+ORD-2828,2024-01-11,West,Groceries,Cereal,6,47.28,15.78
+ORD-3196,2024-01-11,West,Clothing,T-Shirt,14,648.05,85.99
+ORD-1807,2024-01-12,North,Clothing,Sneakers,2,133.51,42.96
+ORD-3554,2024-01-12,South,Groceries,Beverages,5,103.06,19.39
+ORD-1070,2024-01-12,North,Stationery,Sticky Notes,6,245.25,16.36
+ORD-2906,2024-01-13,Central,Groceries,Beverages,14,665.95,209.56
+ORD-2052,2024-01-13,East,Furniture,Bookshelf,7,1717.3,135.61
+ORD-3767,2024-01-13,North,Groceries,Cereal,8,167.81,17.81
+ORD-3360,2024-01-13,East,Groceries,Cereal,7,255.03,60.33
+ORD-1616,2024-01-14,South,Groceries,Beverages,12,699.02,232.26
+ORD-2094,2024-01-15,West,Clothing,Cap,3,35.9,9.12
+ORD-1732,2024-01-15,East,Stationery,Backpack,11,423.85,78.71
+ORD-3695,2024-01-15,North,Furniture,Bookshelf,8,3590.44,728.63
+ORD-1746,2024-01-15,Central,Furniture,Sofa,8,3714.63,267.24
+ORD-2848,2024-01-16,South,Furniture,Desk,13,2029.57,385.33
+ORD-2363,2024-01-16,North,Groceries,Coffee,7,358.53,109.93
+ORD-1805,2024-01-16,West,Electronics,Smart Watch,10,8105.36,973.24
+ORD-3001,2024-01-16,Central,Clothing,Cap,11,453.91,115.48
+ORD-3537,2024-01-16,Central,Groceries,Snacks,10,523.92,82.23
+ORD-1661,2024-01-17,East,Groceries,Snacks,13,689.45,218.27
+ORD-1914,2024-01-18,Central,Stationery,Sticky Notes,8,114.96,35.97
+ORD-1628,2024-01-18,North,Clothing,Jeans,8,671.68,70.75
+ORD-1776,2024-01-18,South,Furniture,Sofa,10,6423.62,1401.02
+ORD-3451,2024-01-18,West,Stationery,Desk Organizer,9,272.56,51.13
+ORD-3807,2024-01-19,West,Stationery,Desk Organizer,13,488.67,25.29
+ORD-1398,2024-01-19,West,Clothing,Jacket,12,425.55,27.25
+ORD-2816,2024-01-19,Central,Furniture,Desk,5,2091.41,502.41
+ORD-2357,2024-01-19,East,Stationery,Sticky Notes,1,26.99,2.64
+ORD-2002,2024-01-20,South,Electronics,Headphones,14,11465.99,2372.25
+ORD-1750,2024-01-20,Central,Stationery,Backpack,2,17.59,1.66
+ORD-1013,2024-01-20,North,Clothing,T-Shirt,4,112.45,28.98
+ORD-3874,2024-01-21,Central,Electronics,Headphones,3,3183.44,1018.97
+ORD-2839,2024-01-21,South,Clothing,Cap,8,391.46,107.23
+ORD-1423,2024-01-21,North,Furniture,Dining Table,12,2193.2,662.23
+ORD-2147,2024-01-22,West,Furniture,Desk,1,405.44,41.25
+ORD-1621,2024-01-22,West,Stationery,Desk Organizer,5,143.37,11.02
+ORD-1316,2024-01-22,South,Furniture,Office Chair,3,818.16,59.8
+ORD-3665,2024-01-23,West,Stationery,Pen Set,9,447.84,42.23
+ORD-3061,2024-01-23,East,Stationery,Desk Organizer,8,362.79,113.59
+ORD-1634,2024-01-23,South,Clothing,Jeans,3,65.77,6.61
+ORD-3489,2024-01-23,Central,Stationery,Backpack,11,157.24,36.82
+ORD-1993,2024-01-24,South,Groceries,Beverages,4,74.18,6.03
+ORD-2723,2024-01-24,North,Clothing,T-Shirt,10,766.55,113.84
+ORD-3081,2024-01-24,West,Groceries,Spices,2,25.82,6.99
+ORD-1557,2024-01-24,West,Groceries,Cereal,9,177.05,21.09
+ORD-3004,2024-01-24,South,Stationery,Sticky Notes,7,98.37,17.63
+ORD-1482,2024-01-24,East,Groceries,Beverages,4,51.24,4.7
+ORD-1975,2024-01-24,South,Groceries,Beverages,9,330.16,32.81
+ORD-1487,2024-01-25,North,Electronics,Tablet,5,5555.87,643.87
+ORD-2831,2024-01-25,West,Clothing,Cap,5,388.2,113.5
+ORD-1271,2024-01-25,Central,Groceries,Coffee,13,468.96,103.89
+ORD-2700,2024-01-25,South,Groceries,Beverages,6,243.7,49.5
+ORD-1876,2024-01-25,North,Groceries,Snacks,12,506.89,144.25
+ORD-3169,2024-01-25,Central,Clothing,T-Shirt,5,169.56,18.2
+ORD-3548,2024-01-25,South,Electronics,Tablet,11,11258.71,3882.63
+ORD-2328,2024-01-25,East,Clothing,T-Shirt,7,818.89,250.53
+ORD-3313,2024-01-26,North,Stationery,Pen Set,10,421.76,56.83
+ORD-2581,2024-01-26,North,Groceries,Coffee,2,74.49,15.46
+ORD-1811,2024-01-26,Central,Groceries,Coffee,14,464.47,102.79
+ORD-2562,2024-01-27,East,Furniture,Dining Table,6,1575.21,542.63
+ORD-1664,2024-01-27,North,Furniture,Sofa,6,1479.52,369.52
+ORD-2708,2024-01-27,North,Clothing,Sneakers,6,128.86,12.45
+ORD-1545,2024-01-27,North,Groceries,Coffee,7,53.12,5.66
+ORD-1520,2024-01-27,Central,Clothing,Jacket,9,613.37,67.02
+ORD-3452,2024-01-28,South,Clothing,Cap,9,903.29,127.25
+ORD-3827,2024-01-28,Central,Stationery,Pen Set,6,271.15,73.45
+ORD-2092,2024-01-28,Central,Furniture,Desk,14,2829.04,695.5
+ORD-2213,2024-01-28,West,Stationery,Backpack,13,470.78,149.67
+ORD-2383,2024-01-28,South,Electronics,Smartphone,8,1050.83,200.84
+ORD-1726,2024-01-28,Central,Stationery,Backpack,12,196.34,44.32
+ORD-1615,2024-01-28,Central,Electronics,Laptop,5,5127.44,1290.6
+ORD-2253,2024-01-29,West,Furniture,Desk,5,1976.68,535.71
+ORD-3690,2024-01-29,West,Electronics,Headphones,14,5922.12,1419.92
+ORD-3834,2024-01-30,Central,Furniture,Office Chair,2,1074.25,369.45
+ORD-2296,2024-01-30,Central,Electronics,Tablet,11,4500.07,1283.81
+ORD-2943,2024-01-30,Central,Stationery,Backpack,9,40.13,5.27
+ORD-3612,2024-01-31,North,Stationery,Desk Organizer,9,308.02,67.25
+ORD-2659,2024-01-31,South,Clothing,Cap,1,25.8,6.03
+ORD-1663,2024-01-31,North,Furniture,Desk,12,1237.15,413.54
+ORD-2917,2024-01-31,West,Clothing,Cap,12,1091.71,83.93
+ORD-3146,2024-02-01,Central,Electronics,Smart Watch,1,471.9,76.4
+ORD-2989,2024-02-01,North,Clothing,Jacket,10,539.9,128.13
+ORD-2467,2024-02-01,North,Furniture,Bookshelf,12,8475.52,821.72
+ORD-3327,2024-02-01,North,Stationery,Notebook,4,93.14,25.42
+ORD-1109,2024-02-01,South,Electronics,Tablet,10,10618.65,1121.77
+ORD-1953,2024-02-01,East,Clothing,Jacket,6,618.73,140.32
+ORD-2808,2024-02-01,South,Groceries,Coffee,5,138.2,23.22
+ORD-1838,2024-02-02,North,Clothing,Sneakers,12,773.17,154.55
+ORD-2297,2024-02-02,West,Furniture,Dining Table,1,156.34,13.53
+ORD-1864,2024-02-02,East,Groceries,Coffee,10,205.06,13.43
+ORD-3308,2024-02-02,South,Electronics,Laptop,2,2309.59,450.06
+ORD-2985,2024-02-03,North,Stationery,Notebook,9,248.55,64.07
+ORD-3260,2024-02-03,Central,Stationery,Pen Set,12,157.51,48.52
+ORD-2984,2024-02-03,West,Stationery,Sticky Notes,13,322.04,30.29
+ORD-2694,2024-02-03,North,Electronics,Smart Watch,2,334.76,101.69
+ORD-2278,2024-02-03,South,Electronics,Smart Watch,1,1002.86,86.23
+ORD-3842,2024-02-04,Central,Clothing,Jacket,13,938.38,212.3
+ORD-1029,2024-02-04,West,Clothing,Sneakers,2,27.91,3.79
+ORD-2200,2024-02-04,South,Furniture,Bookshelf,6,2052.13,349.27
+ORD-3961,2024-02-04,West,Furniture,Dining Table,13,1954.41,595.91
+ORD-2638,2024-02-05,West,Electronics,Headphones,4,3680.38,1215.11
+ORD-1404,2024-02-05,West,Groceries,Coffee,9,263.08,43.32
+ORD-2677,2024-02-05,West,Electronics,Tablet,8,3498.63,866.01
+ORD-2563,2024-02-05,North,Clothing,T-Shirt,5,255.44,62.37
+ORD-2365,2024-02-05,West,Stationery,Pen Set,10,298.08,37.31
+ORD-2074,2024-02-06,Central,Groceries,Cereal,2,65.29,6.63
+ORD-3240,2024-02-06,North,Electronics,Tablet,14,16400.04,863.26
+ORD-2796,2024-02-06,South,Furniture,Sofa,3,884.85,62.91
+ORD-1495,2024-02-06,South,Electronics,Laptop,14,15479.86,4307.52
+ORD-2249,2024-02-06,North,Furniture,Bookshelf,12,8265.12,2330.62
+ORD-2221,2024-02-06,South,Furniture,Dining Table,1,253.23,45.06
+ORD-3643,2024-02-07,East,Groceries,Spices,13,103.35,24.05
+ORD-1645,2024-02-07,South,Electronics,Headphones,2,539.01,171.17
+ORD-1845,2024-02-07,East,Stationery,Backpack,1,32.99,4.5
+ORD-1296,2024-02-08,West,Furniture,Bookshelf,11,2521.57,296.2
+ORD-1689,2024-02-08,South,Electronics,Laptop,8,7877.01,1891.55
+ORD-3605,2024-02-08,South,Stationery,Pen Set,6,145.7,41.03
+ORD-3526,2024-02-08,West,Electronics,Laptop,3,2710.14,837.1
+ORD-1350,2024-02-09,East,Stationery,Desk Organizer,8,217.34,58.87
+ORD-3915,2024-02-09,East,Electronics,Headphones,4,3201.1,612.95
+ORD-2161,2024-02-09,East,Electronics,Headphones,9,9762.15,1591.73
+ORD-1201,2024-02-09,South,Groceries,Cereal,9,297.5,24.17
+ORD-2964,2024-02-10,Central,Stationery,Backpack,14,87.31,7.45
+ORD-3734,2024-02-10,West,Clothing,Cap,10,505.56,59.84
+ORD-3030,2024-02-10,West,Clothing,Jacket,8,137.94,36.63
+ORD-1009,2024-02-11,Central,Clothing,Sneakers,8,416.98,111.13
+ORD-2240,2024-02-11,East,Stationery,Pen Set,2,97.58,17.74
+ORD-1196,2024-02-11,West,Stationery,Backpack,5,176.89,55.19
+ORD-2634,2024-02-12,Central,Electronics,Headphones,3,2665.66,662.78
+ORD-3385,2024-02-12,South,Clothing,Cap,14,531.76,89.72
+ORD-3984,2024-02-12,West,Groceries,Cereal,10,493.75,49.14
+ORD-1269,2024-02-12,West,Stationery,Backpack,7,292.02,77.83
+ORD-2135,2024-02-13,Central,Stationery,Backpack,11,423.38,116.8
+ORD-1533,2024-02-13,West,Groceries,Snacks,5,135.83,32.1
+ORD-3305,2024-02-13,Central,Stationery,Pen Set,1,34.49,2.15
+ORD-3230,2024-02-13,South,Stationery,Notebook,1,3.74,0.72
+ORD-2616,2024-02-13,West,Groceries,Snacks,1,42.68,12.62
+ORD-2685,2024-02-14,North,Groceries,Cereal,5,121.23,20.01
+ORD-2215,2024-02-14,West,Stationery,Notebook,1,43.89,9.82
+ORD-1681,2024-02-15,North,Clothing,Jacket,1,22.93,5.15
+ORD-2023,2024-02-15,West,Furniture,Sofa,13,7319.85,1185.1
+ORD-1080,2024-02-15,North,Groceries,Snacks,10,345.06,64.56
+ORD-2965,2024-02-15,West,Groceries,Spices,8,123.05,10.52
+ORD-3321,2024-02-16,East,Groceries,Spices,14,247.71,41.64
+ORD-2105,2024-02-16,North,Groceries,Snacks,4,41.17,9.8
+ORD-3008,2024-02-16,West,Electronics,Tablet,5,4885.53,1184.32
+ORD-2081,2024-02-17,North,Stationery,Notebook,13,464.28,154.44
+ORD-3027,2024-02-17,West,Clothing,Jacket,10,1170.22,192.15
+ORD-1794,2024-02-17,South,Groceries,Coffee,3,91.22,29.12
+ORD-1123,2024-02-18,South,Electronics,Smartphone,12,9462.44,665.69
+ORD-1543,2024-02-18,Central,Furniture,Sofa,4,3120.85,507.94
+ORD-1334,2024-02-18,North,Clothing,Jeans,3,64.76,15.05
+ORD-2933,2024-02-18,Central,Furniture,Bookshelf,1,103.36,31.76
+ORD-1193,2024-02-18,West,Stationery,Desk Organizer,3,130.45,39.65
+ORD-1439,2024-02-18,West,Stationery,Sticky Notes,14,332.86,81.37
+ORD-1019,2024-02-19,South,Clothing,Sneakers,10,386.91,84.15
+ORD-2651,2024-02-19,East,Furniture,Sofa,14,4311.89,920.3
+ORD-2199,2024-02-19,North,Electronics,Smart Watch,8,1087.31,166.21
+ORD-3097,2024-02-19,East,Clothing,Jeans,13,616.99,135.21
+ORD-1757,2024-02-19,North,Clothing,Cap,3,107.24,26.41
+ORD-3815,2024-02-20,North,Furniture,Dining Table,4,601.56,108.36
+ORD-2473,2024-02-20,South,Electronics,Smart Watch,6,5657.34,1196.52
+ORD-3374,2024-02-20,West,Groceries,Spices,5,91.68,9.65
+ORD-3011,2024-02-20,East,Furniture,Sofa,6,364.44,96.86
+ORD-1819,2024-02-20,West,Clothing,T-Shirt,4,316.56,84.98
+ORD-1752,2024-02-21,Central,Electronics,Laptop,1,1119.0,239.71
+ORD-2539,2024-02-22,West,Electronics,Tablet,1,487.44,159.06
+ORD-3376,2024-02-22,East,Electronics,Smart Watch,1,258.43,63.4
+ORD-2205,2024-02-22,South,Electronics,Smart Watch,5,5706.57,1404.08
+ORD-1309,2024-02-23,South,Electronics,Smartphone,13,2459.81,522.02
+ORD-1008,2024-02-23,North,Clothing,Cap,10,1049.41,72.48
+ORD-3041,2024-02-23,East,Clothing,Cap,14,1290.38,279.85
+ORD-2482,2024-02-23,Central,Furniture,Sofa,12,8207.61,2519.53
+ORD-1461,2024-02-23,West,Stationery,Desk Organizer,7,89.54,14.02
+ORD-1710,2024-02-23,North,Stationery,Sticky Notes,6,154.95,40.48
+ORD-3487,2024-02-23,East,Furniture,Desk,9,4698.34,1473.6
+ORD-2434,2024-02-24,South,Electronics,Headphones,7,3473.52,716.57
+ORD-1854,2024-02-24,North,Furniture,Office Chair,8,2419.72,775.4
+ORD-1040,2024-02-24,North,Stationery,Sticky Notes,9,336.49,29.71
+ORD-1085,2024-02-24,North,Electronics,Headphones,8,6086.73,1406.74
+ORD-3410,2024-02-24,South,Furniture,Office Chair,5,3886.3,827.71
+ORD-3618,2024-02-25,North,Groceries,Spices,14,147.36,21.86
+ORD-1711,2024-02-25,North,Electronics,Laptop,10,4402.89,693.3
+ORD-2189,2024-02-25,North,Furniture,Sofa,7,1540.09,128.1
+ORD-1440,2024-02-26,North,Furniture,Office Chair,2,387.17,120.2
+ORD-3678,2024-02-26,East,Electronics,Headphones,8,1513.83,324.36
+ORD-1181,2024-02-26,South,Stationery,Desk Organizer,14,158.39,26.31
+ORD-3227,2024-02-26,East,Groceries,Snacks,5,194.0,61.81
+ORD-1287,2024-02-26,East,Furniture,Dining Table,10,1164.17,249.1
+ORD-1402,2024-02-27,West,Furniture,Bookshelf,14,9469.15,1550.21
+ORD-2191,2024-02-27,West,Furniture,Office Chair,4,456.25,28.7
+ORD-3783,2024-02-27,East,Electronics,Tablet,14,8140.97,1583.91
+ORD-1238,2024-02-28,East,Stationery,Desk Organizer,8,337.33,102.27
+ORD-1145,2024-02-28,West,Groceries,Spices,7,100.36,15.16
+ORD-3791,2024-02-29,East,Stationery,Backpack,8,399.82,92.56
+ORD-2981,2024-02-29,North,Furniture,Dining Table,11,3625.6,630.55
+ORD-1491,2024-03-01,North,Furniture,Bookshelf,14,5613.2,1551.32
+ORD-1972,2024-03-01,East,Clothing,Jacket,12,136.63,9.06
+ORD-2305,2024-03-01,South,Furniture,Sofa,8,788.06,97.25
+ORD-3636,2024-03-01,North,Electronics,Smartphone,9,3402.41,199.78
+ORD-1966,2024-03-02,West,Stationery,Backpack,9,399.18,58.84
+ORD-2894,2024-03-03,North,Clothing,Sneakers,10,669.95,53.49
+ORD-2270,2024-03-03,South,Clothing,Sneakers,9,106.98,32.86
+ORD-1556,2024-03-03,South,Groceries,Snacks,12,221.04,74.59
+ORD-2647,2024-03-03,North,Groceries,Snacks,11,289.21,49.4
+ORD-1639,2024-03-03,North,Clothing,Jacket,2,63.78,15.41
+ORD-3392,2024-03-03,Central,Clothing,Jeans,13,328.03,21.71
+ORD-2122,2024-03-04,South,Furniture,Desk,1,610.81,104.77
+ORD-2821,2024-03-04,North,Stationery,Notebook,4,129.78,17.42
+ORD-3154,2024-03-04,West,Electronics,Laptop,4,1970.24,210.53
+ORD-3447,2024-03-04,South,Furniture,Dining Table,4,1852.77,524.47
+ORD-3193,2024-03-05,West,Stationery,Backpack,2,76.66,17.21
+ORD-2448,2024-03-05,North,Clothing,Sneakers,1,18.53,3.26
+ORD-2987,2024-03-05,Central,Stationery,Notebook,2,65.75,17.36
+ORD-3386,2024-03-06,East,Groceries,Spices,13,220.04,67.6
+ORD-1235,2024-03-06,West,Groceries,Coffee,3,119.17,31.08
+ORD-3445,2024-03-06,Central,Clothing,Jeans,2,132.27,25.54
+ORD-2242,2024-03-07,East,Groceries,Cereal,3,121.03,34.82
+ORD-2865,2024-03-07,West,Stationery,Desk Organizer,9,33.85,2.47
+ORD-3724,2024-03-07,East,Groceries,Snacks,4,185.99,63.94
+ORD-2722,2024-03-07,East,Clothing,T-Shirt,8,150.22,14.21
+ORD-1611,2024-03-07,North,Clothing,Jacket,2,162.57,46.01
+ORD-2163,2024-03-07,Central,Furniture,Sofa,7,1138.86,335.99
+ORD-2960,2024-03-07,East,Stationery,Desk Organizer,1,3.43,0.41
+ORD-2549,2024-03-08,North,Clothing,Jacket,4,421.63,110.47
+ORD-1625,2024-03-08,North,Electronics,Tablet,1,611.49,176.76
+ORD-3143,2024-03-08,North,Groceries,Spices,12,171.59,44.04
+ORD-3179,2024-03-09,East,Groceries,Snacks,11,501.75,27.16
+ORD-3477,2024-03-09,East,Furniture,Sofa,5,1588.71,249.21
+ORD-1800,2024-03-09,North,Furniture,Office Chair,4,1135.82,100.47
+ORD-2481,2024-03-09,South,Groceries,Spices,4,40.26,11.69
+ORD-2931,2024-03-10,Central,Electronics,Laptop,7,7709.77,2591.25
+ORD-1089,2024-03-10,East,Clothing,Cap,1,72.13,13.42
+ORD-1060,2024-03-10,South,Groceries,Coffee,6,202.79,58.59
+ORD-2689,2024-03-10,South,Electronics,Tablet,10,5080.98,907.96
+ORD-2900,2024-03-11,West,Electronics,Laptop,5,5668.18,299.96
+ORD-2416,2024-03-11,South,Clothing,Jeans,10,538.83,94.3
+ORD-1786,2024-03-12,North,Clothing,Sneakers,13,1518.84,333.78
+ORD-3931,2024-03-12,Central,Groceries,Beverages,11,268.65,92.32
+ORD-1058,2024-03-13,East,Clothing,Jeans,12,236.7,45.92
+ORD-3147,2024-03-13,South,Stationery,Desk Organizer,10,37.27,3.15
+ORD-1360,2024-03-13,South,Clothing,Sneakers,8,138.54,32.54
+ORD-1393,2024-03-13,West,Furniture,Office Chair,7,2653.79,683.63
+ORD-1803,2024-03-13,Central,Electronics,Tablet,5,2271.61,466.74
+ORD-2117,2024-03-14,East,Clothing,Cap,5,321.72,28.5
+ORD-3393,2024-03-14,South,Clothing,Cap,13,1071.87,281.99
+ORD-1468,2024-03-14,South,Furniture,Office Chair,13,6452.47,1722.3
+ORD-2042,2024-03-14,West,Furniture,Bookshelf,7,5488.6,1092.82
+ORD-2556,2024-03-14,South,Groceries,Snacks,8,291.79,56.09
+ORD-1394,2024-03-14,Central,Electronics,Laptop,9,6542.53,1015.7
+ORD-1565,2024-03-14,East,Clothing,Sneakers,10,1036.97,228.85
+ORD-2194,2024-03-14,Central,Furniture,Office Chair,8,697.72,154.59
+ORD-1164,2024-03-14,South,Stationery,Notebook,3,53.03,6.31
+ORD-1361,2024-03-14,East,Stationery,Backpack,8,398.96,23.54
+ORD-1843,2024-03-15,East,Electronics,Headphones,3,2498.59,499.38
+ORD-1626,2024-03-15,Central,Furniture,Office Chair,7,3465.33,1117.58
+ORD-2157,2024-03-15,North,Stationery,Desk Organizer,6,253.92,31.64
+ORD-1113,2024-03-15,East,Stationery,Pen Set,9,124.53,37.26
+ORD-1459,2024-03-15,East,Furniture,Sofa,7,4209.49,439.33
+ORD-2285,2024-03-15,South,Groceries,Snacks,4,86.12,10.15
+ORD-2778,2024-03-16,South,Clothing,Jeans,14,1402.62,320.31
+ORD-2048,2024-03-16,West,Furniture,Dining Table,6,4212.95,1333.22
+ORD-2644,2024-03-16,North,Furniture,Bookshelf,12,3151.33,673.99
+ORD-2261,2024-03-16,North,Furniture,Office Chair,14,4768.64,1454.74
+ORD-2622,2024-03-16,East,Electronics,Smart Watch,1,723.51,119.38
+ORD-3809,2024-03-17,East,Clothing,Jacket,8,437.95,48.21
+ORD-2711,2024-03-18,West,Clothing,T-Shirt,7,362.53,65.62
+ORD-3696,2024-03-18,South,Clothing,Jacket,7,312.42,80.34
+ORD-3823,2024-03-18,Central,Stationery,Desk Organizer,14,680.32,230.01
+ORD-1450,2024-03-18,South,Clothing,Jeans,7,212.03,13.86
+ORD-1092,2024-03-18,Central,Electronics,Tablet,3,3221.87,744.12
+ORD-2502,2024-03-18,East,Groceries,Coffee,2,54.78,11.5
+ORD-1251,2024-03-18,East,Clothing,Cap,4,447.28,64.39
+ORD-3407,2024-03-19,East,Clothing,Sneakers,11,1144.33,161.85
+ORD-2290,2024-03-19,West,Clothing,Jacket,14,1148.55,286.7
+ORD-2058,2024-03-19,Central,Groceries,Beverages,13,455.46,87.75
+ORD-1546,2024-03-20,East,Clothing,Sneakers,2,216.53,41.81
+ORD-2861,2024-03-20,Central,Furniture,Sofa,8,1719.73,212.3
+ORD-1396,2024-03-20,Central,Clothing,Cap,1,11.84,2.09
+ORD-2171,2024-03-20,Central,Electronics,Smartphone,1,1160.06,330.17
+ORD-1700,2024-03-21,West,Clothing,Jeans,5,80.11,16.1
+ORD-3256,2024-03-21,Central,Stationery,Backpack,8,396.43,80.38
+ORD-3252,2024-03-21,Central,Groceries,Snacks,13,537.67,66.55
+ORD-2577,2024-03-21,North,Stationery,Notebook,9,385.18,47.18
+ORD-3772,2024-03-22,East,Stationery,Pen Set,11,71.22,13.83
+ORD-2300,2024-03-22,South,Furniture,Desk,2,1149.3,153.1
+ORD-2408,2024-03-22,South,Clothing,Jeans,13,810.18,197.02
+ORD-3160,2024-03-23,East,Stationery,Sticky Notes,6,69.65,7.96
+ORD-3111,2024-03-23,East,Stationery,Notebook,10,124.1,8.14
+ORD-3732,2024-03-24,Central,Stationery,Sticky Notes,9,41.65,14.07
+ORD-1173,2024-03-24,East,Clothing,Sneakers,14,934.15,324.75
+ORD-1753,2024-03-24,North,Electronics,Smartphone,10,10832.88,2590.42
+ORD-3741,2024-03-25,West,Furniture,Office Chair,9,5513.87,1126.92
+ORD-2143,2024-03-25,East,Electronics,Tablet,4,4647.65,996.19
+ORD-3939,2024-03-26,West,Groceries,Cereal,4,102.94,23.26
+ORD-3320,2024-03-26,East,Electronics,Tablet,5,3034.5,724.16
+ORD-1372,2024-03-26,West,Clothing,Cap,6,671.9,62.42
+ORD-1770,2024-03-26,North,Groceries,Spices,6,331.56,53.72
+ORD-3483,2024-03-26,West,Electronics,Smartphone,2,2081.99,535.66
+ORD-2730,2024-03-26,North,Furniture,Sofa,2,312.73,53.19
+ORD-3362,2024-03-26,West,Clothing,Cap,1,22.67,7.14
+ORD-3450,2024-03-26,West,Furniture,Bookshelf,14,6112.16,313.1
+ORD-2721,2024-03-27,North,Stationery,Sticky Notes,11,331.26,29.09
+ORD-3132,2024-03-27,South,Groceries,Beverages,14,186.35,16.3
+ORD-3792,2024-03-27,East,Stationery,Notebook,3,87.56,6.62
+ORD-2277,2024-03-27,North,Electronics,Smartphone,14,14674.0,1136.66
+ORD-1498,2024-03-27,East,Furniture,Desk,2,864.95,83.67
+ORD-3610,2024-03-27,North,Furniture,Dining Table,8,2336.76,580.78
+ORD-1672,2024-03-27,West,Groceries,Coffee,13,624.74,181.0
+ORD-3286,2024-03-27,Central,Stationery,Sticky Notes,9,269.13,52.75
+ORD-3366,2024-03-27,South,Groceries,Spices,7,241.41,31.73
+ORD-3271,2024-03-28,North,Groceries,Beverages,2,115.74,23.27
+ORD-2000,2024-03-29,Central,Clothing,Cap,11,811.76,164.15
+ORD-2792,2024-03-29,North,Furniture,Desk,7,1550.15,232.4
+ORD-2607,2024-03-29,North,Stationery,Pen Set,9,59.04,3.18
+ORD-3563,2024-03-29,West,Electronics,Headphones,1,418.05,145.38
+ORD-1118,2024-03-29,Central,Groceries,Spices,12,377.19,112.18
+ORD-3664,2024-03-30,North,Clothing,Jacket,5,241.01,26.57
+ORD-1351,2024-03-30,Central,Furniture,Desk,8,3894.08,576.29
+ORD-1165,2024-03-30,East,Furniture,Office Chair,14,1445.59,365.38
+ORD-3082,2024-03-30,North,Groceries,Spices,8,146.46,47.01
+ORD-2283,2024-03-30,South,Stationery,Desk Organizer,5,92.95,9.71
+ORD-1241,2024-03-31,Central,Stationery,Sticky Notes,12,442.87,136.79
+ORD-2738,2024-03-31,North,Electronics,Headphones,1,99.18,25.42
+ORD-3558,2024-03-31,South,Clothing,T-Shirt,2,205.75,21.1
+ORD-2601,2024-03-31,East,Stationery,Pen Set,14,389.05,79.51
+ORD-1442,2024-04-01,Central,Clothing,Cap,8,149.77,25.3
+ORD-1783,2024-04-01,East,Electronics,Smart Watch,9,4580.01,1526.05
+ORD-1224,2024-04-01,Central,Furniture,Bookshelf,12,2263.0,276.0
+ORD-3667,2024-04-02,West,Furniture,Bookshelf,12,5111.2,1086.01
+ORD-1091,2024-04-02,East,Furniture,Sofa,1,175.55,20.47
+ORD-2377,2024-04-03,North,Electronics,Laptop,8,9458.21,1505.93
+ORD-1761,2024-04-03,Central,Clothing,Jeans,10,764.59,159.18
+ORD-1513,2024-04-03,South,Groceries,Coffee,12,509.24,103.52
+ORD-1276,2024-04-03,North,Groceries,Spices,7,285.88,41.36
+ORD-3788,2024-04-03,Central,Stationery,Pen Set,3,44.54,3.58
+ORD-3128,2024-04-03,West,Electronics,Tablet,5,4233.74,1445.35
+ORD-1228,2024-04-04,North,Electronics,Headphones,12,9897.4,824.42
+ORD-3425,2024-04-04,East,Furniture,Sofa,11,4930.42,364.0
+ORD-1931,2024-04-04,Central,Electronics,Laptop,2,1412.58,392.99
+ORD-3495,2024-04-04,North,Clothing,Cap,5,176.67,27.6
+ORD-3844,2024-04-05,South,Electronics,Tablet,1,859.92,228.73
+ORD-2526,2024-04-05,South,Electronics,Headphones,5,2129.95,452.1
+ORD-3296,2024-04-05,West,Groceries,Beverages,13,504.38,41.46
+ORD-3886,2024-04-06,North,Electronics,Laptop,11,7301.39,1812.97
+ORD-3077,2024-04-06,South,Furniture,Desk,1,533.34,164.62
+ORD-3947,2024-04-06,East,Groceries,Snacks,9,494.37,49.45
+ORD-1763,2024-04-06,East,Electronics,Tablet,14,10360.0,575.13
+ORD-1878,2024-04-06,South,Groceries,Cereal,4,210.84,31.61
+ORD-2014,2024-04-06,North,Groceries,Coffee,10,58.65,14.57
+ORD-2593,2024-04-06,West,Groceries,Spices,9,50.55,17.6
+ORD-2425,2024-04-07,West,Electronics,Smartphone,14,5855.08,1108.72
+ORD-1735,2024-04-07,Central,Groceries,Spices,8,348.44,98.21
+ORD-3373,2024-04-07,East,Furniture,Bookshelf,11,1299.13,357.94
+ORD-2223,2024-04-07,South,Stationery,Desk Organizer,11,451.31,149.63
+ORD-1490,2024-04-08,South,Furniture,Desk,8,2799.52,707.37
+ORD-1712,2024-04-08,East,Furniture,Bookshelf,13,5369.2,448.28
+ORD-1848,2024-04-08,Central,Stationery,Backpack,6,235.43,42.51
+ORD-1836,2024-04-08,West,Clothing,T-Shirt,7,750.87,169.52
+ORD-1730,2024-04-08,Central,Clothing,Jeans,2,100.31,7.26
+ORD-1885,2024-04-08,South,Groceries,Beverages,7,287.62,56.25
+ORD-2504,2024-04-08,West,Groceries,Spices,6,85.47,7.62
+ORD-2455,2024-04-09,South,Groceries,Beverages,11,596.49,161.37
+ORD-2585,2024-04-09,South,Stationery,Backpack,9,381.1,92.7
+ORD-1714,2024-04-09,West,Electronics,Headphones,9,5589.31,768.87
+ORD-1280,2024-04-09,West,Furniture,Sofa,11,1281.77,231.55
+ORD-2976,2024-04-10,North,Groceries,Snacks,7,177.93,11.74
+ORD-3900,2024-04-11,Central,Groceries,Coffee,10,399.75,98.33
+ORD-1899,2024-04-11,West,Stationery,Pen Set,1,27.39,6.35
+ORD-2972,2024-04-11,East,Stationery,Pen Set,5,78.06,12.88
+ORD-2675,2024-04-12,North,Groceries,Cereal,14,455.79,64.19
+ORD-3280,2024-04-13,South,Electronics,Laptop,6,6272.85,902.79
+ORD-2633,2024-04-13,Central,Clothing,Jacket,1,108.11,15.88
+ORD-1799,2024-04-13,South,Clothing,Jacket,12,1009.94,350.37
+ORD-1492,2024-04-14,South,Electronics,Smart Watch,14,7370.71,1089.13
+ORD-2233,2024-04-14,South,Stationery,Backpack,14,669.74,136.16
+ORD-3277,2024-04-14,West,Electronics,Smart Watch,5,4422.16,434.98
+ORD-1820,2024-04-15,Central,Groceries,Coffee,7,377.2,82.6
+ORD-3810,2024-04-15,South,Furniture,Bookshelf,10,5133.65,1378.9
+ORD-2032,2024-04-15,East,Groceries,Cereal,7,249.92,34.49
+ORD-1623,2024-04-15,South,Stationery,Desk Organizer,11,198.47,55.36
+ORD-1095,2024-04-15,West,Groceries,Spices,5,105.98,29.58
+ORD-1390,2024-04-15,West,Clothing,Jeans,5,411.37,60.9
+ORD-2494,2024-04-16,South,Groceries,Cereal,10,126.67,39.82
+ORD-1518,2024-04-16,Central,Clothing,Jeans,12,822.53,236.53
+ORD-1211,2024-04-16,Central,Furniture,Desk,12,6264.9,1676.15
+ORD-3761,2024-04-16,East,Furniture,Dining Table,13,4438.34,844.17
+ORD-2453,2024-04-16,South,Electronics,Smart Watch,4,1754.53,164.99
+ORD-1777,2024-04-16,South,Stationery,Backpack,2,13.96,1.2
+ORD-3760,2024-04-16,West,Electronics,Smart Watch,8,6033.25,1765.1
+ORD-2889,2024-04-16,East,Groceries,Snacks,4,140.82,24.3
+ORD-2175,2024-04-17,West,Furniture,Bookshelf,5,2714.35,757.55
+ORD-3853,2024-04-17,North,Groceries,Beverages,12,267.26,55.17
+ORD-3570,2024-04-17,West,Groceries,Beverages,2,76.4,13.44
+ORD-3110,2024-04-17,East,Groceries,Spices,14,426.66,136.97
+ORD-2962,2024-04-17,West,Furniture,Bookshelf,11,5919.01,940.98
+ORD-1680,2024-04-17,East,Electronics,Smartphone,6,1062.08,113.98
+ORD-1789,2024-04-17,Central,Electronics,Smartphone,7,2619.52,382.13
+ORD-1896,2024-04-18,South,Stationery,Pen Set,3,144.5,7.79
+ORD-3998,2024-04-18,East,Clothing,Cap,1,32.91,4.83
+ORD-2523,2024-04-18,North,Stationery,Sticky Notes,1,19.6,3.68
+ORD-2690,2024-04-18,North,Groceries,Spices,11,203.36,49.13
+ORD-1376,2024-04-18,East,Stationery,Sticky Notes,1,27.11,7.08
+ORD-1642,2024-04-19,West,Stationery,Notebook,1,39.69,6.29
+ORD-3516,2024-04-19,South,Groceries,Spices,9,463.01,138.68
+ORD-3594,2024-04-19,West,Furniture,Dining Table,5,962.92,71.6
+ORD-1258,2024-04-20,Central,Electronics,Smart Watch,9,9561.07,1864.62
+ORD-2209,2024-04-20,East,Groceries,Snacks,4,183.93,14.93
+ORD-1428,2024-04-20,East,Stationery,Backpack,4,83.44,19.37
+ORD-1801,2024-04-20,North,Furniture,Dining Table,14,9974.59,761.21
+ORD-1496,2024-04-21,Central,Electronics,Headphones,1,356.6,72.58
+ORD-2531,2024-04-22,East,Furniture,Bookshelf,11,7877.49,1327.02
+ORD-1541,2024-04-22,West,Groceries,Beverages,6,170.86,10.1
+ORD-1796,2024-04-22,East,Electronics,Tablet,13,6379.91,746.3
+ORD-2068,2024-04-22,West,Furniture,Dining Table,8,704.59,200.21
+ORD-2071,2024-04-22,East,Clothing,T-Shirt,1,48.08,4.2
+ORD-1586,2024-04-22,North,Clothing,Jacket,8,885.05,245.77
+ORD-3543,2024-04-23,South,Clothing,Cap,7,777.39,170.38
+ORD-3897,2024-04-23,North,Clothing,Cap,7,435.55,115.93
+ORD-1305,2024-04-24,South,Electronics,Laptop,4,4572.45,1200.48
+ORD-3382,2024-04-24,East,Clothing,Jacket,10,273.09,66.18
+ORD-3289,2024-04-25,West,Stationery,Pen Set,6,132.87,23.91
+ORD-2528,2024-04-25,South,Stationery,Sticky Notes,6,85.45,19.4
+ORD-1806,2024-04-25,Central,Electronics,Smartphone,13,5675.21,1721.41
+ORD-3076,2024-04-25,North,Electronics,Smart Watch,5,5909.51,1460.08
+ORD-2811,2024-04-25,North,Groceries,Beverages,3,135.1,29.84
+ORD-1795,2024-04-25,West,Stationery,Notebook,5,22.3,4.82
+ORD-2586,2024-04-25,South,Clothing,Cap,2,215.56,65.32
+ORD-2759,2024-04-26,Central,Electronics,Tablet,9,10700.07,612.17
+ORD-3533,2024-04-26,West,Groceries,Cereal,8,456.7,51.79
+ORD-1177,2024-04-26,Central,Furniture,Sofa,9,1072.57,354.95
+ORD-1467,2024-04-26,North,Furniture,Dining Table,3,1537.86,152.84
+ORD-3285,2024-04-27,Central,Furniture,Bookshelf,11,5461.64,725.51
+ORD-1729,2024-04-27,East,Electronics,Smartphone,1,589.74,79.69
+ORD-1188,2024-04-27,North,Stationery,Desk Organizer,5,236.44,67.42
+ORD-2491,2024-04-28,South,Stationery,Sticky Notes,3,134.03,13.52
+ORD-2879,2024-04-28,West,Electronics,Smart Watch,3,2648.27,603.28
+ORD-1603,2024-04-28,South,Clothing,Jeans,10,131.68,24.35
+ORD-2007,2024-04-29,North,Clothing,Sneakers,12,470.29,66.8
+ORD-1364,2024-04-29,West,Clothing,Cap,14,153.41,36.69
+ORD-1011,2024-04-29,Central,Clothing,Cap,4,345.71,47.95
+ORD-2913,2024-04-29,South,Clothing,T-Shirt,10,497.99,113.08
+ORD-1220,2024-04-30,North,Groceries,Coffee,7,93.56,21.95
+ORD-3500,2024-04-30,East,Groceries,Beverages,5,154.89,12.7
+ORD-1908,2024-05-01,East,Groceries,Spices,10,243.18,35.47
+ORD-1861,2024-05-01,North,Electronics,Tablet,14,4427.34,368.79
+ORD-3903,2024-05-01,East,Electronics,Tablet,8,5739.48,1522.87
+ORD-3355,2024-05-02,Central,Stationery,Sticky Notes,1,16.88,3.14
+ORD-2496,2024-05-02,South,Clothing,Jacket,9,1028.41,283.3
+ORD-3857,2024-05-02,East,Clothing,T-Shirt,7,171.73,11.26
+ORD-3459,2024-05-03,West,Groceries,Snacks,4,52.06,6.06
+ORD-3562,2024-05-03,West,Clothing,Jeans,3,321.91,42.45
+ORD-1283,2024-05-03,Central,Furniture,Desk,12,1250.28,152.22
+ORD-3013,2024-05-03,West,Clothing,Sneakers,13,871.25,294.47
+ORD-1779,2024-05-04,Central,Electronics,Smart Watch,9,3266.07,811.92
+ORD-1604,2024-05-05,Central,Groceries,Snacks,9,373.85,20.83
+ORD-1093,2024-05-05,West,Groceries,Spices,6,34.29,3.85
+ORD-1198,2024-05-05,North,Furniture,Dining Table,14,2787.94,143.77
+ORD-3006,2024-05-06,North,Electronics,Tablet,13,4698.33,1096.02
+ORD-1385,2024-05-06,East,Electronics,Smart Watch,8,3699.17,251.65
+ORD-3057,2024-05-06,South,Clothing,Jacket,1,97.88,29.51
+ORD-3723,2024-05-06,South,Groceries,Beverages,5,186.31,58.68
+ORD-2983,2024-05-06,Central,Clothing,Sneakers,3,38.56,9.59
+ORD-2513,2024-05-06,West,Furniture,Office Chair,1,261.27,28.94
+ORD-3387,2024-05-07,Central,Groceries,Coffee,6,124.65,6.41
+ORD-1363,2024-05-08,East,Furniture,Desk,7,1608.11,161.21
+ORD-2489,2024-05-08,Central,Furniture,Desk,5,332.81,65.78
+ORD-2561,2024-05-08,North,Groceries,Snacks,10,196.66,63.59
+ORD-3440,2024-05-08,West,Clothing,T-Shirt,11,878.94,209.2
+ORD-2801,2024-05-08,Central,Furniture,Dining Table,11,837.87,78.45
+ORD-1180,2024-05-08,East,Groceries,Coffee,4,68.58,16.92
+ORD-2869,2024-05-09,North,Stationery,Notebook,2,37.51,3.16
+ORD-3673,2024-05-09,North,Stationery,Backpack,10,316.31,73.64
+ORD-1577,2024-05-09,North,Clothing,Jeans,5,414.23,59.94
+ORD-3326,2024-05-09,West,Electronics,Headphones,13,7213.88,1030.85
+ORD-2003,2024-05-09,North,Stationery,Desk Organizer,4,189.03,58.51
+ORD-3784,2024-05-10,West,Stationery,Pen Set,14,142.34,41.49
+ORD-3818,2024-05-10,East,Furniture,Office Chair,9,6298.5,1775.86
+ORD-3782,2024-05-10,West,Groceries,Coffee,4,49.59,5.88
+ORD-1633,2024-05-10,West,Clothing,Sneakers,11,762.99,61.57
+ORD-2187,2024-05-11,East,Groceries,Cereal,4,228.77,45.95
+ORD-3209,2024-05-11,North,Electronics,Smart Watch,6,2906.32,834.6
+ORD-2412,2024-05-12,West,Furniture,Desk,12,4743.85,1437.86
+ORD-1504,2024-05-12,South,Furniture,Sofa,2,627.54,90.89
+ORD-2119,2024-05-12,North,Stationery,Desk Organizer,8,72.43,22.21
+ORD-1827,2024-05-12,West,Electronics,Smartphone,10,4667.85,1383.19
+ORD-1353,2024-05-13,East,Groceries,Spices,3,131.52,11.81
+ORD-3471,2024-05-13,Central,Electronics,Tablet,9,9107.63,2537.28
+ORD-3640,2024-05-13,North,Groceries,Coffee,9,222.98,17.12
+ORD-3680,2024-05-13,West,Groceries,Beverages,1,54.69,10.22
+ORD-1312,2024-05-14,West,Electronics,Laptop,12,4825.78,1302.04
+ORD-2138,2024-05-14,Central,Furniture,Dining Table,7,637.59,140.23
+ORD-3839,2024-05-14,Central,Clothing,Cap,11,1070.04,310.27
+ORD-3808,2024-05-15,North,Stationery,Notebook,2,90.46,12.64
+ORD-1281,2024-05-15,North,Electronics,Smartphone,7,3289.07,1125.71
+ORD-3743,2024-05-15,West,Clothing,Jeans,9,770.02,182.82
+ORD-2717,2024-05-15,South,Electronics,Laptop,11,12911.56,763.65
+ORD-3415,2024-05-15,North,Furniture,Bookshelf,6,742.58,241.33
+ORD-1499,2024-05-15,South,Clothing,Jeans,6,240.83,37.5
+ORD-2054,2024-05-15,Central,Clothing,Jacket,7,202.52,19.82
+ORD-1816,2024-05-16,East,Groceries,Spices,6,220.42,28.82
+ORD-1938,2024-05-16,Central,Groceries,Beverages,9,97.91,29.45
+ORD-2063,2024-05-16,West,Furniture,Desk,7,4713.86,375.21
+ORD-3197,2024-05-16,East,Electronics,Headphones,7,3094.11,294.48
+ORD-2335,2024-05-16,Central,Stationery,Pen Set,14,457.85,132.87
+ORD-1613,2024-05-17,South,Stationery,Backpack,6,47.23,12.31
+ORD-3641,2024-05-17,South,Groceries,Snacks,7,412.18,114.27
+ORD-1010,2024-05-17,East,Electronics,Smartphone,10,5720.57,1479.65
+ORD-1662,2024-05-18,Central,Stationery,Notebook,4,49.44,8.77
+ORD-3629,2024-05-18,East,Electronics,Headphones,13,14282.72,3317.95
+ORD-3200,2024-05-18,Central,Electronics,Tablet,13,6926.68,1715.64
+ORD-3229,2024-05-19,Central,Furniture,Sofa,10,6116.18,1902.12
+ORD-1348,2024-05-19,East,Clothing,Cap,1,60.94,18.11
+ORD-1003,2024-05-19,East,Stationery,Backpack,7,286.96,40.57
+ORD-2380,2024-05-20,Central,Stationery,Pen Set,4,163.52,16.97
+ORD-2840,2024-05-20,South,Stationery,Desk Organizer,8,229.94,76.52
+ORD-2085,2024-05-20,South,Stationery,Backpack,14,565.97,101.6
+ORD-2114,2024-05-20,North,Groceries,Beverages,5,128.64,32.35
+ORD-2791,2024-05-20,West,Furniture,Desk,1,415.17,114.81
+ORD-3215,2024-05-20,West,Groceries,Snacks,4,232.27,46.92
+ORD-1285,2024-05-21,Central,Clothing,Jacket,13,685.08,105.2
+ORD-3935,2024-05-22,South,Furniture,Office Chair,9,5924.96,1528.68
+ORD-2214,2024-05-22,North,Clothing,Cap,10,1185.48,253.3
+ORD-1443,2024-05-22,Central,Clothing,Jacket,11,743.63,149.28
+ORD-2613,2024-05-22,West,Groceries,Beverages,10,414.76,72.47
+ORD-1429,2024-05-22,East,Electronics,Laptop,4,938.31,71.59
+ORD-3189,2024-05-22,South,Groceries,Spices,9,127.12,18.26
+ORD-3152,2024-05-22,West,Groceries,Coffee,2,108.64,22.09
+ORD-1307,2024-05-23,North,Electronics,Smartphone,11,1519.35,130.15
+ORD-1576,2024-05-23,South,Stationery,Notebook,2,43.41,14.3
+ORD-2827,2024-05-23,East,Stationery,Desk Organizer,1,19.12,3.88
+ORD-3309,2024-05-23,North,Electronics,Smartphone,5,3140.09,389.75
+ORD-3707,2024-05-23,West,Groceries,Snacks,7,302.72,55.74
+ORD-1902,2024-05-23,West,Stationery,Notebook,4,174.76,46.72
+ORD-1256,2024-05-23,North,Clothing,Sneakers,2,156.55,9.68
+ORD-2196,2024-05-23,West,Clothing,Cap,5,211.88,43.33
+ORD-2557,2024-05-24,South,Groceries,Cereal,6,150.62,37.14
+ORD-2788,2024-05-24,North,Groceries,Cereal,9,134.58,24.91
+ORD-2264,2024-05-25,North,Clothing,T-Shirt,3,206.57,29.82
+ORD-1981,2024-05-25,West,Stationery,Sticky Notes,6,38.9,7.37
+ORD-2125,2024-05-26,South,Clothing,T-Shirt,3,290.66,50.44
+ORD-1076,2024-05-27,West,Stationery,Backpack,9,126.7,30.42
+ORD-3109,2024-05-27,West,Clothing,Jeans,1,81.55,19.31
+ORD-2874,2024-05-27,East,Stationery,Notebook,13,448.74,52.78
+ORD-2825,2024-05-27,Central,Furniture,Office Chair,3,821.69,100.96
+ORD-1849,2024-05-27,North,Furniture,Desk,4,2982.58,244.09
+ORD-3739,2024-05-28,South,Electronics,Tablet,6,4744.24,587.66
+ORD-1594,2024-05-28,East,Electronics,Headphones,11,12093.62,1730.73
+ORD-1392,2024-05-28,North,Groceries,Beverages,14,677.91,148.04
+ORD-1828,2024-05-28,East,Furniture,Office Chair,14,7436.14,1427.47
+ORD-2525,2024-05-28,North,Clothing,Sneakers,4,315.28,52.23
+ORD-1942,2024-05-28,North,Stationery,Notebook,6,170.29,32.07
+ORD-2403,2024-05-28,North,Groceries,Snacks,9,161.34,52.62
+ORD-2921,2024-05-29,North,Electronics,Smartphone,7,7213.09,1977.76
+ORD-2802,2024-05-29,North,Groceries,Snacks,2,67.88,22.37
+ORD-1405,2024-05-29,North,Groceries,Cereal,7,111.27,35.18
+ORD-3465,2024-05-29,East,Electronics,Laptop,11,7868.76,1272.43
+ORD-2536,2024-05-30,North,Furniture,Desk,12,3196.04,230.81
+ORD-1519,2024-05-30,South,Stationery,Pen Set,10,87.07,23.19
+ORD-3211,2024-05-30,Central,Clothing,Jeans,14,1041.59,337.7
+ORD-3790,2024-05-30,North,Stationery,Desk Organizer,13,404.23,132.97
+ORD-3627,2024-05-30,Central,Furniture,Desk,1,746.71,164.14
+ORD-3860,2024-05-30,West,Electronics,Smartphone,7,752.91,185.03
+ORD-1046,2024-05-31,Central,Stationery,Backpack,8,394.74,108.95
+ORD-2078,2024-05-31,West,Groceries,Beverages,13,536.88,89.44
+ORD-1784,2024-05-31,East,Furniture,Office Chair,2,1319.45,186.53
+ORD-1415,2024-05-31,West,Clothing,Cap,6,113.61,39.37
+ORD-1168,2024-05-31,West,Clothing,Cap,8,549.0,137.71
+ORD-2691,2024-06-01,South,Stationery,Notebook,13,66.8,22.4
+ORD-3416,2024-06-01,East,Furniture,Sofa,1,587.26,194.11
+ORD-3996,2024-06-01,West,Stationery,Backpack,7,331.8,79.73
+ORD-1638,2024-06-01,East,Groceries,Cereal,12,198.68,67.76
+ORD-2832,2024-06-01,North,Clothing,Jeans,5,362.04,43.73
+ORD-3379,2024-06-02,Central,Clothing,Cap,1,69.38,14.13
+ORD-3855,2024-06-02,West,Electronics,Laptop,4,844.58,229.73
+ORD-2508,2024-06-02,South,Clothing,Jeans,12,1288.5,365.02
+ORD-3033,2024-06-02,South,Stationery,Pen Set,2,36.92,12.53
+ORD-3482,2024-06-03,West,Groceries,Coffee,8,225.28,55.53
+ORD-2540,2024-06-03,West,Stationery,Sticky Notes,14,424.93,137.12
+ORD-3474,2024-06-04,Central,Groceries,Coffee,11,361.75,84.32
+ORD-1610,2024-06-04,West,Furniture,Office Chair,13,9751.63,2989.36
+ORD-1637,2024-06-04,North,Clothing,Jacket,5,302.99,29.65
+ORD-3685,2024-06-04,North,Electronics,Headphones,5,2967.84,1001.52
+ORD-3491,2024-06-04,Central,Groceries,Beverages,6,159.19,17.38
+ORD-2073,2024-06-05,North,Clothing,Cap,3,132.15,26.32
+ORD-1831,2024-06-05,East,Groceries,Coffee,1,29.8,7.82
+ORD-3750,2024-06-05,East,Furniture,Office Chair,7,1214.83,177.03
+ORD-3369,2024-06-06,South,Electronics,Tablet,11,11320.23,1564.38
+ORD-3058,2024-06-06,Central,Stationery,Pen Set,6,95.04,22.54
+ORD-2619,2024-06-06,East,Furniture,Bookshelf,6,2562.39,150.04
+ORD-3394,2024-06-07,West,Stationery,Backpack,5,19.9,1.39
+ORD-3709,2024-06-07,South,Electronics,Headphones,8,3725.67,1029.95
+ORD-2098,2024-06-07,South,Stationery,Sticky Notes,2,76.58,9.93
+ORD-2688,2024-06-07,North,Furniture,Bookshelf,2,1410.64,210.26
+ORD-1129,2024-06-07,South,Groceries,Beverages,8,107.61,22.5
+ORD-2701,2024-06-07,West,Clothing,Cap,8,358.37,54.27
+ORD-3031,2024-06-07,East,Stationery,Pen Set,14,300.32,31.4
+ORD-3357,2024-06-08,Central,Electronics,Laptop,5,1493.53,118.02
+ORD-2909,2024-06-08,West,Stationery,Sticky Notes,1,49.97,9.03
+ORD-1566,2024-06-08,South,Electronics,Laptop,8,4503.65,1200.97
+ORD-3865,2024-06-08,Central,Electronics,Smartphone,9,2014.22,148.92
+ORD-3532,2024-06-08,West,Furniture,Sofa,3,858.57,167.52
+ORD-2765,2024-06-09,South,Groceries,Snacks,3,133.94,13.01
+ORD-2267,2024-06-09,North,Electronics,Headphones,8,4126.91,567.64
+ORD-1917,2024-06-09,Central,Clothing,Sneakers,13,1154.39,375.23
+ORD-2241,2024-06-09,West,Furniture,Bookshelf,6,2590.65,811.01
+ORD-3774,2024-06-09,North,Furniture,Sofa,11,2448.55,562.06
+ORD-3398,2024-06-09,South,Stationery,Desk Organizer,1,13.36,1.56
+ORD-2779,2024-06-09,South,Clothing,Cap,3,156.21,31.2
+ORD-2624,2024-06-10,Central,Clothing,Cap,9,127.54,18.36
+ORD-3850,2024-06-10,North,Clothing,T-Shirt,14,401.55,73.58
+ORD-3733,2024-06-10,North,Stationery,Desk Organizer,6,116.58,14.86
+ORD-2952,2024-06-11,West,Furniture,Bookshelf,1,593.51,150.6
+ORD-3381,2024-06-11,West,Groceries,Beverages,11,377.32,32.68
+ORD-1839,2024-06-11,East,Furniture,Office Chair,14,3745.6,782.64
+ORD-1304,2024-06-11,Central,Stationery,Notebook,11,300.6,39.27
+ORD-3105,2024-06-11,North,Furniture,Bookshelf,7,4168.04,468.84
+ORD-1430,2024-06-11,East,Groceries,Beverages,1,31.9,7.26
+ORD-2109,2024-06-12,Central,Stationery,Backpack,4,15.47,4.63
+ORD-3168,2024-06-12,Central,Groceries,Coffee,13,224.27,66.27
+ORD-1562,2024-06-12,West,Clothing,Cap,10,253.25,44.45
+ORD-2263,2024-06-12,South,Groceries,Snacks,7,69.88,4.19
+ORD-3515,2024-06-13,West,Groceries,Spices,6,332.14,59.08
+ORD-2132,2024-06-13,Central,Clothing,Cap,4,206.69,16.07
+ORD-1991,2024-06-13,South,Groceries,Beverages,6,177.16,47.49
+ORD-2706,2024-06-13,East,Groceries,Spices,7,176.74,53.82
+ORD-3340,2024-06-13,South,Clothing,Cap,3,273.35,61.22
+ORD-1528,2024-06-13,North,Stationery,Pen Set,14,109.36,30.13
+ORD-2640,2024-06-13,West,Furniture,Sofa,10,1011.02,340.81
+ORD-2478,2024-06-14,West,Groceries,Snacks,10,395.59,136.9
+ORD-2145,2024-06-14,West,Electronics,Tablet,7,6789.29,1765.6
+ORD-1466,2024-06-14,South,Electronics,Smart Watch,13,2865.47,247.89
+ORD-1509,2024-06-14,South,Groceries,Snacks,9,455.55,148.13
+ORD-2397,2024-06-14,West,Stationery,Notebook,4,174.58,29.18
+ORD-2818,2024-06-14,Central,Clothing,Cap,5,93.17,32.47
+ORD-2111,2024-06-14,Central,Stationery,Notebook,14,565.3,135.24
+ORD-2697,2024-06-14,East,Electronics,Smartphone,7,729.67,201.41
+ORD-1568,2024-06-15,North,Furniture,Desk,9,2524.38,596.59
+ORD-3476,2024-06-15,West,Stationery,Pen Set,10,415.53,59.2
+ORD-1178,2024-06-15,South,Stationery,Desk Organizer,6,126.98,27.85
+ORD-1255,2024-06-16,West,Clothing,Sneakers,3,359.91,40.38
+ORD-3904,2024-06-16,East,Furniture,Sofa,9,6790.1,509.74
+ORD-3658,2024-06-16,East,Groceries,Beverages,8,414.98,132.48
+ORD-2527,2024-06-16,East,Electronics,Smartphone,7,2328.34,276.93
+ORD-1979,2024-06-17,Central,Electronics,Smart Watch,6,4470.83,1147.35
+ORD-3530,2024-06-17,North,Groceries,Snacks,7,107.22,12.53
+ORD-3830,2024-06-17,South,Furniture,Sofa,13,7989.47,1947.5
+ORD-1592,2024-06-17,South,Stationery,Desk Organizer,12,538.51,118.93
+ORD-2533,2024-06-17,East,Stationery,Notebook,5,150.24,13.07
+ORD-3448,2024-06-17,North,Furniture,Office Chair,6,4425.24,1101.98
+ORD-3568,2024-06-17,Central,Stationery,Desk Organizer,11,87.43,19.12
+ORD-3756,2024-06-18,South,Groceries,Coffee,5,144.16,29.48
+ORD-3890,2024-06-18,East,Electronics,Smartphone,1,421.01,78.77
+ORD-2550,2024-06-18,North,Electronics,Tablet,1,1115.61,271.93
+ORD-3805,2024-06-18,West,Groceries,Cereal,1,9.34,2.38
+ORD-1748,2024-06-19,West,Furniture,Bookshelf,5,2773.62,848.78
+ORD-1823,2024-06-19,West,Groceries,Spices,12,337.42,116.34
+ORD-3219,2024-06-19,South,Electronics,Smart Watch,9,8781.61,689.81
+ORD-2674,2024-06-19,Central,Electronics,Smartphone,10,10913.75,2901.39
+ORD-1068,2024-06-20,North,Stationery,Desk Organizer,9,254.2,57.46
+ORD-1851,2024-06-20,South,Clothing,Jacket,6,266.76,22.22
+ORD-3922,2024-06-20,South,Furniture,Desk,4,3074.52,451.24
+ORD-1138,2024-06-20,Central,Clothing,Jeans,3,90.1,17.97
+ORD-1338,2024-06-20,East,Stationery,Backpack,13,481.02,101.35
+ORD-3672,2024-06-21,East,Furniture,Office Chair,3,2395.13,124.69
+ORD-2006,2024-06-21,West,Groceries,Cereal,11,506.48,129.61
+ORD-1152,2024-06-21,North,Groceries,Beverages,8,453.99,113.54
+ORD-1609,2024-06-21,West,Clothing,Jacket,7,786.05,110.61
+ORD-2079,2024-06-21,East,Groceries,Spices,10,196.66,33.09
+ORD-1028,2024-06-21,East,Furniture,Office Chair,8,3507.15,913.93
+ORD-2609,2024-06-22,South,Furniture,Bookshelf,10,1225.64,109.27
+ORD-2793,2024-06-22,South,Stationery,Desk Organizer,12,98.39,11.41
+ORD-2535,2024-06-23,East,Electronics,Headphones,13,1370.32,150.84
+ORD-2547,2024-06-23,East,Electronics,Laptop,6,7181.0,690.11
+ORD-1587,2024-06-23,West,Clothing,T-Shirt,3,255.53,36.5
+ORD-2133,2024-06-23,South,Electronics,Headphones,3,773.43,112.22
+ORD-3292,2024-06-23,Central,Stationery,Desk Organizer,5,28.78,7.83
+ORD-1897,2024-06-24,South,Clothing,Sneakers,10,335.59,31.25
+ORD-3952,2024-06-24,East,Electronics,Smart Watch,9,4884.4,1156.63
+ORD-2218,2024-06-24,East,Clothing,Cap,8,929.63,91.57
+ORD-3469,2024-06-24,Central,Clothing,T-Shirt,4,100.1,22.27
+ORD-3249,2024-06-25,North,Clothing,Sneakers,5,436.14,78.04
+ORD-3630,2024-06-25,East,Electronics,Laptop,1,427.64,60.68
+ORD-2787,2024-06-25,Central,Electronics,Headphones,10,996.53,255.32
+ORD-1444,2024-06-25,East,Furniture,Sofa,12,7677.21,2399.44
+ORD-2013,2024-06-25,West,Groceries,Coffee,12,578.02,51.59
+ORD-1815,2024-06-26,Central,Clothing,Jacket,2,53.11,9.69
+ORD-1829,2024-06-26,South,Groceries,Spices,10,275.78,47.39
+ORD-2275,2024-06-26,West,Furniture,Bookshelf,6,1005.1,241.16
+ORD-3262,2024-06-26,Central,Clothing,Jacket,7,633.09,115.6
+ORD-2681,2024-06-27,North,Groceries,Snacks,1,27.85,4.62
+ORD-3711,2024-06-27,East,Clothing,Jeans,7,605.42,37.89
+ORD-1221,2024-06-27,North,Groceries,Beverages,14,164.27,24.13
+ORD-1782,2024-06-28,South,Groceries,Beverages,12,503.37,25.36
+ORD-1658,2024-06-28,West,Furniture,Sofa,5,3761.44,1024.59
+ORD-2423,2024-06-28,North,Electronics,Tablet,11,10016.62,2791.14
+ORD-1954,2024-06-28,Central,Groceries,Beverages,3,57.25,4.55
+ORD-1294,2024-06-29,East,Electronics,Laptop,13,8051.36,1475.89
+ORD-2724,2024-06-29,West,Clothing,T-Shirt,2,109.81,17.24
+ORD-1064,2024-06-29,North,Furniture,Dining Table,11,7167.2,2338.38
+ORD-2050,2024-06-30,North,Electronics,Laptop,3,2099.86,184.12
+ORD-3762,2024-06-30,West,Electronics,Laptop,5,2924.95,621.59
+ORD-1332,2024-06-30,North,Stationery,Pen Set,7,221.87,21.77
+ORD-3444,2024-07-01,East,Groceries,Coffee,1,55.05,9.66
+ORD-2059,2024-07-01,East,Electronics,Laptop,4,3680.27,1206.55
+ORD-3334,2024-07-01,North,Furniture,Sofa,3,1704.02,320.24
+ORD-1500,2024-07-01,Central,Clothing,T-Shirt,5,109.78,31.02
+ORD-3706,2024-07-01,South,Stationery,Desk Organizer,14,575.77,190.36
+ORD-2873,2024-07-01,West,Furniture,Sofa,9,4936.85,303.1
+ORD-3218,2024-07-01,East,Stationery,Pen Set,5,178.68,14.97
+ORD-3217,2024-07-01,South,Stationery,Notebook,11,525.12,142.54
+ORD-3434,2024-07-01,Central,Clothing,Sneakers,6,434.24,63.11
+ORD-1978,2024-07-01,North,Groceries,Cereal,10,550.1,86.94
+ORD-3438,2024-07-01,South,Electronics,Headphones,14,2374.63,308.41
+ORD-2763,2024-07-02,East,Groceries,Beverages,1,40.48,9.69
+ORD-2501,2024-07-02,North,Stationery,Sticky Notes,14,387.74,98.45
+ORD-3846,2024-07-02,North,Stationery,Notebook,1,39.36,7.92
+ORD-2206,2024-07-02,Central,Groceries,Snacks,4,223.98,17.24
+ORD-3435,2024-07-02,Central,Clothing,Cap,12,1326.96,322.44
+ORD-3409,2024-07-02,South,Clothing,Sneakers,5,502.84,109.28
+ORD-1798,2024-07-03,East,Electronics,Headphones,11,10816.03,3378.73
+ORD-2596,2024-07-03,West,Furniture,Office Chair,2,628.01,48.22
+ORD-1075,2024-07-03,East,Electronics,Tablet,14,12816.88,2099.0
+ORD-1870,2024-07-03,East,Electronics,Smart Watch,3,3590.36,522.24
+ORD-2480,2024-07-03,North,Groceries,Snacks,14,616.57,139.41
+ORD-1298,2024-07-05,Central,Stationery,Desk Organizer,7,82.24,12.29
+ORD-2838,2024-07-05,Central,Furniture,Bookshelf,6,2827.15,473.02
+ORD-1549,2024-07-05,East,Electronics,Tablet,6,909.41,239.96
+ORD-3780,2024-07-06,North,Electronics,Tablet,6,4235.35,475.88
+ORD-2262,2024-07-06,West,Stationery,Notebook,3,117.83,37.64
+ORD-2488,2024-07-06,West,Stationery,Sticky Notes,5,61.36,20.58
+ORD-1835,2024-07-06,South,Furniture,Sofa,10,4196.83,342.69
+ORD-2648,2024-07-07,Central,Stationery,Desk Organizer,6,269.66,65.56
+ORD-2660,2024-07-07,East,Furniture,Sofa,11,4679.28,1140.06
+ORD-1166,2024-07-07,Central,Electronics,Laptop,11,13092.27,1731.43
+ORD-3561,2024-07-07,South,Clothing,Jeans,9,861.41,134.75
+ORD-2415,2024-07-08,South,Electronics,Headphones,14,15141.65,1726.84
+ORD-1759,2024-07-08,East,Clothing,Cap,14,978.47,338.04
+ORD-2538,2024-07-08,South,Furniture,Office Chair,4,1870.95,611.61
+ORD-1427,2024-07-09,South,Stationery,Sticky Notes,11,33.02,8.71
+ORD-1985,2024-07-09,West,Furniture,Dining Table,9,1061.31,186.28
+ORD-2784,2024-07-10,East,Clothing,Jeans,11,978.37,170.28
+ORD-3427,2024-07-11,Central,Groceries,Coffee,11,659.35,195.26
+ORD-3114,2024-07-11,East,Electronics,Tablet,12,1299.92,90.15
+ORD-2947,2024-07-11,Central,Furniture,Desk,8,2552.96,362.09
+ORD-1721,2024-07-11,North,Groceries,Beverages,13,92.75,19.57
+ORD-1722,2024-07-11,North,Furniture,Office Chair,7,628.66,182.73
+ORD-1229,2024-07-11,West,Stationery,Backpack,3,113.33,36.88
+ORD-2414,2024-07-12,South,Furniture,Bookshelf,6,1872.6,579.66
+ORD-3981,2024-07-12,Central,Stationery,Pen Set,14,233.57,61.45
+ORD-2096,2024-07-12,Central,Clothing,Jacket,9,596.18,53.87
+ORD-3368,2024-07-12,South,Stationery,Desk Organizer,10,202.67,62.47
+ORD-2337,2024-07-12,West,Electronics,Laptop,6,1868.28,199.5
+ORD-1751,2024-07-13,South,Furniture,Office Chair,14,8750.93,712.05
+ORD-1002,2024-07-14,East,Clothing,Jeans,12,239.6,82.65
+ORD-1693,2024-07-14,North,Electronics,Smart Watch,5,1769.43,204.34
+ORD-3442,2024-07-14,Central,Stationery,Backpack,1,8.59,1.65
+ORD-2614,2024-07-14,East,Electronics,Smartphone,6,1791.7,218.61
+ORD-1308,2024-07-14,West,Stationery,Notebook,1,21.06,1.21
+ORD-2997,2024-07-14,East,Clothing,Sneakers,2,83.06,4.47
+ORD-1635,2024-07-15,South,Clothing,T-Shirt,3,87.22,22.15
+ORD-2001,2024-07-15,Central,Electronics,Smart Watch,9,9937.56,1261.41
+ORD-1687,2024-07-15,South,Furniture,Desk,4,1509.6,105.18
+ORD-3380,2024-07-16,South,Electronics,Smartphone,8,5886.59,1295.94
+ORD-1189,2024-07-16,East,Furniture,Dining Table,5,3128.18,1064.7
+ORD-1356,2024-07-16,Central,Groceries,Snacks,4,130.88,39.24
+ORD-1306,2024-07-16,West,Electronics,Laptop,8,2064.86,180.75
+ORD-1043,2024-07-17,East,Furniture,Dining Table,5,1516.06,434.94
+ORD-3986,2024-07-17,West,Stationery,Sticky Notes,2,66.66,22.64
+ORD-3151,2024-07-17,East,Stationery,Pen Set,13,606.09,91.34
+ORD-3185,2024-07-17,North,Groceries,Snacks,11,440.25,151.74
+ORD-1286,2024-07-17,West,Electronics,Laptop,14,2095.35,189.17
+ORD-1909,2024-07-18,Central,Stationery,Backpack,8,152.41,51.73
+ORD-1004,2024-07-18,South,Groceries,Cereal,12,660.15,164.22
+ORD-3358,2024-07-19,East,Furniture,Office Chair,6,819.67,83.71
+ORD-1262,2024-07-19,South,Furniture,Dining Table,12,3195.39,1116.3
+ORD-2782,2024-07-19,East,Groceries,Beverages,7,346.77,109.22
+ORD-2166,2024-07-19,North,Furniture,Sofa,14,6522.29,2193.3
+ORD-2067,2024-07-19,Central,Electronics,Laptop,6,1822.17,568.04
+ORD-2620,2024-07-19,South,Clothing,T-Shirt,6,422.79,33.74
+ORD-2632,2024-07-19,Central,Groceries,Beverages,4,36.05,5.04
+ORD-3510,2024-07-19,Central,Groceries,Spices,5,25.3,2.89
+ORD-3619,2024-07-19,North,Stationery,Notebook,8,345.66,77.38
+ORD-3776,2024-07-20,Central,Electronics,Tablet,4,399.27,83.94
+ORD-2740,2024-07-20,Central,Clothing,Sneakers,11,1090.5,273.22
+ORD-3176,2024-07-20,East,Groceries,Beverages,7,57.51,12.95
+ORD-2346,2024-07-20,South,Stationery,Notebook,6,121.13,32.45
+ORD-2086,2024-07-20,Central,Electronics,Smartphone,1,446.21,95.16
+ORD-1293,2024-07-20,East,Stationery,Backpack,9,92.06,31.95
+ORD-1119,2024-07-21,South,Clothing,Cap,13,1371.47,134.57
+ORD-2035,2024-07-22,East,Groceries,Coffee,8,223.41,39.94
+ORD-2901,2024-07-22,Central,Electronics,Smart Watch,2,1902.69,504.8
+ORD-3332,2024-07-23,West,Furniture,Dining Table,3,267.9,62.41
+ORD-3980,2024-07-23,North,Furniture,Office Chair,5,1037.63,336.91
+ORD-2095,2024-07-23,West,Stationery,Pen Set,2,45.23,15.33
+ORD-3817,2024-07-23,North,Stationery,Pen Set,11,496.84,141.45
+ORD-1656,2024-07-23,Central,Clothing,Sneakers,7,778.99,146.03
+ORD-1126,2024-07-23,South,Furniture,Desk,13,1763.1,245.97
+ORD-3370,2024-07-24,South,Clothing,Cap,6,569.23,63.71
+ORD-2746,2024-07-24,West,Clothing,Jeans,3,43.25,5.37
+ORD-3969,2024-07-24,East,Furniture,Desk,2,638.3,63.0
+ORD-1240,2024-07-24,North,Stationery,Backpack,14,319.56,55.38
+ORD-2946,2024-07-25,East,Groceries,Spices,9,86.63,14.95
+ORD-3963,2024-07-25,East,Stationery,Pen Set,8,241.0,16.57
+ORD-3544,2024-07-25,East,Furniture,Dining Table,11,4018.72,566.11
+ORD-2237,2024-07-26,West,Clothing,Cap,9,189.44,11.62
+ORD-1065,2024-07-26,North,Furniture,Sofa,1,501.99,60.66
+ORD-1676,2024-07-26,West,Electronics,Laptop,1,706.23,145.87
+ORD-3354,2024-07-26,North,Stationery,Backpack,12,380.42,120.84
+ORD-3264,2024-07-26,East,Stationery,Notebook,5,206.87,58.23
+ORD-1675,2024-07-26,South,Electronics,Headphones,6,3837.87,835.45
+ORD-2652,2024-07-26,North,Electronics,Tablet,13,15138.42,4431.1
+ORD-2761,2024-07-27,North,Clothing,Cap,13,664.78,124.52
+ORD-2630,2024-07-27,East,Furniture,Sofa,12,8586.64,1996.3
+ORD-3721,2024-07-27,West,Electronics,Smartphone,12,7249.0,566.96
+ORD-1077,2024-07-27,West,Electronics,Tablet,10,5195.39,729.5
+ORD-1086,2024-07-28,West,Electronics,Smartphone,11,12250.87,733.26
+ORD-2683,2024-07-29,East,Electronics,Tablet,8,4490.12,1451.22
+ORD-1930,2024-07-29,Central,Groceries,Cereal,12,431.46,26.91
+ORD-1250,2024-07-29,Central,Furniture,Sofa,8,3167.69,184.55
+ORD-1100,2024-07-29,South,Groceries,Beverages,1,26.41,4.14
+ORD-2396,2024-07-29,West,Clothing,Jeans,6,522.81,35.49
+ORD-2542,2024-07-29,North,Groceries,Coffee,1,28.02,5.05
+ORD-2280,2024-07-30,East,Furniture,Desk,4,793.14,68.87
+ORD-2656,2024-07-30,North,Clothing,Cap,13,646.07,195.12
+ORD-3134,2024-07-30,South,Groceries,Cereal,8,315.87,20.97
+ORD-3966,2024-07-30,West,Clothing,Cap,14,1396.84,218.72
+ORD-3047,2024-07-31,West,Furniture,Desk,4,1452.85,379.1
+ORD-2553,2024-07-31,North,Groceries,Beverages,7,55.14,5.61
+ORD-3871,2024-07-31,West,Electronics,Smart Watch,7,7011.14,534.34
+ORD-3234,2024-07-31,West,Groceries,Coffee,4,22.18,6.11
+ORD-2490,2024-07-31,West,Clothing,T-Shirt,2,98.39,31.08
+ORD-1514,2024-07-31,South,Electronics,Tablet,7,3599.53,711.66
+ORD-1804,2024-07-31,West,Electronics,Smart Watch,12,4814.8,1221.37
+ORD-2883,2024-07-31,Central,Stationery,Sticky Notes,6,115.61,7.27
+ORD-2343,2024-08-01,West,Groceries,Snacks,8,464.88,48.52
+ORD-2137,2024-08-01,East,Furniture,Office Chair,11,6160.58,2015.89
+ORD-3531,2024-08-01,North,Groceries,Spices,3,174.98,34.54
+ORD-2625,2024-08-01,East,Electronics,Headphones,4,3299.42,454.59
+ORD-1660,2024-08-01,Central,Stationery,Pen Set,6,297.36,39.66
+ORD-1900,2024-08-01,West,Groceries,Cereal,3,144.43,39.64
+ORD-3458,2024-08-01,North,Stationery,Pen Set,5,161.97,23.07
+ORD-1079,2024-08-01,East,Furniture,Sofa,13,7912.85,2073.91
+ORD-1297,2024-08-02,Central,Clothing,Jacket,5,205.37,68.58
+ORD-1600,2024-08-02,North,Clothing,Cap,7,286.74,24.69
+ORD-1963,2024-08-02,Central,Clothing,T-Shirt,9,578.09,90.62
+ORD-3194,2024-08-02,West,Clothing,Jeans,14,683.07,219.9
+ORD-3891,2024-08-02,West,Furniture,Bookshelf,5,1726.15,232.79
+ORD-3003,2024-08-02,South,Clothing,T-Shirt,13,327.3,102.11
+ORD-2871,2024-08-03,Central,Electronics,Laptop,1,1064.94,66.05
+ORD-3350,2024-08-03,East,Furniture,Bookshelf,5,3385.61,957.28
+ORD-3676,2024-08-03,Central,Clothing,Jacket,5,210.86,22.11
+ORD-2919,2024-08-03,North,Electronics,Smart Watch,11,12250.47,2839.32
+ORD-2980,2024-08-03,West,Clothing,Sneakers,3,242.11,21.52
+ORD-2162,2024-08-03,East,Electronics,Headphones,12,5504.65,1326.4
+ORD-1517,2024-08-03,Central,Stationery,Notebook,3,87.92,27.02
+ORD-1259,2024-08-04,South,Groceries,Beverages,1,55.53,14.87
+ORD-2254,2024-08-04,North,Stationery,Backpack,8,81.89,13.35
+ORD-3302,2024-08-04,West,Groceries,Beverages,7,283.87,33.88
+ORD-3993,2024-08-04,West,Clothing,Jeans,5,398.09,29.24
+ORD-3312,2024-08-04,East,Electronics,Headphones,3,1605.1,545.99
+ORD-1289,2024-08-04,North,Groceries,Beverages,12,435.9,78.94
+ORD-1781,2024-08-05,North,Stationery,Desk Organizer,11,222.83,47.39
+ORD-3479,2024-08-05,Central,Furniture,Desk,4,404.89,94.78
+ORD-3184,2024-08-06,South,Furniture,Dining Table,12,8996.32,2840.02
+ORD-3088,2024-08-06,Central,Clothing,Cap,8,274.92,65.89
+ORD-3911,2024-08-06,South,Stationery,Backpack,2,88.05,30.63
+ORD-1237,2024-08-06,North,Furniture,Office Chair,13,1219.14,182.14
+ORD-3253,2024-08-07,East,Furniture,Desk,7,3622.86,1080.66
+ORD-2245,2024-08-07,East,Clothing,T-Shirt,2,143.54,10.12
+ORD-3816,2024-08-07,East,Electronics,Smartphone,9,1982.63,500.03
+ORD-1950,2024-08-07,North,Furniture,Office Chair,8,4747.69,1397.07
+ORD-3751,2024-08-08,West,Clothing,T-Shirt,14,1069.14,88.39
+ORD-1349,2024-08-08,Central,Groceries,Cereal,10,67.13,4.03
+ORD-1161,2024-08-08,Central,Electronics,Smartphone,13,4775.55,300.97
+ORD-2755,2024-08-08,West,Groceries,Cereal,11,68.18,9.89
+ORD-1952,2024-08-08,West,Clothing,T-Shirt,5,559.74,121.16
+ORD-3749,2024-08-09,North,Furniture,Bookshelf,9,4379.0,343.17
+ORD-2589,2024-08-09,South,Groceries,Coffee,10,220.5,47.86
+ORD-3932,2024-08-09,North,Clothing,Sneakers,2,117.94,13.43
+ORD-2367,2024-08-10,North,Electronics,Tablet,3,273.5,65.59
+ORD-3779,2024-08-10,East,Clothing,Sneakers,3,218.01,62.28
+ORD-1422,2024-08-10,South,Electronics,Smartphone,9,3326.6,340.62
+ORD-1867,2024-08-11,Central,Clothing,Sneakers,1,117.31,9.04
+ORD-2743,2024-08-11,Central,Stationery,Backpack,13,77.02,24.59
+ORD-1674,2024-08-11,Central,Electronics,Tablet,12,10844.63,918.02
+ORD-2649,2024-08-11,Central,Stationery,Backpack,9,30.21,6.7
+ORD-2387,2024-08-11,Central,Stationery,Notebook,13,270.06,74.08
+ORD-2392,2024-08-12,East,Electronics,Smart Watch,14,9449.2,947.06
+ORD-2541,2024-08-12,South,Stationery,Backpack,14,200.65,23.42
+ORD-1904,2024-08-12,West,Furniture,Office Chair,11,5468.74,361.92
+ORD-2930,2024-08-12,South,Stationery,Sticky Notes,8,132.23,7.83
+ORD-3964,2024-08-12,North,Groceries,Spices,9,379.37,73.78
+ORD-2571,2024-08-12,Central,Clothing,Jacket,11,671.12,109.22
+ORD-3889,2024-08-13,Central,Groceries,Cereal,14,707.04,118.66
+ORD-3565,2024-08-13,South,Furniture,Office Chair,9,4705.15,273.82
+ORD-1477,2024-08-14,West,Clothing,Jeans,1,104.3,26.82
+ORD-2853,2024-08-14,North,Electronics,Headphones,9,2545.61,504.48
+ORD-1581,2024-08-14,West,Groceries,Spices,6,71.21,5.9
+ORD-2969,2024-08-14,West,Groceries,Snacks,6,144.75,25.73
+ORD-2118,2024-08-14,South,Electronics,Smart Watch,9,10041.45,1596.77
+ORD-3992,2024-08-15,West,Stationery,Notebook,13,252.2,55.07
+ORD-2368,2024-08-15,East,Groceries,Beverages,2,48.15,5.1
+ORD-3599,2024-08-15,North,Electronics,Tablet,14,16462.92,4540.95
+ORD-3411,2024-08-16,East,Stationery,Backpack,8,158.78,19.05
+ORD-2066,2024-08-16,North,Electronics,Tablet,1,516.09,148.14
+ORD-1139,2024-08-16,South,Clothing,Cap,8,255.6,15.13
+ORD-2405,2024-08-17,North,Stationery,Sticky Notes,3,114.21,39.64
+ORD-2426,2024-08-17,North,Furniture,Sofa,4,2171.96,743.08
+ORD-1319,2024-08-17,South,Electronics,Smartphone,5,5690.52,1481.48
+ORD-3590,2024-08-17,West,Clothing,Jeans,6,431.85,84.57
+ORD-3281,2024-08-18,Central,Clothing,Jacket,7,761.12,200.82
+ORD-1420,2024-08-18,West,Electronics,Tablet,10,8554.37,581.55
+ORD-1921,2024-08-18,South,Clothing,Jacket,14,992.74,281.03
+ORD-3582,2024-08-18,East,Electronics,Smart Watch,5,2695.61,376.77
+ORD-2102,2024-08-20,North,Clothing,Cap,1,94.9,10.1
+ORD-2774,2024-08-20,North,Stationery,Sticky Notes,1,32.24,2.39
+ORD-2692,2024-08-20,West,Stationery,Desk Organizer,12,186.07,42.27
+ORD-2560,2024-08-20,Central,Groceries,Spices,5,181.49,37.03
+ORD-1195,2024-08-20,East,Electronics,Smart Watch,13,11638.91,2287.26
+ORD-1584,2024-08-21,South,Furniture,Sofa,9,5953.59,1553.79
+ORD-1585,2024-08-21,South,Groceries,Spices,4,89.12,5.35
+ORD-3765,2024-08-21,North,Electronics,Smart Watch,5,5080.59,1548.64
+ORD-2358,2024-08-21,North,Clothing,Sneakers,12,438.73,38.32
+ORD-2707,2024-08-21,Central,Furniture,Office Chair,14,4808.28,725.25
+ORD-3054,2024-08-21,South,Clothing,Cap,8,433.9,44.35
+ORD-3682,2024-08-21,West,Stationery,Pen Set,7,322.94,17.42
+ORD-1143,2024-08-21,South,Groceries,Snacks,7,72.5,16.52
+ORD-1445,2024-08-21,South,Stationery,Desk Organizer,8,27.95,8.9
+ORD-2399,2024-08-21,North,Clothing,Jacket,2,198.48,33.72
+ORD-3893,2024-08-22,East,Clothing,Jeans,12,1339.76,249.93
+ORD-1527,2024-08-23,West,Furniture,Bookshelf,2,833.39,272.85
+ORD-3632,2024-08-23,East,Electronics,Smart Watch,1,566.4,101.11
+ORD-2486,2024-08-23,Central,Clothing,Sneakers,8,293.43,93.79
+ORD-1743,2024-08-23,South,Electronics,Tablet,7,7511.07,2030.19
+ORD-2580,2024-08-23,North,Clothing,T-Shirt,12,186.79,40.35
+ORD-2441,2024-08-23,South,Clothing,T-Shirt,4,378.46,124.59
+ORD-1388,2024-08-23,South,Clothing,Jeans,5,115.94,15.81
+ORD-1768,2024-08-23,North,Groceries,Spices,13,526.0,138.01
+ORD-1199,2024-08-24,South,Groceries,Coffee,14,321.74,45.58
+ORD-1239,2024-08-24,Central,Stationery,Notebook,14,229.24,67.73
+ORD-2445,2024-08-24,North,Furniture,Sofa,6,1554.42,87.47
+ORD-1737,2024-08-24,South,Clothing,T-Shirt,13,310.59,87.71
+ORD-1708,2024-08-24,North,Clothing,Cap,3,237.23,56.97
+ORD-2364,2024-08-24,East,Electronics,Laptop,9,7086.06,2353.94
+ORD-1989,2024-08-25,West,Furniture,Office Chair,10,4271.7,292.41
+ORD-1901,2024-08-25,East,Stationery,Pen Set,12,512.71,106.45
+ORD-2928,2024-08-25,South,Electronics,Laptop,10,10286.38,1573.5
+ORD-3578,2024-08-26,South,Electronics,Smartphone,13,1763.18,122.68
+ORD-1084,2024-08-26,South,Electronics,Headphones,13,2557.84,254.9
+ORD-2202,2024-08-27,West,Stationery,Pen Set,13,563.46,196.98
+ORD-2352,2024-08-27,West,Electronics,Smart Watch,14,6703.49,665.22
+ORD-1039,2024-08-27,South,Furniture,Desk,14,3760.02,1177.79
+ORD-3701,2024-08-27,Central,Stationery,Desk Organizer,8,89.06,9.6
+ORD-3652,2024-08-27,East,Stationery,Notebook,11,111.51,6.26
+ORD-1072,2024-08-28,East,Electronics,Smartphone,11,7922.27,1407.24
+ORD-3542,2024-08-28,North,Groceries,Beverages,9,334.7,20.11
+ORD-3213,2024-08-28,Central,Furniture,Bookshelf,8,5402.69,1300.36
+ORD-3727,2024-08-29,East,Clothing,Jacket,7,486.82,129.88
+ORD-2524,2024-08-29,Central,Furniture,Sofa,7,5311.31,1587.96
+ORD-3602,2024-08-29,North,Furniture,Sofa,12,5557.72,749.12
+ORD-2304,2024-08-30,Central,Groceries,Cereal,11,545.45,149.41
+ORD-3611,2024-08-30,Central,Electronics,Tablet,8,2572.21,157.44
+ORD-2465,2024-08-30,East,Electronics,Smartphone,10,5962.7,716.04
+ORD-2673,2024-08-30,West,Furniture,Sofa,4,3057.25,317.53
+ORD-1284,2024-08-30,West,Furniture,Bookshelf,12,2540.23,772.63
+ORD-3934,2024-08-31,East,Clothing,T-Shirt,14,814.99,114.72
+ORD-2072,2024-08-31,North,Groceries,Beverages,11,547.48,156.89
+ORD-1606,2024-08-31,South,Groceries,Spices,10,192.07,48.17
+ORD-1650,2024-09-01,North,Clothing,Jeans,7,607.72,158.4
+ORD-2867,2024-09-01,East,Furniture,Desk,12,3945.14,886.79
+ORD-1571,2024-09-01,West,Furniture,Dining Table,9,6605.03,1604.57
+ORD-1915,2024-09-03,South,Stationery,Backpack,10,251.04,14.74
+ORD-3258,2024-09-03,North,Electronics,Smart Watch,1,676.31,122.35
+ORD-3606,2024-09-03,East,Furniture,Desk,7,2441.74,422.74
+ORD-2407,2024-09-03,South,Furniture,Sofa,8,1192.67,363.02
+ORD-3124,2024-09-04,North,Furniture,Bookshelf,4,2605.75,449.56
+ORD-3282,2024-09-04,West,Groceries,Snacks,3,173.82,52.35
+ORD-1104,2024-09-04,West,Clothing,Jacket,1,59.06,18.42
+ORD-1983,2024-09-05,East,Stationery,Desk Organizer,11,130.72,24.95
+ORD-1329,2024-09-05,Central,Stationery,Sticky Notes,1,35.2,2.93
+ORD-1381,2024-09-05,Central,Stationery,Backpack,6,111.68,15.43
+ORD-2354,2024-09-05,East,Clothing,Cap,13,622.66,167.25
+ORD-3254,2024-09-05,Central,Stationery,Desk Organizer,12,193.12,24.72
+ORD-1747,2024-09-06,West,Furniture,Office Chair,11,4513.76,813.45
+ORD-1473,2024-09-06,Central,Stationery,Pen Set,3,16.68,1.75
+ORD-1299,2024-09-06,West,Electronics,Headphones,4,1642.68,105.61
+ORD-3730,2024-09-07,North,Stationery,Notebook,11,347.26,102.27
+ORD-3019,2024-09-08,West,Furniture,Dining Table,3,1323.96,425.07
+ORD-2891,2024-09-08,Central,Stationery,Notebook,11,432.24,141.76
+ORD-1502,2024-09-08,North,Stationery,Desk Organizer,6,125.76,11.28
+ORD-1631,2024-09-09,North,Groceries,Snacks,8,446.25,58.42
+ORD-3268,2024-09-09,Central,Furniture,Office Chair,5,1930.77,424.82
+ORD-2911,2024-09-09,North,Clothing,T-Shirt,10,464.1,45.53
+ORD-3183,2024-09-09,West,Stationery,Notebook,7,305.32,86.31
+ORD-3116,2024-09-09,North,Furniture,Sofa,9,4615.35,1393.92
+ORD-1927,2024-09-10,South,Stationery,Notebook,9,55.24,4.69
+ORD-1764,2024-09-10,North,Electronics,Smartphone,1,853.49,214.13
+ORD-1863,2024-09-10,West,Stationery,Backpack,7,307.88,24.45
+ORD-3025,2024-09-10,Central,Furniture,Desk,1,294.34,47.54
+ORD-2727,2024-09-10,Central,Clothing,Sneakers,6,616.03,64.62
+ORD-1855,2024-09-11,East,Furniture,Sofa,4,2654.37,239.23
+ORD-2126,2024-09-11,Central,Stationery,Sticky Notes,11,164.27,38.77
+ORD-3699,2024-09-11,North,Groceries,Spices,1,23.32,3.42
+ORD-1480,2024-09-12,North,Stationery,Desk Organizer,3,76.04,23.17
+ORD-2758,2024-09-12,North,Electronics,Laptop,8,1868.08,381.07
+ORD-2040,2024-09-12,South,Clothing,T-Shirt,5,370.76,91.26
+ORD-3752,2024-09-12,West,Clothing,Cap,1,83.92,26.57
+ORD-1471,2024-09-12,South,Stationery,Notebook,8,24.35,7.82
+ORD-2521,2024-09-13,Central,Furniture,Desk,1,545.38,177.87
+ORD-1526,2024-09-13,Central,Groceries,Spices,10,360.55,48.81
+ORD-2710,2024-09-13,Central,Electronics,Laptop,14,9037.79,1466.84
+ORD-1451,2024-09-14,Central,Stationery,Backpack,3,17.75,1.27
+ORD-2317,2024-09-14,North,Groceries,Beverages,7,292.89,59.81
+ORD-1282,2024-09-14,East,Electronics,Headphones,8,7657.46,533.79
+ORD-2519,2024-09-15,North,Clothing,Jeans,8,164.2,53.31
+ORD-2339,2024-09-15,Central,Stationery,Pen Set,4,129.38,15.69
+ORD-2458,2024-09-15,East,Stationery,Desk Organizer,7,183.5,50.79
+ORD-3136,2024-09-15,East,Electronics,Headphones,14,10178.27,1453.74
+ORD-2748,2024-09-15,North,Stationery,Sticky Notes,7,342.84,65.61
+ORD-3956,2024-09-15,West,Electronics,Smartphone,5,5785.72,1231.63
+ORD-3325,2024-09-16,West,Electronics,Tablet,14,13047.3,3045.25
+ORD-1206,2024-09-16,Central,Electronics,Headphones,13,12434.39,2344.13
+ORD-3960,2024-09-16,West,Clothing,Jeans,8,149.14,34.75
+ORD-3545,2024-09-16,Central,Stationery,Pen Set,9,179.7,54.49
+ORD-1015,2024-09-16,North,Clothing,T-Shirt,2,81.3,7.6
+ORD-1021,2024-09-16,West,Groceries,Beverages,14,305.13,56.3
+ORD-2462,2024-09-16,West,Stationery,Pen Set,3,131.73,13.32
+ORD-1766,2024-09-16,West,Furniture,Dining Table,4,1470.69,210.15
+ORD-3273,2024-09-16,North,Electronics,Smartphone,6,5872.81,1698.12
+ORD-3397,2024-09-17,North,Furniture,Dining Table,14,2351.06,470.0
+ORD-2031,2024-09-17,East,Furniture,Bookshelf,11,1151.95,344.49
+ORD-2152,2024-09-17,East,Stationery,Backpack,13,590.24,31.62
+ORD-2246,2024-09-18,East,Electronics,Headphones,7,7422.58,1664.69
+ORD-2672,2024-09-19,North,Furniture,Dining Table,10,5700.7,1136.29
+ORD-1941,2024-09-19,West,Electronics,Headphones,7,4634.2,493.59
+ORD-2174,2024-09-19,South,Groceries,Snacks,2,89.72,12.92
+ORD-2591,2024-09-19,West,Furniture,Bookshelf,12,6616.28,2078.1
+ORD-1204,2024-09-19,North,Clothing,Sneakers,11,472.33,93.92
+ORD-2941,2024-09-19,East,Groceries,Spices,14,564.83,118.96
+ORD-3653,2024-09-19,Central,Clothing,Jeans,2,129.64,17.21
+ORD-3679,2024-09-20,South,Groceries,Cereal,6,338.94,101.49
+ORD-2805,2024-09-20,South,Furniture,Dining Table,11,8251.5,1427.46
+ORD-3591,2024-09-20,East,Electronics,Smartphone,8,3098.88,867.61
+ORD-3852,2024-09-20,South,Groceries,Spices,13,321.59,43.38
+ORD-2670,2024-09-20,East,Furniture,Desk,9,4265.62,1485.37
+ORD-3725,2024-09-20,Central,Clothing,Sneakers,3,97.84,10.09
+ORD-1411,2024-09-21,Central,Groceries,Spices,14,740.39,198.62
+ORD-1511,2024-09-21,West,Stationery,Notebook,1,24.82,5.85
+ORD-1437,2024-09-21,West,Clothing,T-Shirt,7,789.74,177.98
+ORD-2990,2024-09-21,West,Groceries,Snacks,13,454.92,68.81
+ORD-3916,2024-09-22,South,Groceries,Cereal,2,69.46,10.36
+ORD-1802,2024-09-22,East,Groceries,Spices,9,461.0,69.9
+ORD-2641,2024-09-22,West,Stationery,Desk Organizer,4,120.24,35.67
+ORD-3272,2024-09-22,North,Clothing,Cap,4,288.79,97.62
+ORD-2401,2024-09-22,North,Furniture,Sofa,6,1004.83,212.37
+ORD-2179,2024-09-22,North,Stationery,Desk Organizer,11,539.36,102.11
+ORD-2080,2024-09-23,North,Electronics,Smartphone,12,13761.48,1727.57
+ORD-3093,2024-09-23,South,Groceries,Coffee,5,99.45,20.5
+ORD-3090,2024-09-23,South,Clothing,Cap,14,645.24,147.14
+ORD-1627,2024-09-23,Central,Furniture,Sofa,9,2130.71,401.0
+ORD-3024,2024-09-23,Central,Groceries,Snacks,5,275.57,47.42
+ORD-2371,2024-09-24,South,Groceries,Spices,4,108.99,13.11
+ORD-3494,2024-09-24,South,Clothing,Cap,11,627.68,130.31
+ORD-3702,2024-09-24,West,Stationery,Desk Organizer,3,14.74,1.41
+ORD-2222,2024-09-24,East,Groceries,Beverages,6,323.47,89.7
+ORD-1775,2024-09-25,South,Electronics,Smart Watch,7,3123.23,177.31
+ORD-1033,2024-09-25,North,Furniture,Office Chair,8,4258.56,1145.6
+ORD-2438,2024-09-25,North,Furniture,Office Chair,7,2165.21,615.57
+ORD-2402,2024-09-26,West,Clothing,Jacket,2,53.82,15.07
+ORD-3045,2024-09-26,East,Clothing,Jeans,13,1132.4,80.74
+ORD-3188,2024-09-26,South,Stationery,Desk Organizer,2,48.91,10.81
+ORD-3777,2024-09-26,Central,Electronics,Smartphone,8,4462.36,1264.96
+ORD-3692,2024-09-26,North,Stationery,Notebook,7,39.66,8.39
+ORD-2321,2024-09-27,South,Stationery,Notebook,6,250.31,48.64
+ORD-2856,2024-09-27,North,Furniture,Dining Table,5,2440.49,724.91
+ORD-1957,2024-09-27,West,Stationery,Backpack,10,243.26,49.16
+ORD-3597,2024-09-27,North,Stationery,Backpack,11,306.26,92.86
+ORD-3663,2024-09-27,North,Electronics,Smartphone,9,9404.98,673.29
+ORD-2764,2024-09-27,North,Electronics,Tablet,12,5697.97,1533.66
+ORD-3951,2024-09-28,South,Clothing,Sneakers,5,68.06,16.72
+ORD-1697,2024-09-28,South,Electronics,Smartphone,5,2829.77,581.51
+ORD-3902,2024-09-28,East,Electronics,Smartphone,8,1884.67,655.3
+ORD-2949,2024-09-28,South,Stationery,Sticky Notes,1,27.13,3.39
+ORD-1233,2024-09-28,North,Stationery,Notebook,14,475.51,59.77
+ORD-3275,2024-09-28,East,Furniture,Dining Table,9,5886.87,696.82
+ORD-2228,2024-09-28,West,Furniture,Bookshelf,3,1801.71,553.07
+ORD-2545,2024-09-29,South,Groceries,Snacks,10,457.61,70.12
+ORD-3683,2024-09-29,East,Clothing,Jeans,4,171.6,35.22
+ORD-3059,2024-09-29,East,Groceries,Snacks,3,158.31,19.48
+ORD-2794,2024-09-29,South,Clothing,Jeans,3,126.33,24.19
+ORD-2809,2024-09-30,Central,Furniture,Dining Table,4,361.37,94.45
+ORD-2627,2024-09-30,North,Clothing,Jeans,4,478.58,60.23
+ORD-1531,2024-09-30,West,Clothing,Sneakers,5,432.69,80.08
+ORD-2022,2024-09-30,Central,Clothing,Cap,10,707.75,245.7
+ORD-3518,2024-10-01,Central,Furniture,Sofa,1,71.38,13.56
+ORD-1873,2024-10-01,East,Groceries,Beverages,5,186.61,64.47
+ORD-3155,2024-10-01,West,Groceries,Coffee,1,17.21,5.15
+ORD-1227,2024-10-01,East,Groceries,Snacks,9,422.76,117.43
+ORD-3588,2024-10-01,Central,Electronics,Smart Watch,8,7102.32,1248.99
+ORD-2432,2024-10-02,East,Stationery,Sticky Notes,4,103.29,19.61
+ORD-3700,2024-10-02,East,Groceries,Spices,11,514.27,69.12
+ORD-3048,2024-10-02,Central,Clothing,Sneakers,11,209.68,26.88
+ORD-1891,2024-10-02,South,Furniture,Bookshelf,14,11004.52,887.7
+ORD-3835,2024-10-02,South,Electronics,Smartphone,6,6544.21,953.48
+ORD-1148,2024-10-03,North,Stationery,Desk Organizer,10,178.59,36.11
+ORD-1725,2024-10-03,East,Stationery,Notebook,13,538.06,181.8
+ORD-2747,2024-10-03,Central,Furniture,Bookshelf,5,432.13,37.19
+ORD-3624,2024-10-03,South,Stationery,Backpack,9,266.61,85.47
+ORD-3420,2024-10-04,North,Clothing,Jeans,1,30.53,3.69
+ORD-2731,2024-10-04,North,Furniture,Bookshelf,2,990.9,333.58
+ORD-3353,2024-10-04,North,Stationery,Desk Organizer,11,387.25,125.63
+ORD-2123,2024-10-05,Central,Clothing,Jeans,13,431.13,104.96
+ORD-1322,2024-10-05,Central,Clothing,T-Shirt,11,852.08,225.13
+ORD-3804,2024-10-05,South,Furniture,Dining Table,1,576.47,117.02
+ORD-1696,2024-10-05,Central,Electronics,Tablet,2,2150.31,519.92
+ORD-2506,2024-10-05,East,Stationery,Pen Set,7,346.45,58.54
+ORD-1182,2024-10-06,South,Clothing,Cap,6,509.44,74.91
+ORD-3372,2024-10-07,Central,Groceries,Cereal,5,175.57,31.59
+ORD-2642,2024-10-07,Central,Stationery,Backpack,4,196.81,12.31
+ORD-1012,2024-10-07,West,Groceries,Cereal,12,140.58,45.27
+ORD-2771,2024-10-07,Central,Stationery,Pen Set,3,36.78,9.34
+ORD-1099,2024-10-07,East,Furniture,Sofa,13,2467.07,507.42
+ORD-2103,2024-10-08,North,Electronics,Headphones,13,4641.44,331.22
+ORD-2752,2024-10-08,Central,Furniture,Office Chair,13,5313.86,771.17
+ORD-2926,2024-10-08,Central,Stationery,Sticky Notes,1,8.1,2.17
+ORD-1886,2024-10-08,Central,Furniture,Sofa,5,1047.71,114.82
+ORD-2226,2024-10-08,East,Electronics,Laptop,1,1153.81,211.4
+ORD-2167,2024-10-09,West,Stationery,Sticky Notes,8,195.07,30.6
+ORD-2938,2024-10-09,South,Electronics,Smartphone,2,587.5,43.62
+ORD-2734,2024-10-09,South,Clothing,Sneakers,13,871.21,182.25
+ORD-3973,2024-10-09,North,Clothing,Sneakers,11,558.31,96.47
+ORD-2776,2024-10-09,Central,Clothing,Jeans,7,765.43,234.3
+ORD-3029,2024-10-10,Central,Furniture,Sofa,1,174.08,56.17
+ORD-1665,2024-10-10,South,Clothing,Cap,6,537.07,113.73
+ORD-2893,2024-10-10,Central,Electronics,Tablet,5,5673.49,1492.42
+ORD-2599,2024-10-11,North,Stationery,Pen Set,12,474.86,151.1
+ORD-3016,2024-10-11,East,Stationery,Desk Organizer,13,636.87,213.7
+ORD-3938,2024-10-11,East,Clothing,Sneakers,2,239.37,29.09
+ORD-1933,2024-10-11,East,Clothing,Jacket,12,803.28,67.76
+ORD-3639,2024-10-11,North,Electronics,Headphones,7,5825.69,2019.73
+ORD-1945,2024-10-11,West,Electronics,Headphones,10,6120.88,1400.36
+ORD-1347,2024-10-11,West,Clothing,T-Shirt,10,1004.01,132.11
+ORD-3845,2024-10-11,Central,Clothing,T-Shirt,10,434.73,94.55
+ORD-2961,2024-10-12,South,Clothing,Cap,4,192.16,45.25
+ORD-1685,2024-10-12,West,Groceries,Coffee,13,713.41,53.95
+ORD-2500,2024-10-12,Central,Groceries,Spices,7,280.67,33.35
+ORD-3064,2024-10-12,South,Electronics,Headphones,9,4022.76,666.28
+ORD-1716,2024-10-12,Central,Stationery,Notebook,4,29.58,5.27
+ORD-1436,2024-10-13,East,Clothing,Cap,5,81.28,12.14
+ORD-3829,2024-10-13,Central,Stationery,Pen Set,1,47.24,6.72
+ORD-2631,2024-10-13,North,Electronics,Smartphone,6,6765.5,1946.95
+ORD-3726,2024-10-14,South,Clothing,Sneakers,9,301.15,72.68
+ORD-2559,2024-10-14,South,Clothing,Cap,2,142.79,27.91
+ORD-1762,2024-10-14,East,Electronics,Headphones,13,8346.79,1125.7
+ORD-3122,2024-10-14,East,Groceries,Spices,7,205.95,70.84
+ORD-3775,2024-10-14,Central,Electronics,Laptop,10,1347.34,322.57
+ORD-3247,2024-10-14,Central,Electronics,Smartphone,12,3411.81,1138.22
+ORD-3135,2024-10-14,Central,Electronics,Headphones,7,7471.86,2573.48
+ORD-3322,2024-10-15,South,Groceries,Snacks,7,173.93,43.45
+ORD-2655,2024-10-16,East,Clothing,Jacket,11,1026.68,284.66
+ORD-1409,2024-10-17,North,Groceries,Beverages,10,349.31,91.81
+ORD-1257,2024-10-18,Central,Groceries,Beverages,11,581.33,166.93
+ORD-1032,2024-10-18,East,Groceries,Snacks,7,199.9,13.48
+ORD-2429,2024-10-18,South,Clothing,Cap,10,1004.45,110.71
+ORD-1678,2024-10-18,Central,Electronics,Smartphone,7,5863.54,893.28
+ORD-3942,2024-10-18,West,Electronics,Tablet,14,8409.2,2855.57
+ORD-2356,2024-10-19,South,Groceries,Spices,14,272.68,69.09
+ORD-1964,2024-10-19,East,Furniture,Dining Table,2,230.01,73.92
+ORD-3395,2024-10-19,South,Stationery,Notebook,7,97.43,20.37
+ORD-3622,2024-10-19,South,Furniture,Dining Table,13,7066.41,1441.71
+ORD-3187,2024-10-19,Central,Clothing,T-Shirt,6,172.52,47.94
+ORD-1559,2024-10-19,South,Furniture,Sofa,10,3597.8,715.29
+ORD-1455,2024-10-19,East,Groceries,Coffee,12,334.19,50.33
+ORD-2104,2024-10-19,West,Groceries,Snacks,2,99.04,19.15
+ORD-2769,2024-10-20,South,Clothing,Cap,6,179.17,11.09
+ORD-1128,2024-10-20,North,Stationery,Backpack,11,49.1,12.05
+ORD-2128,2024-10-21,North,Furniture,Bookshelf,7,3409.26,384.11
+ORD-3251,2024-10-21,East,Furniture,Dining Table,5,2404.56,801.54
+ORD-2767,2024-10-21,Central,Electronics,Tablet,1,860.95,277.13
+ORD-3787,2024-10-22,South,Furniture,Office Chair,2,1218.19,273.42
+ORD-1105,2024-10-22,North,Stationery,Notebook,2,9.71,2.54
+ORD-1935,2024-10-23,Central,Groceries,Snacks,1,19.13,1.13
+ORD-2499,2024-10-23,Central,Groceries,Beverages,12,323.91,96.5
+ORD-3503,2024-10-23,West,Furniture,Desk,9,2002.01,266.32
+ORD-2885,2024-10-23,East,Groceries,Coffee,5,254.51,17.25
+ORD-2165,2024-10-23,Central,Stationery,Pen Set,8,337.69,48.17
+ORD-2682,2024-10-24,North,Groceries,Spices,3,87.72,27.06
+ORD-3901,2024-10-24,West,Groceries,Cereal,1,27.71,2.33
+ORD-2366,2024-10-24,West,Stationery,Pen Set,10,141.36,36.48
+ORD-2725,2024-10-24,South,Stationery,Desk Organizer,13,364.71,81.49
+ORD-2664,2024-10-24,East,Electronics,Tablet,13,7614.01,1346.51
+ORD-1001,2024-10-25,East,Stationery,Pen Set,8,138.4,28.71
+ORD-2004,2024-10-25,Central,Furniture,Office Chair,1,227.56,29.94
+ORD-1690,2024-10-25,South,Furniture,Office Chair,1,73.06,10.17
+ORD-3490,2024-10-25,Central,Clothing,Jacket,1,70.74,19.43
+ORD-1614,2024-10-25,South,Clothing,Jeans,13,1011.3,144.29
+ORD-2148,2024-10-25,West,Electronics,Tablet,5,1043.04,330.29
+ORD-1474,2024-10-26,Central,Furniture,Sofa,10,3315.51,798.44
+ORD-1112,2024-10-26,North,Stationery,Notebook,1,15.17,3.44
+ORD-3967,2024-10-26,West,Furniture,Desk,9,4603.17,340.68
+ORD-3298,2024-10-27,North,Electronics,Laptop,1,566.34,186.91
+ORD-2019,2024-10-27,Central,Groceries,Spices,14,378.25,82.41
+ORD-1709,2024-10-27,North,Clothing,Jeans,10,532.12,179.53
+ORD-1454,2024-10-27,North,Groceries,Coffee,7,89.88,19.45
+ORD-1860,2024-10-27,Central,Furniture,Desk,3,843.05,167.34
+ORD-1679,2024-10-27,West,Electronics,Smart Watch,1,167.22,36.9
+ORD-3615,2024-10-28,North,Clothing,T-Shirt,2,175.24,11.96
+ORD-3172,2024-10-28,Central,Electronics,Smartphone,13,5098.28,793.01
+ORD-2668,2024-10-28,South,Furniture,Dining Table,5,3450.28,768.07
+ORD-2433,2024-10-29,Central,Furniture,Sofa,1,211.42,29.1
+ORD-3323,2024-10-29,North,Groceries,Snacks,11,172.21,27.05
+ORD-1317,2024-10-30,West,Clothing,T-Shirt,6,120.78,31.54
+ORD-3206,2024-10-30,Central,Stationery,Pen Set,3,126.25,38.06
+ORD-2418,2024-10-31,South,Clothing,Jeans,7,573.43,199.46
+ORD-2064,2024-10-31,East,Clothing,Cap,12,1152.92,144.46
+ORD-3127,2024-10-31,South,Groceries,Beverages,10,66.0,22.09
+ORD-3688,2024-10-31,South,Stationery,Sticky Notes,5,87.6,11.73
+ORD-2783,2024-11-01,Central,Groceries,Snacks,1,28.79,6.59
+ORD-3556,2024-11-01,West,Electronics,Smartphone,5,1523.64,233.5
+ORD-1758,2024-11-01,East,Groceries,Cereal,6,118.37,22.64
+ORD-1673,2024-11-01,Central,Stationery,Pen Set,7,281.75,29.89
+ORD-3661,2024-11-01,West,Stationery,Sticky Notes,6,75.94,14.04
+ORD-3156,2024-11-02,Central,Electronics,Laptop,10,10716.36,2007.84
+ORD-2618,2024-11-02,Central,Clothing,Jacket,8,563.61,138.68
+ORD-3583,2024-11-02,Central,Groceries,Coffee,9,479.52,34.89
+ORD-2274,2024-11-02,East,Groceries,Spices,9,156.78,52.76
+ORD-2967,2024-11-02,East,Furniture,Desk,14,7423.6,2043.44
+ORD-3991,2024-11-03,Central,Stationery,Notebook,8,294.94,84.95
+ORD-1441,2024-11-03,North,Groceries,Spices,12,98.65,22.55
+ORD-2082,2024-11-03,East,Furniture,Desk,14,9189.42,1271.77
+ORD-1074,2024-11-03,South,Furniture,Dining Table,7,1464.96,74.44
+ORD-1134,2024-11-03,South,Furniture,Sofa,1,125.02,21.14
+ORD-3899,2024-11-04,East,Clothing,Sneakers,14,1387.0,196.28
+ORD-1560,2024-11-04,South,Stationery,Pen Set,3,73.91,8.52
+ORD-1254,2024-11-04,Central,Stationery,Backpack,7,39.97,6.1
+ORD-1641,2024-11-05,West,Stationery,Pen Set,12,537.26,138.48
+ORD-2207,2024-11-05,North,Furniture,Desk,13,10368.58,883.8
+ORD-2974,2024-11-06,Central,Furniture,Office Chair,7,1798.66,215.8
+ORD-3141,2024-11-06,North,Groceries,Cereal,9,266.37,22.96
+ORD-3867,2024-11-06,South,Clothing,Cap,12,967.26,112.84
+ORD-1822,2024-11-06,East,Furniture,Bookshelf,6,3331.91,1045.1
+ORD-3715,2024-11-06,North,Furniture,Desk,13,8163.89,811.82
+ORD-1333,2024-11-07,Central,Groceries,Spices,1,48.42,10.28
+ORD-2696,2024-11-07,West,Groceries,Snacks,10,87.65,8.7
+ORD-3221,2024-11-07,South,Clothing,Sneakers,11,167.96,16.43
+ORD-2141,2024-11-07,North,Electronics,Smartphone,13,2982.03,685.31
+ORD-3021,2024-11-07,South,Clothing,Jacket,7,609.24,194.29
+ORD-2136,2024-11-07,East,Clothing,Jacket,9,401.64,97.38
+ORD-3608,2024-11-07,North,Clothing,Sneakers,4,280.15,27.18
+ORD-1608,2024-11-08,South,Furniture,Bookshelf,9,1820.82,274.26
+ORD-1579,2024-11-08,South,Furniture,Bookshelf,6,4254.41,342.75
+ORD-2291,2024-11-08,Central,Clothing,Jeans,8,341.36,97.25
+ORD-3546,2024-11-08,East,Clothing,T-Shirt,8,232.29,23.88
+ORD-3028,2024-11-08,North,Electronics,Smart Watch,14,3793.4,869.84
+ORD-3655,2024-11-08,South,Clothing,Sneakers,13,1101.81,317.87
+ORD-2970,2024-11-08,West,Groceries,Cereal,11,385.82,105.33
+ORD-1215,2024-11-09,West,Groceries,Beverages,10,236.88,50.56
+ORD-3191,2024-11-09,North,Electronics,Headphones,1,1117.38,352.2
+ORD-3649,2024-11-09,East,Groceries,Beverages,13,435.37,43.52
+ORD-3342,2024-11-09,South,Clothing,Cap,14,1609.75,350.03
+ORD-2924,2024-11-09,East,Furniture,Sofa,2,301.65,103.33
+ORD-1323,2024-11-10,North,Stationery,Desk Organizer,1,24.57,6.63
+ORD-1982,2024-11-10,Central,Clothing,Jeans,6,309.46,72.01
+ORD-3371,2024-11-10,South,Stationery,Sticky Notes,5,29.2,6.69
+ORD-3306,2024-11-10,Central,Stationery,Pen Set,11,121.72,11.88
+ORD-2680,2024-11-10,Central,Electronics,Smartphone,2,1941.53,545.82
+ORD-3220,2024-11-11,North,Furniture,Dining Table,7,1148.39,394.02
+ORD-3738,2024-11-11,West,Groceries,Cereal,2,25.57,6.23
+ORD-1022,2024-11-11,West,Electronics,Smart Watch,1,633.16,90.17
+ORD-1346,2024-11-12,Central,Stationery,Backpack,6,260.95,81.05
+ORD-3660,2024-11-12,South,Furniture,Bookshelf,10,5588.78,1290.85
+ORD-3060,2024-11-14,West,Groceries,Coffee,10,466.9,125.35
+ORD-1990,2024-11-14,South,Furniture,Office Chair,14,3130.84,282.35
+ORD-1016,2024-11-14,South,Groceries,Beverages,8,318.21,67.06
+ORD-1234,2024-11-14,North,Stationery,Sticky Notes,9,268.86,55.18
+ORD-3304,2024-11-14,East,Furniture,Sofa,1,144.87,7.88
+ORD-2735,2024-11-14,East,Electronics,Tablet,12,3701.88,219.9
+ORD-3642,2024-11-14,Central,Electronics,Tablet,1,433.3,115.63
+ORD-2294,2024-11-15,West,Groceries,Spices,7,149.06,43.2
+ORD-2452,2024-11-15,East,Furniture,Bookshelf,9,2167.49,503.29
+ORD-2087,2024-11-15,South,Groceries,Beverages,6,315.37,83.33
+ORD-1760,2024-11-15,South,Furniture,Sofa,1,348.66,106.93
+ORD-3551,2024-11-16,North,Groceries,Coffee,8,237.46,51.7
+ORD-1325,2024-11-16,East,Furniture,Office Chair,7,3121.11,703.29
+ORD-2800,2024-11-16,South,Groceries,Beverages,9,397.2,134.41
+ORD-3462,2024-11-17,South,Clothing,Jacket,13,572.76,100.88
+ORD-1767,2024-11-17,South,Furniture,Office Chair,3,1138.29,350.87
+ORD-3987,2024-11-17,East,Electronics,Headphones,11,5711.22,1076.43
+ORD-2934,2024-11-17,Central,Clothing,T-Shirt,6,80.71,27.03
+ORD-3125,2024-11-18,West,Electronics,Laptop,5,5798.56,544.17
+ORD-3681,2024-11-18,West,Stationery,Backpack,10,271.98,83.35
+ORD-1023,2024-11-18,West,Clothing,Jacket,6,702.19,168.06
+ORD-2498,2024-11-19,East,Electronics,Smartphone,4,2085.88,375.71
+ORD-1141,2024-11-19,East,Electronics,Smart Watch,10,8922.89,1187.18
+ORD-1115,2024-11-19,North,Clothing,Sneakers,10,666.77,212.85
+ORD-1654,2024-11-19,North,Electronics,Headphones,14,9557.32,1022.45
+ORD-2653,2024-11-20,East,Clothing,Cap,8,841.57,180.44
+ORD-3339,2024-11-21,South,Electronics,Tablet,10,5917.27,1804.61
+ORD-3205,2024-11-21,Central,Electronics,Laptop,8,6430.52,1412.06
+ORD-3092,2024-11-21,North,Stationery,Backpack,12,470.85,138.51
+ORD-3257,2024-11-22,Central,Electronics,Smart Watch,3,2246.37,167.21
+ORD-2495,2024-11-22,East,Stationery,Backpack,9,395.03,108.19
+ORD-1225,2024-11-22,South,Electronics,Headphones,2,1837.37,351.65
+ORD-3601,2024-11-22,West,Stationery,Desk Organizer,8,366.11,125.54
+ORD-2824,2024-11-23,West,Furniture,Office Chair,4,2532.7,138.41
+ORD-1387,2024-11-23,West,Furniture,Desk,7,5059.02,665.21
+ORD-3012,2024-11-24,North,Groceries,Snacks,7,107.39,18.56
+ORD-2045,2024-11-24,West,Groceries,Coffee,3,20.9,4.13
+ORD-3884,2024-11-24,West,Stationery,Backpack,1,22.58,3.69
+ORD-1821,2024-11-24,North,Electronics,Laptop,1,507.18,67.79
+ORD-3573,2024-11-24,West,Furniture,Sofa,10,768.87,167.32
+ORD-1314,2024-11-24,East,Stationery,Desk Organizer,13,314.02,107.75
+ORD-1812,2024-11-25,Central,Electronics,Headphones,11,5923.67,961.97
+ORD-2010,2024-11-25,Central,Groceries,Beverages,8,225.41,42.71
+ORD-1507,2024-11-25,Central,Furniture,Dining Table,1,183.01,50.87
+ORD-1081,2024-11-26,Central,Stationery,Sticky Notes,4,114.03,14.32
+ORD-2190,2024-11-26,North,Electronics,Smart Watch,10,1737.23,559.17
+ORD-1494,2024-11-27,West,Clothing,Cap,6,546.69,82.99
+ORD-3170,2024-11-27,Central,Electronics,Laptop,10,810.81,249.29
+ORD-3923,2024-11-27,West,Groceries,Spices,2,87.89,22.08
+ORD-1596,2024-11-27,Central,Stationery,Pen Set,14,239.11,44.79
+ORD-2186,2024-11-27,South,Stationery,Backpack,10,245.54,63.62
+ORD-3449,2024-11-27,East,Stationery,Backpack,7,328.01,113.97
+ORD-2623,2024-11-27,South,Stationery,Sticky Notes,2,56.76,14.84
+ORD-3571,2024-11-27,South,Stationery,Pen Set,1,36.6,9.32
+ORD-3858,2024-11-27,North,Clothing,Jacket,7,567.21,56.86
+ORD-2325,2024-11-28,South,Groceries,Cereal,10,279.64,69.07
+ORD-3010,2024-11-28,North,Groceries,Spices,2,56.08,5.59
+ORD-1202,2024-11-28,West,Groceries,Snacks,14,453.66,30.65
+ORD-2484,2024-11-28,Central,Furniture,Bookshelf,11,4668.22,522.85
+ORD-2822,2024-11-28,North,Clothing,Cap,5,575.19,116.69
+ORD-2018,2024-11-28,West,Furniture,Dining Table,12,7959.03,501.71
+ORD-3337,2024-11-28,East,Stationery,Pen Set,13,350.87,55.55
+ORD-3084,2024-11-29,Central,Groceries,Snacks,7,143.69,32.3
+ORD-3648,2024-11-30,Central,Stationery,Backpack,4,152.97,38.66
+ORD-3654,2024-11-30,East,Clothing,Jacket,7,82.6,21.11
+ORD-2605,2024-11-30,South,Stationery,Notebook,6,226.16,61.14
+ORD-1686,2024-11-30,South,Clothing,Jacket,6,331.0,84.64
+ORD-3795,2024-12-01,East,Stationery,Notebook,9,234.5,78.51
+ORD-2927,2024-12-01,North,Clothing,Jacket,4,377.55,81.71
+ORD-1484,2024-12-01,West,Electronics,Tablet,1,142.9,26.98
+ORD-1667,2024-12-01,East,Clothing,Sneakers,2,214.3,55.87
+ORD-1223,2024-12-01,West,Stationery,Notebook,4,181.44,44.54
+ORD-2918,2024-12-01,West,Furniture,Bookshelf,12,3686.62,543.94
+ORD-3927,2024-12-02,North,Clothing,T-Shirt,12,366.32,73.96
+ORD-2993,2024-12-02,North,Stationery,Notebook,8,155.06,36.01
+ORD-1669,2024-12-02,South,Groceries,Spices,1,37.59,8.9
+ORD-2509,2024-12-02,Central,Stationery,Backpack,12,67.92,20.37
+ORD-1380,2024-12-02,East,Clothing,Jacket,1,104.21,16.65
+ORD-3708,2024-12-03,West,Furniture,Desk,2,617.29,103.56
+ORD-1485,2024-12-04,Central,Electronics,Headphones,6,3665.32,634.88
+ORD-1865,2024-12-04,North,Groceries,Spices,5,262.32,18.06
+ORD-2419,2024-12-04,Central,Groceries,Beverages,2,45.0,15.14
+ORD-2017,2024-12-05,Central,Furniture,Dining Table,4,2874.46,884.46
+ORD-2595,2024-12-05,West,Electronics,Tablet,10,10860.5,3071.51
+ORD-1723,2024-12-05,East,Groceries,Snacks,9,161.99,27.15
+ORD-3269,2024-12-05,East,Stationery,Desk Organizer,11,375.77,61.89
+ORD-2112,2024-12-05,Central,Electronics,Smartphone,2,1498.06,171.05
+ORD-3976,2024-12-05,North,Clothing,T-Shirt,11,802.9,151.04
+ORD-1575,2024-12-05,East,Clothing,Sneakers,7,523.04,36.23
+ORD-1814,2024-12-06,Central,Furniture,Sofa,6,558.77,176.76
+ORD-2835,2024-12-06,South,Electronics,Smartphone,14,12205.71,846.07
+ORD-2646,2024-12-06,West,Furniture,Sofa,12,7083.69,1295.69
+ORD-1544,2024-12-06,Central,Furniture,Desk,9,6474.99,421.21
+ORD-3567,2024-12-06,North,Groceries,Spices,2,42.27,14.58
+ORD-1887,2024-12-07,South,Stationery,Backpack,5,195.58,61.71
+ORD-2863,2024-12-07,North,Clothing,Jeans,4,64.87,12.35
+ORD-2713,2024-12-07,East,Furniture,Bookshelf,9,7190.99,1494.06
+ORD-3497,2024-12-07,North,Clothing,Sneakers,9,1040.07,61.83
+ORD-3100,2024-12-08,East,Stationery,Pen Set,9,243.49,12.36
+ORD-1542,2024-12-08,West,Furniture,Dining Table,4,3116.66,957.93
+ORD-2460,2024-12-08,South,Furniture,Dining Table,11,4899.58,929.12
+ORD-3928,2024-12-08,East,Groceries,Coffee,9,500.28,84.85
+ORD-2456,2024-12-08,West,Furniture,Bookshelf,4,1905.8,569.52
+ORD-3245,2024-12-09,North,Stationery,Sticky Notes,7,217.13,74.57
+ORD-1056,2024-12-09,Central,Clothing,Cap,7,724.23,64.27
+ORD-1853,2024-12-09,East,Stationery,Sticky Notes,5,183.29,20.39
+ORD-2492,2024-12-10,East,Groceries,Spices,4,189.41,53.42
+ORD-1106,2024-12-11,North,Furniture,Dining Table,6,510.72,174.32
+ORD-2322,2024-12-11,West,Clothing,Jeans,9,826.78,188.37
+ORD-2144,2024-12-11,Central,Clothing,Sneakers,3,233.95,75.21
+ORD-2744,2024-12-11,Central,Groceries,Cereal,8,61.57,19.47
+ORD-1391,2024-12-12,East,Stationery,Sticky Notes,10,130.91,9.19
+ORD-3941,2024-12-12,Central,Electronics,Smart Watch,1,557.21,149.9
+ORD-1756,2024-12-13,West,Electronics,Laptop,12,10406.53,1110.81
+ORD-3068,2024-12-13,Central,Groceries,Spices,3,171.74,45.33
+ORD-3753,2024-12-13,East,Groceries,Cereal,13,279.67,76.2
+ORD-3773,2024-12-13,South,Furniture,Sofa,10,5363.84,1221.59
+ORD-3669,2024-12-14,South,Electronics,Smartphone,10,5077.99,1471.17
+ORD-2603,2024-12-14,Central,Groceries,Cereal,7,128.83,37.7
+ORD-3585,2024-12-14,West,Clothing,Jacket,12,470.85,158.1
+ORD-2518,2024-12-15,South,Groceries,Beverages,6,131.41,11.86
+ORD-2944,2024-12-15,North,Furniture,Sofa,1,84.7,17.91
+ORD-2587,2024-12-15,East,Electronics,Headphones,13,4705.4,646.48
+ORD-1715,2024-12-15,West,Groceries,Beverages,12,91.99,20.22
+ORD-2612,2024-12-15,South,Stationery,Backpack,12,310.62,33.64
+ORD-1159,2024-12-15,East,Groceries,Spices,13,248.6,35.35
+ORD-1270,2024-12-16,North,Electronics,Laptop,10,9569.79,1819.13
+ORD-2037,2024-12-16,East,Electronics,Tablet,1,1172.64,168.11
+ORD-1125,2024-12-16,West,Clothing,Jacket,4,49.73,13.98
+ORD-3647,2024-12-16,Central,Groceries,Snacks,8,189.07,26.85
+ORD-1589,2024-12-16,North,Furniture,Office Chair,5,1060.8,270.71
+ORD-3633,2024-12-17,North,Groceries,Coffee,1,40.77,13.8
+ORD-2422,2024-12-17,North,Groceries,Beverages,1,24.53,3.16
+ORD-2008,2024-12-17,North,Groceries,Spices,2,34.38,4.22
+ORD-1772,2024-12-17,West,Furniture,Desk,9,3515.29,699.18
+ORD-2333,2024-12-18,South,Electronics,Smart Watch,7,5234.45,1129.72
+ORD-1295,2024-12-18,North,Furniture,Dining Table,4,1938.57,607.17
+ORD-1810,2024-12-18,North,Clothing,Jeans,13,1303.65,258.39
+ORD-3080,2024-12-18,South,Furniture,Bookshelf,7,608.01,110.0
+ORD-1932,2024-12-18,North,Electronics,Headphones,1,1104.19,152.12
+ORD-2169,2024-12-18,East,Electronics,Tablet,4,3589.38,1104.65
+ORD-2872,2024-12-18,South,Groceries,Coffee,7,147.73,48.37
+ORD-3854,2024-12-19,West,Groceries,Snacks,11,558.45,90.4
+ORD-3153,2024-12-19,Central,Groceries,Snacks,7,319.65,44.72
+ORD-3423,2024-12-20,Central,Furniture,Office Chair,8,3049.13,968.73
+ORD-2912,2024-12-20,East,Furniture,Office Chair,2,1166.87,74.85
+ORD-1421,2024-12-20,Central,Electronics,Smart Watch,2,260.79,39.01
+ORD-1408,2024-12-21,South,Groceries,Coffee,10,55.33,14.9
+ORD-3528,2024-12-22,Central,Electronics,Smart Watch,10,10241.76,3013.42
+ORD-2877,2024-12-22,North,Clothing,Cap,9,432.02,71.33
+ORD-1448,2024-12-22,West,Electronics,Smartphone,13,2031.67,110.46
+ORD-2015,2024-12-22,East,Furniture,Dining Table,7,534.77,142.5
+ORD-3344,2024-12-22,West,Groceries,Cereal,9,327.1,94.49
+ORD-2287,2024-12-23,West,Groceries,Cereal,7,162.17,25.11
+ORD-2341,2024-12-23,West,Clothing,T-Shirt,6,137.98,29.38
+ORD-3593,2024-12-23,East,Furniture,Dining Table,10,7920.71,906.43
+ORD-3958,2024-12-23,West,Groceries,Snacks,13,435.72,145.96
+ORD-3492,2024-12-23,Central,Furniture,Bookshelf,8,2091.46,179.88
+ORD-1274,2024-12-23,West,Stationery,Pen Set,1,24.51,2.76
+ORD-1968,2024-12-23,North,Stationery,Desk Organizer,12,363.89,103.43
+ORD-2211,2024-12-23,North,Electronics,Headphones,4,3966.95,334.36
+ORD-1850,2024-12-23,South,Groceries,Spices,10,187.06,18.8
+ORD-3341,2024-12-23,West,Stationery,Sticky Notes,14,583.44,73.77
+ORD-3330,2024-12-23,Central,Stationery,Desk Organizer,13,445.52,53.64
+ORD-2454,2024-12-23,South,Furniture,Sofa,12,5826.23,1705.75
+ORD-2038,2024-12-24,Central,Stationery,Notebook,12,101.76,16.32
+ORD-2311,2024-12-24,South,Groceries,Beverages,3,134.07,41.98
+ORD-1053,2024-12-24,Central,Groceries,Spices,13,583.89,102.46
+ORD-2558,2024-12-25,Central,Clothing,Sneakers,5,306.23,66.8
+ORD-3703,2024-12-25,Central,Electronics,Headphones,9,885.38,300.2
+ORD-2320,2024-12-25,South,Stationery,Desk Organizer,7,344.74,64.28
+ORD-2257,2024-12-26,East,Stationery,Pen Set,5,134.91,24.3
+ORD-1475,2024-12-26,East,Groceries,Beverages,14,355.08,113.31
+ORD-2041,2024-12-26,West,Stationery,Desk Organizer,2,14.15,2.14
+ORD-3138,2024-12-26,South,Stationery,Backpack,10,241.1,36.28
+ORD-1268,2024-12-26,North,Furniture,Desk,4,452.46,134.27
+ORD-1383,2024-12-26,South,Electronics,Headphones,4,4635.85,1608.79
+ORD-3055,2024-12-27,North,Clothing,Jeans,11,976.2,97.92
+ORD-1583,2024-12-27,Central,Stationery,Pen Set,7,270.79,63.89
+ORD-1006,2024-12-27,West,Electronics,Tablet,13,4990.84,460.54
+ORD-1169,2024-12-27,West,Furniture,Office Chair,3,1212.76,124.42
+ORD-1107,2024-12-27,Central,Furniture,Sofa,7,3126.21,682.15
+ORD-1230,2024-12-27,North,Clothing,Jacket,3,35.94,5.08
+ORD-1424,2024-12-28,South,Furniture,Sofa,6,3533.35,1130.95
+ORD-3881,2024-12-29,East,Clothing,Sneakers,1,100.03,24.89
+ORD-1425,2024-12-29,North,Stationery,Desk Organizer,4,52.96,13.16
+ORD-3232,2024-12-30,South,Clothing,Cap,6,482.42,114.3
+ORD-2826,2024-12-30,South,Groceries,Coffee,12,674.35,62.9
+ORD-3421,2024-12-30,Central,Stationery,Sticky Notes,14,316.27,79.79
+ORD-3352,2024-12-30,West,Electronics,Tablet,1,307.33,32.99
+ORD-3195,2024-12-30,East,Clothing,Jacket,13,996.96,322.64
+ORD-2841,2024-12-30,East,Clothing,Cap,12,227.75,39.15
+ORD-3384,2024-12-30,South,Groceries,Snacks,9,156.14,12.19
+ORD-2204,2024-12-31,North,Electronics,Laptop,2,1091.95,80.91
+ORD-1260,2024-12-31,South,Groceries,Beverages,4,33.08,8.01
+ORD-3062,2024-12-31,East,Groceries,Cereal,6,64.8,18.25
+ORD-3216,2024-12-31,West,Furniture,Desk,8,3138.73,999.33
+ORD-1124,2024-12-31,North,Groceries,Coffee,10,518.83,131.17
